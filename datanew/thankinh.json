@@ -1,0 +1,1486 @@
+{
+    "title": "Thần kinh",
+    "description": "Câu hỏi lượng giá Modun 7",
+    "sections": [
+        {
+            "id": "b1",
+            "title": "BÀI 1: GIẢI PHẪU, SINH LÝ HỆ THẦN KINH",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b1_q1",
+                    "question": "Chức năng hệ thần kinh",
+                    "options": [
+                        "Điều hoà dinh dưỡng cơ quan nội tạng",
+                        "Làm cơ thể thích nghi với ngoại cảnh",
+                        "Là hệ thống kiểm soát và liên lạc của cơ thể",
+                        "Phối hợp hoạt động giữa các cơ quan nội tạng"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q2",
+                    "question": "Chức năng của Nơron",
+                    "options": [
+                        "Phát và dẫn truyền xung động",
+                        "Phát ra các tín hiệu điều hòa tất cả các cơ quan trong cơ thể",
+                        "Là loại tế bào duy nhất tạo nên mô thần kinh",
+                        "Dự trữ dinh dưỡng cho mô thần kinh"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q3",
+                    "question": "Đặc điểm hưng phấn Nơron",
+                    "options": [
+                        "Ngưỡng kích thích cao",
+                        "Xuất hiện nơi xuất phát của sợi trục",
+                        "Hoạt tính chức năng thấp.",
+                        "Khi hưng phấn chuyển hóa giảm."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q4",
+                    "question": "Đặc điểm cảm giác vị giác",
+                    "options": [
+                        "Tác nhân kích thích hóa học, dẫn truyền tín hiệu trên dây TK IX",
+                        "Tác nhân kích thích vật lý, dẫn truyền tín hiệu trên dây TK IX",
+                        "Tác nhân kích thích hóa học, dẫn truyền tín hiệu trên dây TK XII",
+                        "Tác nhân kích thích vật lý, dẫn truyền tín hiệu trên dây TK XII"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q5",
+                    "question": "Chức năng vận động của vỏ não",
+                    "options": [
+                        "Chi phối các vận động có ý thức và không ý thức",
+                        "Chi phối cả hai bên nửa người",
+                        "Phần cử động càng phức tạp thì vùng đại diện trên vỏ não càng lớn",
+                        "Cả A, B và C đều đúng"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q6",
+                    "question": "Sự dẫn truyền qua xynap thần kinh vận động – cơ vân",
+                    "options": [
+                        "Là sự dẫn truyền theo cơ chế hóa học",
+                        "Không tăng lên khi bị nhiễm photpho hữu cơ",
+                        "Tăng trong bệnh nhược cơ",
+                        "Tăng trong bệnh liệt"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q7",
+                    "question": "Chất trung gian hóa học ở xynap thần kinh phó giao cảm – cơ trơn phế quản là:",
+                    "options": [
+                        "Acetylcholin",
+                        "Dopamin",
+                        "Noradreanin",
+                        "Serotonin"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q8",
+                    "question": "Câu nào sau đây là sai khi nói về hành não",
+                    "options": [
+                        "Nằm ở vị trí thấp nhất của hệ thần kinh trung ương",
+                        "Là nơi xuất phát của dây thần kinh X",
+                        "Chứa trung tâm hô hấp",
+                        "Có chức năng: dẫn truyền, phản xạ và điều hòa trương lực cơ"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q9",
+                    "question": "Khoang thần kinh",
+                    "options": [
+                        "Khoang não bộ, tủy sống",
+                        "Khoang não bộ, thắt lung",
+                        "Khoang tủy sống, ngực, bụng",
+                        "Khoang ngưc bụng"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q10",
+                    "question": "Phân khu vận động của vỏ não",
+                    "options": [
+                        "Hồi trước trung tâm",
+                        "Hồi sau trung tâm",
+                        "Hồi trán lên",
+                        "Hồi hải mã"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q11",
+                    "question": "Chất xám của tủy sống",
+                    "options": [
+                        "Nằm trong, có hình chữ H",
+                        "Nằm ngoài, có hình chữ H",
+                        "Nằm trên, có hình chữ H",
+                        "Nằm dưới, có hình chữ H"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q12",
+                    "question": "Chất trắng của tủy sống",
+                    "options": [
+                        "Bao quanh chất xám; gồm thừng trước, thừng bên, thừng sau.",
+                        "Nằm trong chất xám; gồm thừng trước, thừng bên, thừng sau.",
+                        "Nằm trước chất xám; gồm thừng trước, thừng bên, thừng sau.",
+                        "Nằm sau chất xám; gồm thừng trước, thừng bên, thừng sau."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q13",
+                    "question": "Nơron vận động tủy sống nằm ở",
+                    "options": [
+                        "Sừng sau tủy sống",
+                        "Sừng bên tủy sống",
+                        "Sừng trước tủy sống",
+                        "Sừng sau bên tủy sống"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q14",
+                    "question": "Nơron cảm giác tủy sống nằm ở",
+                    "options": [
+                        "Sừng sau tủy sống",
+                        "Sừng bên tủy sống",
+                        "Sừng trước tủy sống",
+                        "Sừng sau bên tủy sống"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q15",
+                    "question": "Vị trí vùng vỏ não vận động",
+                    "options": [
+                        "Trước rãnh trung tâm",
+                        "Sau rãnh trung tâm",
+                        "Ngoài rãnh trung tâm",
+                        "Trong rãnh trung tâm"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q16",
+                    "question": "Vị trí vùng vỏ não cảm giác",
+                    "options": [
+                        "Trước rãnh trung tâm",
+                        "Sau rãnh trung tâm",
+                        "Ngoài rãnh trung tâm",
+                        "Trong rãnh trung tâm"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q17",
+                    "question": "Vị trí trung tâm thị giác",
+                    "options": [
+                        "Thùy trán",
+                        "Thùy đỉnh",
+                        "Thùy chẩm",
+                        "Thùy thái dương"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q18",
+                    "question": "Vị trí trung tâm thính giác",
+                    "options": [
+                        "Thùy trán",
+                        "Thùy đỉnh",
+                        "Thùy chẩm",
+                        "Thùy thái dương"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q19",
+                    "question": "Vị trí não thất IV",
+                    "options": [
+                        "Sau hành cầu, trước tiểu não",
+                        "Sau tiểu não, trước hành cầu",
+                        "trên hành cầu, trước tiểu não",
+                        "dưới hành cầu, trước tiểu não"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q20",
+                    "question": "Vị trí não thất III",
+                    "options": [
+                        "Sau hành cầu, trước tiểu não",
+                        "Chính giữa gian não",
+                        "Trong đại não",
+                        "Trong tiểu não"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q21",
+                    "question": "Vị trí não thất bên",
+                    "options": [
+                        "Sau hành cầu, trước tiểu não",
+                        "Chính giữa gian não",
+                        "Nằm 2 bên bán cầu đại não",
+                        "Trong tiểu não"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q22",
+                    "question": "Đặc điểm của cảm giác khứu giác",
+                    "options": [
+                        "Kích thích mùi có bản chất hóa học",
+                        "Kích thích cơ học",
+                        "Kích thích vật lý",
+                        "Kích thích bằng hình ảnh"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q23",
+                    "question": "Đặc điểm của cảm giác vị giác",
+                    "options": [
+                        "Có tính thích nghi nhanh",
+                        "Không thích nghi",
+                        "Thích nghi chậm",
+                        "Tất cả sai"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q24",
+                    "question": "Đặc điểm của cảm giác vị giác",
+                    "options": [
+                        "Có tính thích nghi cao",
+                        "Không thích nghi",
+                        "Thích nghi chậm",
+                        "Tất cả sai"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q25",
+                    "question": "Đặc điểm của cảm giác Thị giác",
+                    "options": [
+                        "Nhìn có cơ chế hóa học",
+                        "Nhìn có cơ chế vật lý",
+                        "Nhìn phối hợp giữa cơ chế hóa học và vật lý",
+                        "Nhìn có cơ chế cơ học"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q26",
+                    "question": "Đặc điểm của cảm giác Thính giác",
+                    "options": [
+                        "Nghe có cơ chế truyền âm",
+                        "Nghe có cơ chế khuếch đại âm",
+                        "Nghe có cơ chế là truyền âm và khếch đại âm",
+                        "Nhìn có cơ chế hóa học"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q27",
+                    "question": "Phản xạ có điều kiện",
+                    "options": [
+                        "Thiết lập sau khi điều kiện lặp đi lặp lại nhiều lần",
+                        "Phản xạ hình thành tự nhiên",
+                        "Phản xạ hình thành ngay sau sinh",
+                        "Tất cả đều sai"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q28",
+                    "question": "Cơ chế của trí nhớ ngắn hạn",
+                    "options": [
+                        "Làm tăng cường giải phóng chất truyền đạt thần kinh và kéo dài thời gian dẫn truyền xung động qua synap.",
+                        "Làm tăng cường giải phóng chất truyền đạt thần kinh",
+                        "Kéo dài thời gian dẫn truyền xung động qua synap.",
+                        "Cơ chế này gây biến đổi cấu trúc thần kinh"
+                    ],
+                    "correct": 0
+                }
+            ]
+        },
+        {
+            "id": "b3",
+            "title": "BÀI 3: CÁC THUỐC ĐIỀU TRỊ ĐỘT QUỴ NÃO, ĐỘNG KINH, NHƯỢC CƠ",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b3_q1",
+                    "question": "Thuốc nào trong số các thuốc sau không có tác dụng chống kết tập tiểu cầu:",
+                    "options": [
+                        "Ridlor (viên nén bao phim 75mg)",
+                        "Plavix (viên nén bao phim 75mg)",
+                        "Minirin (viên nén 200mg)",
+                        "Bluti (viên nén bao phim 250mg)"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b3_q2",
+                    "question": "Thuốc nào trong các thuốc sau không có dạng viên:",
+                    "options": [
+                        "Nimodipin",
+                        "Alteplase",
+                        "Aspirin",
+                        "Piracetam"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b3_q3",
+                    "question": "Chất đối kháng với heparin là:",
+                    "options": [
+                        "Amlodipin",
+                        "Cimetidin",
+                        "Dextran",
+                        "Protamin sulfat"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b3_q4",
+                    "question": "Các thuốc sau có thể cho người bệnh ăn qua ống thông, ngoại trừ:",
+                    "options": [
+                        "Aspirin 81 (viên nén bao tan trong ruột)",
+                        "Nimotop (viên nén bao phim)",
+                        "Meyeramic 500 (viên nén)",
+                        "Plavix (viên nén bao phim)"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b3_q5",
+                    "question": "Thuốc chống cơn co giật nào được chỉ định rộng rãi nhất:",
+                    "options": [
+                        "Lamotrigin",
+                        "Carbamazepin",
+                        "Phenytoin",
+                        "Valproic acid"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b3_q6",
+                    "question": "Trong số các thuốc chống động kinh nêu dưới đây, thuốc nào không có dạng tiêm:",
+                    "options": [
+                        "Phenytoin",
+                        "Phenobarbital",
+                        "Carbamezepin",
+                        "Clonazepam"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b3_q7",
+                    "question": "Khi sử dụng phenobarbital đường tiêm, hình thức nào không được khuyến cáo:",
+                    "options": [
+                        "Tiêm dưới da",
+                        "Tiêm bắp",
+                        "Tiêm tĩnh mạch",
+                        "Truyền tĩnh mạch"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b3_q8",
+                    "question": "Khi sử dụng phenytoin, cách dùng nào không được khuyến cáo:",
+                    "options": [
+                        "Uống nguyên cả viên nén ngay sau khi ăn",
+                        "Nuốt nguyên viên nang giải phóng kéo dài với chút nước",
+                        "Tiêm bắp",
+                        "Truyền tĩnh mạch"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b3_q9",
+                    "question": "Các thuốc sau đây thuộc nhóm thuốc kháng Cholinesterase, ngoại trừ :",
+                    "options": [
+                        "Antigmin",
+                        "Mestinon",
+                        "Vinstigmin",
+                        "Clobunil"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b3_q10",
+                    "question": "Chất đối kháng của các thuốc nhóm kháng Cholinesterase là:",
+                    "options": [
+                        "Vitamin K",
+                        "Atropin",
+                        "Nimodipin",
+                        "Glucose"
+                    ],
+                    "correct": 1
+                }
+            ]
+        },
+        {
+            "id": "b4",
+            "title": "BÀI 4: SỬ DỤNG THUỐC CHO NGƯỜI BỆNH ĐỘT QUỴ NÃO CÓ RỐI LOẠN NUỐT",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b4_q1",
+                    "question": "Khi thực hiện thuốc trên người bệnh, người điều dưỡng cần đảm bảo:",
+                    "options": [
+                        "Đúng người bệnh, đúng thuốc, đúng liều, đúng đường dùng, đúng thời gian",
+                        "Đúng người bệnh, đúng tên thuốc, đúng liều, đúng đường dùng, đúng thời lượng",
+                        "Đúng tên người bệnh, đúng tên thuốc, đúng liều, đúng đường dùng, đúng giờ",
+                        "Đúng người bệnh, đúng tên thuốc, đúng liều, đúng dung môi, đúng thời điểm"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q2",
+                    "question": "Khi tiêm bắp thịt, thuốc:",
+                    "options": [
+                        "Được hấp thu nhanh hơn khi tiêm tĩnh mạch",
+                        "Hấp thu chậm hơn so với tiêm dưới da",
+                        "Không gây tai biến gì",
+                        "Hấp thu nhanh hơn so với tiêm dưới da"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b4_q3",
+                    "question": "Các đặc điểm đưa thuốc vào tĩnh mạch, NGOẠI TRỪ:",
+                    "options": [
+                        "Tác dụng nhanh",
+                        "Tác dụng chậm",
+                        "Phải kiểm soát chặt chẽ về liều độ",
+                        "Thuốc phải tuyệt đối vô khuẩn"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b4_q4",
+                    "question": "Vì sao calci clorid không được tiêm bắp?",
+                    "options": [
+                        "Khó hấp thu",
+                        "Gây hoại tử cơ",
+                        "Gây tổn thương dây thần kinh",
+                        "Khi sử dụng bằng đường tiêm này sẽ có hiện tượng phân phối lại"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b4_q5",
+                    "question": "Nhận định nào sau đây là đúng:",
+                    "options": [
+                        "Đường đưa thuốc vào cơ thể ảnh hưởng đến việc hấp thu",
+                        "Đường hấp thu nhiều nhất là đường tiêu hóa",
+                        "Một thuốc chỉ có thể có một đường hấp thu",
+                        "Thuốc tiêm tĩnh mạch hấp thu chậm hơn tiêm bắp"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q6",
+                    "question": "Các đường hấp thu ngoài đường tiêu hóa bao gồm:",
+                    "options": [
+                        "Thuốc tiêm",
+                        "Thuốc đặt trực tràng",
+                        "Thuốc dùng ngoài",
+                        "Tất cả đúng"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b4_q7",
+                    "question": "Các đặc điểm khi đưa thuốc qua đường uống, ngoại trừ:",
+                    "options": [
+                        "Phụ thuộc tốc độ làm rỗng dạ dày",
+                        "Chịu tác dụng của hệ enzym tiêu hoá",
+                        "Thuốc vào ngay tuần hoàn chung, không qua gan",
+                        "Không thực hiện được ở người bệnh bị hôn mê"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q8",
+                    "question": "Các thuốc sau có thể cho người bệnh ăn qua ống thông, ngoại trừ:",
+                    "options": [
+                        "Aspirin 81 (viên nén bao tan trong ruột)",
+                        "Nimotop (viên nén bao phim)",
+                        "Meyeramic 500 (viên nén)",
+                        "Plavix (viên nén bao phim)"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q9",
+                    "question": "Đặc điểm nhận biết nhanh của các thuốc giải phóng kéo dài là:",
+                    "options": [
+                        "Thường có ký hiệu là ER, SR, LA, XR, MR, EN,…",
+                        "Thường có ký hiệu là ER, SR, LA, XR, MR, EC, CD,…",
+                        "Thường có ký hiệu là ER, SR, LA, XR, MR, CD, XL, CR,…",
+                        "Thường có ký hiệu là ER, SR, LA, XR, MR, EC, Retard,…"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q10",
+                    "question": "Cách đúng nhất khi cho người bệnh ăn qua ống thông:",
+                    "options": [
+                        "Phân tán viên thuốc trong nước đường, dừng cho ăn, tráng ống thông bằng nước cất, cho người bệnh ăn từng thuốc một qua một xilanh ≥ 30 ml",
+                        "Nghiền thuốc, hòa với chút nước, cho người bệnh ăn từng thuốc một qua xilanh < 30 ml",
+                        "Chuyển thuốc sang dạng lỏng, dừng cho ăn, tráng ống thông bằng 150 ml nước muối, cho người bệnh ăn qua xilanh ≥ 30 ml",
+                        "Chuyển thuốc sang dạng lỏng, cho ăn từng thuốc một qua xilanh dùng để uống, tráng ống thông bằng nước cất rồi mới tới thuốc tiếp theo"
+                    ],
+                    "correct": 3
+                }
+            ]
+        },
+        {
+            "id": "b5",
+            "title": "BÀI 5: DINH DƯỠNG CHO NGƯỜI BỆNH ĐỘT QUỴ NÃO",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b5_q1",
+                    "question": "Nguyên tắc năng lượng một ngày ở người bệnh đột quỵ là",
+                    "options": [
+                        "Năng lượng 20-30Kcal/kg cân nặng/24h.",
+                        "Năng lượng 10-15Kcal/kg cân nặng lý tưởng/ ngày",
+                        "Năng lượng 50-60Kcal/kg cân nặng/24h.",
+                        "Năng lượng 35-40Kcal/kg cân nặng/24h."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b5_q2",
+                    "question": "Nguyên tắc trong xây dựng thực đơn cho người bệnh đột quỵ Protein cần:",
+                    "options": [
+                        "Protein: 2-3g/kg/ngày.",
+                        "Protein: 1-1.5g/kg/ngày.",
+                        "Protein: 4-5g/kg/ngày",
+                        "Protein: 0.5-0.9g/kg/ngày"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b5_q3",
+                    "question": "Nguyên tắc trong xây dựng thực đơn cho người bệnh đột quỵ Lipid chiếm tỉ lệ:",
+                    "options": [
+                        "Lipid: 10 - 15% tổng năng lượng",
+                        "Lipid: 15 – 20% tổng năng lượng (trong đó 2/3 là acid béo không no).",
+                        "Lipid: 20 - 25% tổng năng lượng",
+                        "Lipid: 30 - 35% tổng năng lượng"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b5_q4",
+                    "question": "Thực phẩm nào không nên chế sử dụng đối với người bệnh rối loạn nuốt",
+                    "options": [
+                        "Bánh qui",
+                        "Chuối",
+                        "Caramen",
+                        "Sữa chua"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b5_q5",
+                    "question": "Người bệnh đột quỵ nên ăn bao nhiêu gam muối trong 1 ngày",
+                    "options": [
+                        "<5g/ngày.",
+                        "7g/ngày.",
+                        "2g/ngày.",
+                        "<10g/ngày."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b5_q6",
+                    "question": "Ở người bệnh đột quỵ có phẫu thuật, tốc độ tăng chuyển hóa xảy ra cao nhất trong 3 ngày đầu sau phẫu thuật",
+                    "options": [
+                        "Tỷ lệ thuận với thang điểm Glasgow",
+                        "Tỷ lệ nghịch với thang điểm Glasgow",
+                        "Không liên quan đến thang điểm Glasgow",
+                        "Tỷ lệ nghịch với mức tăng đường huyết"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b5_q7",
+                    "question": "Người bệnh Trần Hữu N, 60 tuổi được chẩn đoán đột quỹ não do nhồi máu não, người bệnh có cân nặng 60kg. Tính nhu cầu năng lượng trong một ngày cho người bệnh này là",
+                    "options": [
+                        "1200-1800 kcal",
+                        "1900-2400 kcal",
+                        "2000-2500 kcal",
+                        "500-1000 kcal"
+                    ],
+                    "correct": 0
+                }
+            ]
+        },
+        {
+            "id": "b6",
+            "title": "BÀI 6: NHẬN ĐỊNH NGƯỜI BỆNH THẦN KINH",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b6_q1",
+                    "question": "Khi tiếp cận người bệnh mắc bệnh lý thần kinh, người điều dưỡng cần phải:",
+                    "options": [
+                        "Hỏi địa chỉ nơi ở của người bệnh",
+                        "Hỏi bệnh để thu thập thông tin",
+                        "Hỏi hoàn cảnh gia đình",
+                        "Cả A, B, C"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b6_q2",
+                    "question": "Hai hiện tượng có trong rối loạn cảm giác là:",
+                    "options": [
+                        "Đau và tê.",
+                        "Đau và mỏi cơ",
+                        "Đau và mất cảm giác",
+                        "Đau và liệt"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q3",
+                    "question": "Cơ quan bị tổn thương khi có rối loạn cảm giác là:",
+                    "options": [
+                        "Thị giác và thính giác",
+                        "Thị giác và vị giác",
+                        "Thính giác và khứu giác",
+                        "Thính giác và xúc giác"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q4",
+                    "question": "Biểu hiện lâm sàng khi có rối loạn cảm giác trong bệnh lý thần kinh là:",
+                    "options": [
+                        "Đau đầu và đau lưng",
+                        "Đau nhức đầu và đau dây thần kinh hông.",
+                        "Đau đầu và đau vai",
+                        "Đau đầu và đau dây thần kinh liên sườn"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b6_q5",
+                    "question": "Bốn kỹ năng thường sử dụng khi thăm khám người bệnh:",
+                    "options": [
+                        "Nhìn, sờ, nghe, ngửi",
+                        "Nhìn, sờ, gõ, nghe",
+                        "Nhìn, sờ, gõ, ngửi",
+                        "Nhìn, gõ, nghe, ngửi"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b6_q6",
+                    "question": "Khi thăm khám bệnh thần kinh cần phải:",
+                    "options": [
+                        "Khám toàn thân",
+                        "So sánh 2 bên",
+                        "So sánh 2 chi",
+                        "Cả A, B, C"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b6_q7",
+                    "question": "Khám cảm giác nông trong thần kinh là:",
+                    "options": [
+                        "Cảm giác sờ",
+                        "Cảm giác nhận biết đồ vật",
+                        "Cảm giác về tư thế",
+                        "Cảm giác sờ và cảm giác đau"
+                    ],
+                    "correct": 3
+                }
+            ]
+        },
+        {
+            "id": "b7",
+            "title": "BÀI 7: CHĂM SÓC NGƯỜI BỆNH ĐỘT QUỴ NÃO TRUYỀN THÔNG GIÁO DỤC SỨC KHỎE VỀ PHÁT HIỆN CÁC DẤU HIỆU ĐỘT QUỴ NÃO TẠI CỘNG ĐỒNG VÀ CÁCH XỬ TRÍ",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b7_q1",
+                    "question": "Trong số người bệnh đột quỵ não, tỉ lệ nhồi máu não chiếm khoảng:",
+                    "options": [
+                        "20%",
+                        "40%",
+                        "60%",
+                        "80%"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b7_q2",
+                    "question": "Để phòng ngừa loét ép, cần thay đổi tư thế cho người bệnh đột quỵ",
+                    "options": [
+                        "3 giờ / 1 lần",
+                        "1 giờ / 1 lần",
+                        "4 giờ / 1 lần",
+                        "2 giờ / 1 lần"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b7_q3",
+                    "question": "Nguyên nhân thường gặp nhất củachảy máu não là",
+                    "options": [
+                        "Tắc mạch máu não",
+                        "Tăng huyết áp",
+                        "Dị dạng mạch máu não"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b7_q4",
+                    "question": "Nguyên nhân gây nhồi máu não là",
+                    "options": [
+                        "Tắc mạch máu não",
+                        "Vỡ mạch máu não",
+                        "Dị dạng mạch máu não"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q5",
+                    "question": "Nguyên nhân hay gặp nhất của chảy máu dưới nhện không do chấn thương",
+                    "options": [
+                        "Phình mạch hình túi.",
+                        "Dị dạng thông động-tĩnh mạch (AVMs).",
+                        "Tăng huyết áp.",
+                        "Phình mạch hình thoi."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q6",
+                    "question": "Biến chứng nguy hiểm nhất của chảy máu dưới nhện",
+                    "options": [
+                        "Co thắt mạch não.",
+                        "Chảy máu tái phát.",
+                        "Tràn dịch não.",
+                        "Hạ natri máu."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b7_q7",
+                    "question": "Biến chứng hay gặp nhất của chảy máu dưới nhện",
+                    "options": [
+                        "Co thắt mạch não.",
+                        "Chảy máu tái phát.",
+                        "Tràn dịch não.",
+                        "Hạ natri máu"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q8",
+                    "question": "Cách để nhận biết sớm các triệu chứng của đột quỵ là",
+                    "options": [
+                        "Áp dụng phương pháp T.A.F.S",
+                        "Áp dụng phương pháp S.A.F.E",
+                        "Áp dụng phương pháp T.A.S.F",
+                        "Áp dụng phương pháp F.A.S.T"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b7_q9",
+                    "question": "Anh/Chị hãy nêu các yếu tố nguy cơ gây đột quỵ não không cải biến được?",
+                    "options": [
+                        "Tuổi, giới, chủng tộc, tiền sử gia đình",
+                        "Tuổi, giới, chủng tộc, béo phì",
+                        "Tăng huyết áp, đái tháo đường, xơ vữa động mạch",
+                        "Tăng huyết áp, đái tháo đường, tiền sử gia đình"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q10",
+                    "question": "Hình ảnh cộng hưởng từ (CHT) của người bệnh cho thấy tổn thương tiểu não sau khi bị đột quỵ. Triệu chứng nào sẽ tương quan với kết quả CHT này?",
+                    "options": [
+                        "Vấn đề về thị lực",
+                        "Rối loạn thăng bằng của cơ thể",
+                        "Khó khăn về ngôn ngữ",
+                        "Suy giảm trí nhớ ngắn hạn"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b7_q11",
+                    "question": "Người người bệnh nào dưới đây có nguy cơ bị chảy máu não cao nhất?",
+                    "options": [
+                        "Một người bệnh nam 65 tuổi bị hẹp động mạch cảnh.",
+                        "Một phụ nữ 89 tuổi bị xơ vữa động mạch.",
+                        "Một người đàn ông 88 tuổi bị tăng huyết áp không kiểm soát được và có tiền sử phình động mạch não 2 năm trước đây.",
+                        "Một phụ nữ 55 tuổi bị rung nhĩ."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b7_q12",
+                    "question": "Bạn đang hỗ trợ bữa ăn cho một người bệnh đột quỵ bị liệt nửa người bên phải có rối loạn nuốt. Điều rất quan trọng là:",
+                    "options": [
+                        "Giữ đầu giường thấp hơn 30.",
+                        "Cho người bệnh nghiêng đầu sang bên phải.",
+                        "Phòng ngừa hít sặc bằng cách làm loãng thức ăn.",
+                        "Cho người bệnh ngửa cổ trong khi ăn."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b7_q13",
+                    "question": "Một người bệnh đột quỵ bị tổn thương bán cầu đại não bên phải đã qua giai đoạn cấp. Người bệnh đang có hội chứng xao lãng một bên của cơ thể. Can thiệp điều dưỡng nào bạn sẽ đưa vào kế hoạch chăm sóc người bệnh?",
+                    "options": [
+                        "Nhắc nhở người bệnh tập luyện và chạm vào cả hai bên của cơ thể hàng ngày.",
+                        "Cung cấp cho người bệnh chế độ ăn mềm, dễ nuốt.",
+                        "Yêu cầu người bệnh tập nói từng từ một.",
+                        "Thay đổi tư thế cho người bệnh 2 giờ/1 lần."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q14",
+                    "question": "Bạn cần đánh giá một người bệnh đang hồi phục sau đột quỵ. Những vấn đề nào nên được ưu tiên cho người bệnh này?",
+                    "options": [
+                        "Lo lắng về bệnh tật",
+                        "Hạn chế khả năng giao tiếp",
+                        "Giảm khả năng vận động",
+                        "Nguy cơ hít sặc"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b7_q15",
+                    "question": "Biện pháp nào dưới đây nên được đưa vào kế hoạch chăm sóc để ngăn ngừa các biến chứng của người bệnh đang hồi phục sau đột quỵ?",
+                    "options": [
+                        "Theo dõi nhịp tim.",
+                        "Sàng lọc rối loạn nuốt.",
+                        "Thay đổi tư thế cho người bệnh 2 giờ / 1 lần.",
+                        "Đo dấu hiệu sinh tồn cho người bệnh 2 giờ / 1 lần."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b7_q16",
+                    "question": "Tình huống lâm sàng: Một người có các dấu hiệu nghi ngờ đột quỵ. Người thân của họ quan sát và đánh giá theo phương pháp “F.A.S.T”. Theo bạn “S” có nghĩa là gì?",
+                    "options": [
+                        "Đột quỵ (Stroke)",
+                        "Nụ cười (Smile)",
+                        "Đối xứng (Symmetry)",
+                        "Ngôn ngữ (Speech)"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b7_q17",
+                    "question": "Tình huống lâm sàng: Một người có các dấu hiệu nghi ngờ đột quỵ. Người thân của họ quan sát và đánh giá theo phương pháp “F.A.S.T”. Theo bạn “F” có nghĩa là gì?",
+                    "options": [
+                        "Gương mặt (Face)",
+                        "Hình thể (Form)",
+                        "Nhanh (Fast)",
+                        "Chân (Feet)"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q18",
+                    "question": "Tình huống lâm sàng: Người bệnh nam giới 85 tuổi, nhập viện điều trị do nói khó, nuốt khó. Tiền sử: tang huyết áp 5 năm không điều trị thường xuyên. Khám lâm sàng, người bệnh tỉnh, liệt hoàn toàn nửa người trái, liệt VII TW trái, huyết áp 150/80 mmHg, mạch 80l/phút, nhịp thở 18 lần/phút, nhiệt độ 37 độ, Sp02: 97%, đồng tử: 3mm đều 2 bên, PXAS (+). Da khô, niêm mạc hồng, không phù, không xuất huyết dưới da, bụng mềm không chướng, không táo bón. Cân nặng: 68kg, chiều cao: 165cm (BMI: 24,98). Kết quả xét nghiệm đường máu mao mạch là 7,4 mmo/l. Chẩn đoán khi vào viện: Nhồi máu não trán đỉnh (P) do tắc ĐM não giữa (P)/ Tăng huyết áp. Theo Anh/chị, người bệnh đang có những yếu tố nguy cơ nào dưới đây gây nhồi máu não?",
+                    "options": [
+                        "Tiền sử gia đình",
+                        "Tuổi cao",
+                        "Béo phì",
+                        "Tăng huyết áp"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q19",
+                    "question": "Tình huống lâm sàng: Người bệnh nam giới 85 tuổi, nhập viện điều trị do nói khó, nuốt khó. Tiền sử: tang huyết áp 5 năm không điều trị thường xuyên. Khám lâm sàng, người bệnh tỉnh, liệt hoàn toàn nửa người trái, liệt VII TW trái, huyết áp 150/80 mmHg, mạch 80l/phút, nhịp thở 18 lần/phút, nhiệt độ 37 độ, Sp02: 97%, đồng tử: 3mm đều 2 bên, PXAS (+). Da khô, niêm mạc hồng, không phù, không xuất huyết dưới da, bụng mềm không chướng, không táo bón. Cân nặng: 68kg, chiều cao: 165cm (BMI: 24,98). Kết quả xét nghiệm đường máu mao mạch là 7,4 mmo/l. Chẩn đoán khi vào viện: Nhồi máu não trán đỉnh (P) do tắc ĐM não giữa (P)/ Tăng huyết áp. Anh/Chị cần thực hiện các chăm sóc nào dưới đây cho người bệnh ngay khi nhập viện, ngoại trừ?",
+                    "options": [
+                        "Hỗ trợ người bệnh đi lại trong phòng",
+                        "Sàng lọc rối loạn nuốt tại giường",
+                        "Cho người bệnh thở oxy",
+                        "Đặt người bệnh nằm tư thế đúng"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q20",
+                    "question": "Tình huống lâm sàng: Người bệnh nam giới 85 tuổi, nhập viện điều trị do nói khó, nuốt khó. Tiền sử: tang huyết áp 5 năm không điều trị thường xuyên. Khám lâm sàng, người bệnh tỉnh, liệt hoàn toàn nửa người trái, liệt VII TW trái, huyết áp 150/80 mmHg, mạch 80l/phút, nhịp thở 18 lần/phút, nhiệt độ 37 độ, Sp02: 97%, đồng tử: 3mm đều 2 bên, PXAS (+). Da khô, niêm mạc hồng, không phù, không xuất huyết dưới da, bụng mềm không chướng, không táo bón. Cân nặng: 68kg, chiều cao: 165cm (BMI: 24,98). Kết quả xét nghiệm đường máu mao mạch là 7,4 mmo/l. Chẩn đoán khi vào viện: Nhồi máu não trán đỉnh (P) do tắc ĐM não giữa (P)/ Tăng huyết áp. Các biện pháp phòng bệnh cần tư vấn cho người bệnh là gì?",
+                    "options": [
+                        "Luôn kiểm soát huyết áp đều đặn",
+                        "Tập luyện càng nhiều càng tốt",
+                        "Hạn chế các hoạt động xã hội",
+                        "Uống thuốc đầy đủ theo đơn"
+                    ],
+                    "correct": 3
+                }
+            ]
+        },
+        {
+            "id": "b8",
+            "title": "BÀI 8: CHĂM SÓC NGƯỜI BỆNH ĐỘNG KINH TRUYỀN THÔNG GIÁO DỤC SỨC KHỎE VỀ XỬ TRÍ NGƯỜI BỆNH TRONG VÀ SAU CƠN ĐỘNG KINH",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b8_q1",
+                    "question": "Bệnh động kinh là:",
+                    "options": [
+                        "Gây ra bởi tổn thương não khu trú.",
+                        "Một rối loạn thần kinh mãn tính.",
+                        "Coi là một rối loạn chuyển hóa.",
+                        "Gây ra bởi sốt do nhiễm trùng."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b8_q2",
+                    "question": "Phân loại bệnh động kinh theo nguyên nhân bao gồm:",
+                    "options": [
+                        "Động kinh cục bộđơn giản, phức tạp và động kinh toàn thể.",
+                        "Động kinh tăng trương lực, mất trương lực và động kinh giật cơ.",
+                        "Động kinh động bộ, toàn thể và sốt cao co giật.",
+                        "Di truyền, cấu trúc / chuyển hóa, và chưa rõ căn nguyên."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b8_q3",
+                    "question": "Phần lớn bệnh động kinh có biểu hiện cơn:",
+                    "options": [
+                        "Cục bộ.",
+                        "Mất trương lực.",
+                        "Vắng ý thức.",
+                        "Cơn toàn thể."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q4",
+                    "question": "Để đánh giá cường độ, thời gian và tần suất động kinh phải dựa vào:",
+                    "options": [
+                        "Điện não đồ.",
+                        "Cộng hưởng từ não.",
+                        "Khám thần kinh.",
+                        "Hỏi người bệnh và / hoặc người nhà."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b8_q5",
+                    "question": "Lợi ích của chọc dò thắt lưng trong chẩn đoán bệnh động kinh?",
+                    "options": [
+                        "Đánh giá động thùy thái dương.",
+                        "Tìm các bất thường nội sọ.",
+                        "Xác định vị trí ổ sinh động kinh.",
+                        "Xác định nếu nguyên nhân nhiễm trùng hệ thần kinh."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b8_q6",
+                    "question": "Tác dụng phụ nghiêm trọng liên quan đến nhóm thuốc Carbazepine là:",
+                    "options": [
+                        "Phát ban.",
+                        "Trầm cảm.",
+                        "Tăng động.",
+                        "Hội chứng Stevens-Johnson"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b8_q7",
+                    "question": "Chế độ ăn ketogen có nhiều:",
+                    "options": [
+                        "Chất béo.",
+                        "Chất lỏng.",
+                        "Protein.",
+                        "Carbohydrate."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q8",
+                    "question": "Có thể dự phòng được bệnh động kinh bằng tất cả những biện pháp sau đây, NGOẠI TRỪ:",
+                    "options": [
+                        "Giảm chấn thương sọ não.",
+                        "Vitamin C liều cao.",
+                        "Giảm lạm dụng chất.",
+                        "Giảm nhiễm trùng ở trẻ em và ăn uống độc hại."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b8_q9",
+                    "question": "Người bệnh trong cơn động kinh cần đặt canuyn mayo để",
+                    "options": [
+                        "Tránh tụt lưỡi.",
+                        "Tránh ứ đọng đờm dãi.",
+                        "Tránh cho người bệnh cắn vào lưỡi.",
+                        "Cả A, B, C."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q10",
+                    "question": "Sau cơn giật của người bệnh động kinh cần theo dõi",
+                    "options": [
+                        "Ý thức người bệnh.",
+                        "Hỏi người bệnh có nhớ những gì đã xảy ra không.",
+                        "Kiểm tra tình trạng tổn thương da của người bệnh.",
+                        "Cả A, B, C."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b8_q11",
+                    "question": "Lưu ý khi cho người bệnh động kinh ăn:",
+                    "options": [
+                        "Cho người bệnh ăn tăng cường để nhanh hồi phục.",
+                        "Cho người bệnh ăn ít và ăn từ từ để theo dõi.",
+                        "Chỉ cho người bệnh ăn qua sonde dạ dày.",
+                        "Cả A, B, C."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b8_q12",
+                    "question": "Để phòng bệnh cho người bệnh động kinh cần tư vấn",
+                    "options": [
+                        "Uống thuộc đầy đủ và tái khám định kì.",
+                        "Tránh lạm dụng rượu bia.",
+                        "Chế độ ăn uống, nghỉ ngơi, tập luyện điều độ.",
+                        "Cả A, B, C."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b8_q13",
+                    "question": "Khi bệnh nhân lên cơn giật, những việc cần làm là:",
+                    "options": [
+                        "Để NB nằm tại chỗ, đầu nghiêng sang 1 bên, tìm vật mềm kê đầu cho NB để tránh đập đầu.",
+                        "Cạy miệng, nhét vật cứng vào miệng.",
+                        "Xoa, bóp dầu cho người bệnh.",
+                        "Nới lỏng quần áo, kêu mọi người tránh xa người bệnh cho thoáng khí."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q14",
+                    "question": "Khi NB lên cơn giật những việc không được làm:",
+                    "options": [
+                        "Không di chuyển người bệnh, trói giữ người bệnh.",
+                        "Không đưa canuyn mayo vào miệng để tránh người bệnh cắn vào lưỡi.",
+                        "Không cho người bệnh thở oxy.",
+                        "Không cho người bệnh ăn uống khi chưa tỉnh hoàn toàn."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q15",
+                    "question": "Các nội dung cần tư vấn và giáo dục sức khỏe cho NB động kinh:",
+                    "options": [
+                        "Tuân thủ điều trị.",
+                        "Không cần khám định kỳ.",
+                        "Ngủ đúng giờ.",
+                        "Dùng các chất kích thích."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q16",
+                    "question": "Đối với người bệnh động kinh thì điều gì là quan trọng nhất",
+                    "options": [
+                        "Uống thuốc đúng giờ, đúng liều.",
+                        "Uống các chất kích thích.",
+                        "Tự ý giảm liều thuốc.",
+                        "Làm việc mình thích."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q17",
+                    "question": "Tình huống lâm sàng: Người bệnh nam 37 tuổi, không có tiền sử bệnh lý đặc biệt, nhập viện vì cơn co giật. Lúc đầu, xuất hiện các động tác co giật ở ngón tay cái bên trái. Trong khoảng 30 giây co giật đã lan ra toàn bộ bàn tay trái, lan lên cẳng tay trái và mặt trái. NB không thể nhớ được những gì xảy ra sau đó, nhưng vợ NB thông báo rằng NB bị ngã xuống đất và dường như toàn bộ cơ thể bên trái bị co giật. Sau cơn, NB không đáp ứng với kích thích, kéo dài trong 3 phút, sau đó tiếp tục tình trạng lú lẫn them 15 phút nữa. NB có biểu hiện cắn lưỡi và tiểu dầm trong cơn. Chẩn đoán loại cơn của người bệnh này là:",
+                    "options": [
+                        "Động kinh toàn toàn thể co cứng co giật.",
+                        "Động kinh với hành trình Jackson, toàn thể hóa thứ phát.",
+                        "Động kinh cục bộ phức tạp.",
+                        "Động kinh giật cơ."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b8_q18",
+                    "question": "Tình huống lâm sàng: Người bệnh nam 37 tuổi, không có tiền sử bệnh lý đặc biệt, nhập viện vì cơn co giật. Lúc đầu, xuất hiện các động tác co giật ở ngón tay cái bên trái. Trong khoảng 30 giây co giật đã lan ra toàn bộ bàn tay trái, lan lên cẳng tay trái và mặt trái. NB không thể nhớ được những gì xảy ra sau đó, nhưng vợ NB thông báo rằng NB bị ngã xuống đất và dường như toàn bộ cơ thể bên trái bị co giật. Sau cơn, NB không đáp ứng với kích thích, kéo dài trong 3 phút, sau đó tiếp tục tình trạng lú lẫn them 15 phút nữa. NB có biểu hiện cắn lưỡi và tiểu dầm trong cơn. Sau khi nhập viện 1 giờ, NB xuất hiện 1 cơn tương tự. Bạn được gia đình NB gọi ra giường bệnh. Hành động thích hợp là:",
+                    "options": [
+                        "Đếm thời gian cơn, gọi hỗ trợ.",
+                        "Đặt NB ở vị trí, tư thế an toàn.",
+                        "Ở lại với NB cho đến khi có ý thức trở lại.",
+                        "Tất cả những điều trên."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b8_q19",
+                    "question": "Tình huống lâm sàng: Người bệnh nam 37 tuổi, không có tiền sử bệnh lý đặc biệt, nhập viện vì cơn co giật. Lúc đầu, xuất hiện các động tác co giật ở ngón tay cái bên trái. Trong khoảng 30 giây co giật đã lan ra toàn bộ bàn tay trái, lan lên cẳng tay trái và mặt trái. NB không thể nhớ được những gì xảy ra sau đó, nhưng vợ NB thông báo rằng NB bị ngã xuống đất và dường như toàn bộ cơ thể bên trái bị co giật. Sau cơn, NB không đáp ứng với kích thích, kéo dài trong 3 phút, sau đó tiếp tục tình trạng lú lẫn them 15 phút nữa. NB có biểu hiện cắn lưỡi và tiểu dầm trong cơn. Người bệnh lên cơn co giật như trên có thể có tất cả những biến chứng sau đây, ngoại trừ:",
+                    "options": [
+                        "Bỏng và bầm tím.",
+                        "Viêm họng và viêm xoang.",
+                        "Chấn thương đầu.",
+                        "Cắn lưỡi và gãy xương."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b8_q20",
+                    "question": "Tình huống lâm sàng: Người bệnh nam 37 tuổi, không có tiền sử bệnh lý đặc biệt, nhập viện vì cơn co giật. Lúc đầu, xuất hiện các động tác co giật ở ngón tay cái bên trái. Trong khoảng 30 giây co giật đã lan ra toàn bộ bàn tay trái, lan lên cẳng tay trái và mặt trái. NB không thể nhớ được những gì xảy ra sau đó, nhưng vợ NB thông báo rằng NB bị ngã xuống đất và dường như toàn bộ cơ thể bên trái bị co giật. Sau cơn, NB không đáp ứng với kích thích, kéo dài trong 3 phút, sau đó tiếp tục tình trạng lú lẫn them 15 phút nữa. NB có biểu hiện cắn lưỡi và tiểu dầm trong cơn. Bác sĩ chỉ định một xét nghiệm quan trọng nhất để chẩn đoán bệnh ở người bệnh này. Theo bạn, xét nghiệm đó là gì:",
+                    "options": [
+                        "Ghi điện não vi tính.",
+                        "Chụp cộng hưởng từ não.",
+                        "Đường máu.",
+                        "Ghi điện tâm đồ"
+                    ],
+                    "correct": 1
+                }
+            ]
+        },
+        {
+            "id": "b9",
+            "title": "BÀI 9: CHĂM SÓC NGƯỜI BỆNH NHƯỢC CƠ",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b9_q1",
+                    "question": "Triệu chứng hay gặp đầu tiên của người bệnh nhược cơ:",
+                    "options": [
+                        "Nuốt khó.",
+                        "Sụp mi, nhìn đôi.",
+                        "Khó thở.",
+                        "Yếu chân tay."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b9_q2",
+                    "question": "Bệnh nhược cơ là một bệnh:",
+                    "options": [
+                        "Cấp tính.",
+                        "Mạn tính.",
+                        "Tự miễn.",
+                        "Cả 3 ý trên."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b9_q3",
+                    "question": "Đâu không phải là phương pháp điều trị cơ bản được sử dụng để điều trị bệnh nhược cơ:",
+                    "options": [
+                        "Điều trị triệu chứng bằng các thuốc kháng men cholinesterase.",
+                        "Điều trị miễn dịch nhanh, ngắn hạn bằng lọc huyết tương hoặc globulin miễn dịch truyền tĩnh mạch.",
+                        "Điều trị miễn dịch ngắn hạn bằng nhóm glucocorticoid và các thuốc ức chế miễn dịch khác.",
+                        "Điều trị phẫu thuật tuyến ức."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b9_q4",
+                    "question": "Người bệnh khi vào viện thường hay được thử test:",
+                    "options": [
+                        "Atropin.",
+                        "Prostigmin.",
+                        "Neostigmin.",
+                        "Adrenalin."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b9_q5",
+                    "question": "Biến chứng của bệnh nhược cơ:",
+                    "options": [
+                        "Suy hô hấp.",
+                        "Viêm phổi.",
+                        "Suy kiệt.",
+                        "Cả A,B,C."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b9_q6",
+                    "question": "Người bệnh nhược cơ thường có triệu chứng nào sau đây:",
+                    "options": [
+                        "Tăng tiết nhiều đờm rãi.",
+                        "Tăng tiết ít đờm rãi.",
+                        "Khạc nhổ liên tục.",
+                        "Phù chân tay."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b9_q7",
+                    "question": "Lập kế hoạch chăm sóc cho người bệnh nhược cơ, ngoại trừ :",
+                    "options": [
+                        "Giảm các nguy cơ có thể xảy ra cho người bệnh.",
+                        "Thực hiện đúng và chính xác các chỉ định điều trị.",
+                        "Tích cực phục hồi chức năng.",
+                        "Tư vấn – giáo dục sức khỏe."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b9_q8",
+                    "question": "Giai đoạn nào của bệnh nhược cơ có dấu hiệu khó nuốt:",
+                    "options": [
+                        "Giai đoạn 1",
+                        "Giai đoạn 2a",
+                        "Giai đoạn 2b",
+                        "Tất cả các giai đoạn trên."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b9_q9",
+                    "question": "Người bệnh nhược cơ cần phải theo dõi, ngoại trừ:",
+                    "options": [
+                        "Dấu hiệu khó thở",
+                        "Dấu hiệu nhai khó, nuốt khó",
+                        "Thay đổi tâm lí",
+                        "Giảm vận động"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b9_q10",
+                    "question": "Tuân thủ điều trị đối với người bệnh nhược cơ",
+                    "options": [
+                        "Uống thuốc đúng giờ, đúng liều.",
+                        "Không tự ý bỏ thuốc khi bệnh thuyên giảm.",
+                        "Tái khám theo đúng lịch hẹn của bác sỹ hoặc khi có bất thường.",
+                        "Cả A,B,C"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b9_q11",
+                    "question": "Người bệnh nhược cơ nên sử dụng mức muối như thế nào là phù hợp:",
+                    "options": [
+                        "<10g/ ngày",
+                        "<20g/ ngày",
+                        ">10g/ ngày",
+                        ">20g/ ngày"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b9_q12",
+                    "question": "Trong buổi tư vấn – giáo dục sức khỏe cho người bệnh nhược cơ chuẩn bị ra viện, là một điều dưỡng viên bạn sẽ tư vấn gì cho người bệnh?",
+                    "options": [
+                        "Tuân thủ điều trị.",
+                        "Phát hiện và phòng ngừa biến chứng.",
+                        "Luôn có tinh thần thoải mái và yêu đời.",
+                        "Cả A,B,C."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b9_q13",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn A, 47 tuổi. Lý do vào viện: sụp mi mắt, nhìn đôi, đôi khi có nuốt khó. TS người bệnh khỏe mạnh, có hút thuốc lá 15bao/năm. Nhận định: Người bệnh tỉnh, tiếp xúc tốt, da niêm mạc hồng, thể trạng trung bình, sụp mi mắt trái không hoàn toàn kèm nhìn đôi, buổi trưa và chiều nặng hơn buổi sáng, nuốt khó từng lúc. Khi vận động nhiều nhanh mỏi cơ, và nuốt khó hơn. Không khó thở, không đau đầu, không tê bì tay chân, không rối loạn cơ tròn. Nhịp thở đều 18 lần/ phút, mạch: 72 lần/ phút, Huyết áp: 129/70 mmHg. Chẩn đoán sơ bộ nào được nghĩ nhiều nhất sau khi hỏi bệnh và thăm khám người bệnh:",
+                    "options": [
+                        "Phình mạch não",
+                        "Viêm nhiều rễ và dây thần kinh",
+                        "Bệnh cơ",
+                        "Bệnh lí synap thần kinh - cơ."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b9_q14",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn A, 47 tuổi. Lý do vào viện: sụp mi mắt, nhìn đôi, đôi khi có nuốt khó. TS người bệnh khỏe mạnh, có hút thuốc lá 15bao/năm. Nhận định: Người bệnh tỉnh, tiếp xúc tốt, da niêm mạc hồng, thể trạng trung bình, sụp mi mắt trái không hoàn toàn kèm nhìn đôi, buổi trưa và chiều nặng hơn buổi sáng, nuốt khó từng lúc. Khi vận động nhiều nhanh mỏi cơ, và nuốt khó hơn. Không khó thở, không đau đầu, không tê bì tay chân, không rối loạn cơ tròn. Nhịp thở đều 18 lần/ phút, mạch: 72 lần/ phút, Huyết áp: 129/70 mmHg. Xét nghiệm nào cần làm sớm nhất cho người bệnh:",
+                    "options": [
+                        "Chụp cắt lớp vi tính lồng ngực.",
+                        "Test Prostigmin.",
+                        "Chọc dò Dịch não tủy.",
+                        "Tất cả các ý trên."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b9_q15",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn A, 47 tuổi. Lý do vào viện: sụp mi mắt, nhìn đôi, đôi khi có nuốt khó. TS người bệnh khỏe mạnh, có hút thuốc lá 15bao/năm. Nhận định: Người bệnh tỉnh, tiếp xúc tốt, da niêm mạc hồng, thể trạng trung bình, sụp mi mắt trái không hoàn toàn kèm nhìn đôi, buổi trưa và chiều nặng hơn buổi sáng, nuốt khó từng lúc. Khi vận động nhiều nhanh mỏi cơ, và nuốt khó hơn. Không khó thở, không đau đầu, không tê bì tay chân, không rối loạn cơ tròn. Nhịp thở đều 18 lần/ phút, mạch: 72 lần/ phút, Huyết áp: 129/70 mmHg. Người bệnh vào viện ở giai đoạn nào của bệnh nhược cơ:",
+                    "options": [
+                        "Giai đoạn 1",
+                        "Giai đoạn 2a",
+                        "Giai đoạn 2b",
+                        "Giai đoạn 3"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b9_q16",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn A, 47 tuổi. Lý do vào viện: sụp mi mắt, nhìn đôi, đôi khi có nuốt khó. TS người bệnh khỏe mạnh, có hút thuốc lá 15bao/năm. Nhận định: Người bệnh tỉnh, tiếp xúc tốt, da niêm mạc hồng, thể trạng trung bình, sụp mi mắt trái không hoàn toàn kèm nhìn đôi, buổi trưa và chiều nặng hơn buổi sáng, nuốt khó từng lúc. Khi vận động nhiều nhanh mỏi cơ, và nuốt khó hơn. Không khó thở, không đau đầu, không tê bì tay chân, không rối loạn cơ tròn. Nhịp thở đều 18 lần/ phút, mạch: 72 lần/ phút, Huyết áp: 129/70 mmHg. Phương án điều trị phù hợp nhất cho người bệnh là:",
+                    "options": [
+                        "Thay huyết tương",
+                        "Truyền Globulin miễn dịch.",
+                        "Điều trị thuốc kháng men cholinesterase phối hợp ức chế miễn dịch bằng Corticoid.",
+                        "Không điều trị thuốc chỉ vật lí trị liệu, phục hồi chức năng."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b9_q17",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn A, 47 tuổi. Lý do vào viện: sụp mi mắt, nhìn đôi, đôi khi có nuốt khó. TS người bệnh khỏe mạnh, có hút thuốc lá 15bao/năm. Nhận định: Người bệnh tỉnh, tiếp xúc tốt, da niêm mạc hồng, thể trạng trung bình, sụp mi mắt trái không hoàn toàn kèm nhìn đôi, buổi trưa và chiều nặng hơn buổi sáng, nuốt khó từng lúc. Khi vận động nhiều nhanh mỏi cơ, và nuốt khó hơn. Không khó thở, không đau đầu, không tê bì tay chân, không rối loạn cơ tròn. Nhịp thở đều 18 lần/ phút, mạch: 72 lần/ phút, Huyết áp: 129/70 mmHg. Chẩn đoán điều dưỡng phù hợp với tình huống trên là:",
+                    "options": [
+                        "Nguy cơ hít sặc liên quan đến khó nuốt do bị yếu các cơ vùng miệng và hầu họng.",
+                        "Nguy cơ hít sặc liên quan đến khó nuốt do bị liệt các cơ vùng miệng và hầu họng.",
+                        "Nguy cơ hít sặc liên quan đến khó nuốt.",
+                        "Nguy cơ hít sặc liên quan đến bệnh."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b9_q18",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn A, 47 tuổi. Lý do vào viện: sụp mi mắt, nhìn đôi, đôi khi có nuốt khó. TS người bệnh khỏe mạnh, có hút thuốc lá 15bao/năm. Nhận định: Người bệnh tỉnh, tiếp xúc tốt, da niêm mạc hồng, thể trạng trung bình, sụp mi mắt trái không hoàn toàn kèm nhìn đôi, buổi trưa và chiều nặng hơn buổi sáng, nuốt khó từng lúc. Khi vận động nhiều nhanh mỏi cơ, và nuốt khó hơn. Không khó thở, không đau đầu, không tê bì tay chân, không rối loạn cơ tròn. Nhịp thở đều 18 lần/ phút, mạch: 72 lần/ phút, Huyết áp: 129/70 mmHg. Chẩn đoán điều dưỡng phù hợp với tình huống trên là:",
+                    "options": [
+                        "Nguy cơ suy dinh dưỡng liên quan đến khả năng nhai nuốt bị hạn chế.",
+                        "Nguy cơ suy dinh dưỡng liên quan đến ăn kém.",
+                        "Nguy cơ táo bón liên quan đến hạn chế vận động.",
+                        "Nguy cơ loét liên quan đến hạn chế vận động."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b9_q19",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn A, 47 tuổi. Lý do vào viện: sụp mi mắt, nhìn đôi, đôi khi có nuốt khó. TS người bệnh khỏe mạnh, có hút thuốc lá 15bao/năm. Nhận định: Người bệnh tỉnh, tiếp xúc tốt, da niêm mạc hồng, thể trạng trung bình, sụp mi mắt trái không hoàn toàn kèm nhìn đôi, buổi trưa và chiều nặng hơn buổi sáng, nuốt khó từng lúc. Khi vận động nhiều nhanh mỏi cơ, và nuốt khó hơn. Không khó thở, không đau đầu, không tê bì tay chân, không rối loạn cơ tròn. Nhịp thở đều 18 lần/ phút, mạch: 72 lần/ phút, Huyết áp: 129/70 mmHg. Kế hoạch chăm sóc cho người bệnh trong tình huống trên, ngoại trừ:",
+                    "options": [
+                        "Giảm các nguy cơ có thể xảy ra cho người bệnh.",
+                        "Thực hiện đúng và chính xác các chỉ định điều trị.",
+                        "Đảm bảo chế độ dinh dưỡng.",
+                        "Không cần tư vấn giáo dục sức khỏe"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b9_q20",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn A, 47 tuổi. Lý do vào viện: sụp mi mắt, nhìn đôi, đôi khi có nuốt khó. TS người bệnh khỏe mạnh, có hút thuốc lá 15bao/năm. Nhận định: Người bệnh tỉnh, tiếp xúc tốt, da niêm mạc hồng, thể trạng trung bình, sụp mi mắt trái không hoàn toàn kèm nhìn đôi, buổi trưa và chiều nặng hơn buổi sáng, nuốt khó từng lúc. Khi vận động nhiều nhanh mỏi cơ, và nuốt khó hơn. Không khó thở, không đau đầu, không tê bì tay chân, không rối loạn cơ tròn. Nhịp thở đều 18 lần/ phút, mạch: 72 lần/ phút, Huyết áp: 129/70 mmHg. Người bệnh cần được tư vấn, giáo dục sức khỏe như nào là phù hợp, ngoại trừ:",
+                    "options": [
+                        "Hướng dẫn theo dõi sát lâm sàng, diễn biến của các triệu chứng, dự phòng biến chứng.",
+                        "Tư vấn bỏ thuốc lá, dự phòng cảm cúm bằng tiêm phòng virus cúm mùa hằng năm.",
+                        "Hướng dẫn người bệnh tập vận động càng nhiều càng tốt.",
+                        "Hướng dẫn người bệnh không tự ý bỏ thuốc và tái khám định kì thường xuyên"
+                    ],
+                    "correct": 2
+                }
+            ]
+        },
+        {
+            "id": "b10",
+            "title": "BÀI 10: SÀNG LỌC RỐI LOẠN NUỐT TẠI GIƯỜNG CHO NGƯỜI BỆNH ĐỘT QUỴ NÃO",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b10_q1",
+                    "question": "Rối loạn nuốt có thể dẫn đến nguy cơ gì sau đây, trừ:",
+                    "options": [
+                        "Đột quỵ",
+                        "Viêm phổi do hít sặc",
+                        "Suy dinh dưỡng",
+                        "Tăng tỉ lệ tử vong"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b10_q2",
+                    "question": "Đâu không phải là dấu hiệu của rối loạn nuốt:",
+                    "options": [
+                        "Ho, sặc",
+                        "Nuốt nước bọt khó khăn",
+                        "Kiểm soát thức ăn kém",
+                        "Thay đổi giọng nói sau khi nuốt nước bọt"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b10_q3",
+                    "question": "Thang đo SSA gồm các bước, trừ:",
+                    "options": [
+                        "Đảm bảo NB có khả năng thực hiện sàng lọc.",
+                        "Kiểm tra trước sàng lọc",
+                        "Thử nghiệm nuốt nước",
+                        "Thử nghiệm ăn đồ rắn"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b10_q4",
+                    "question": "Chống chỉ định của sàng lọc rối loạn nuốt trừ:",
+                    "options": [
+                        "Người bệnh có điểm Glasgow < 13 điểm",
+                        "Người bệnh có đặt ống NKQ/ MKQ hoặc thở máy",
+                        "Người bệnh chấn thương vùng mặt",
+                        "Người bệnh có thất ngôn Broca"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b10_q5",
+                    "question": "Làm thế nào để đánh giá người bệnh nuốt có hiệu quả hay không:",
+                    "options": [
+                        "Kiểm tra sự nâng lên của thanh quản",
+                        "Đề nghị NB nuốt nước bọt",
+                        "Đề nghị NB phát âm “ A”",
+                        "Đề nghị NB uống 5ml nước"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b10_q6",
+                    "question": "Người bệnh nam, bị đột quỵ mới nhập viện, nghi ngờ có rối loạn nuốt. Điều dưỡng đánh giá khả năng nuốt của NB. Những hành động nào của điều dưỡng là phù hợp để đánh giá tình trạng nuốt của NB này?",
+                    "options": [
+                        "Cho NB ăn bánh quy rồi quan sát xem anh ta nuốt thế nào",
+                        "Để lại một ly nước rồi dặn NB gọi lại cho điều dưỡng khi anh ta có thể uống nó",
+                        "Kích thích NB ho và sau đó xác định xem anh ta có thể nuốt nước bọt không",
+                        "Yêu cầu NB hắng giọng trước khi uống một thìa nước"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b10_q7",
+                    "question": "Bệnh nhân nam, 57 tuổi, chẩn đoán Nhồi máu não/ tăng huyết áp. Tình trạng lúc vào viện: người bệnh ý thức tỉnh, Glasgow 14 điểm, mạch 80 lần/ phút, huyết áp 140/80 mmHg, nhiệt độ 37 độ C, SpO2 95%, nghi ngờ có rối loạn nuốt. Các bước điều dưỡng cần thực hiện để đánh giá tình trạng rối loạn nuốt của người bệnh là: 1. Cho người bệnh uống nước theo yêu cầu ( lần 1: 5ml, lần 2: 5ml, lần 3: 5ml, lần cuối 50ml) và quan sát người bệnh. 2. Đánh giá sự kiểm soát nước bọt, đề nghị người bệnh ho, kiểm tra sự vận động của lưỡi. 3. Lựa chọn chế độ ăn phù hợp với kết quả sàng lọc. 4. Kiểm tra thăng bằng ngồi và kiểm soát đầu/cổ của người bệnh. 5. Đánh giá ý thức của người bệnh. Chọn đáp án đúng:",
+                    "options": [
+                        "1.2.3.4.5",
+                        "5.4.2.1.3",
+                        "5.4.3.1.2",
+                        "2.1.5.3.4"
+                    ],
+                    "correct": 1
+                }
+            ]
+        }
+    ]
+}

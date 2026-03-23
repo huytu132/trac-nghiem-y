@@ -1,0 +1,1506 @@
+{
+    "title": "KHOA SẢN_1",
+    "description": "CÂU HỎI TRẮC NGHIỆM KHOA SẢN",
+    "sections": [
+        {
+            "id": "section1",
+            "title": "I. KHOA SẢN",
+            "description": "Phần 1",
+            "questions": [
+                {
+                    "id": "q1",
+                    "question": "Hiện tượng của tử cung giúp tử cung trở lại kích thước ban đầu:",
+                    "options": [
+                        "Co thắt",
+                        "Co cứng",
+                        "Co hồi",
+                        "Co bóp"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q2",
+                    "question": "Chiều cao của thai phụ được đo như thế nào khi khám thai:",
+                    "options": [
+                        "Không cần đo khi khám thai",
+                        "Chỉ đo ở lần khám thai đầu tiên",
+                        "Trong tất cả các lần khám thai",
+                        "Đo 3 lần vào 3 quý của thai kỳ"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q3",
+                    "question": "Niêm mạc tử cung hồi phục sau:",
+                    "options": [
+                        "4 tuần",
+                        "6 tuần",
+                        "3 tuần",
+                        "5 tuần"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q4",
+                    "question": "Thời kỳ mãn kinh có các đặc điểm sau, NGOẠI TRỪ:",
+                    "options": [
+                        "Không có khả năng có thai",
+                        "Thời kỹ mãn kinh biểu hiện buồng trứng đã suy kiệt, giảm nhạy cảm trước sự kích thích của các hormone hướng sinh dục",
+                        "Tuổi mãn kinh trung bình là 45-50 tuổi",
+                        "Tăng ham muốn sinh dục"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q5",
+                    "question": "Đặc điểm chuyển dạ đẻ thai chết lưu:",
+                    "options": [
+                        "Rau sổ chậm",
+                        "Cơn co không đều, lúc mạnh lúc yếu",
+                        "Cuộc đẻ dễ băng huyết, nhiễm khuẩn",
+                        "Đầu ối phồng to"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q6",
+                    "question": "Thai nhi đủ tháng có lượng nước ối trung bình là:",
+                    "options": [
+                        "1000ml",
+                        "1500ml",
+                        "500ml",
+                        "400ml"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q7",
+                    "question": "Làm tổ của trứng là hiện tượng trứng khoét lớp nào của tử cung để chui vào?",
+                    "options": [
+                        "Cơ đan chéo",
+                        "Niêm mạc",
+                        "Cơ vòng",
+                        "Thanh mạc"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q8",
+                    "question": "Khi có thai lượng huyết tương trong máu mẹ tăng:",
+                    "options": [
+                        "30%",
+                        "50%",
+                        "40%",
+                        "30-40%"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q9",
+                    "question": "Để tăng hấp thu, viên sắt nên được uống cùng với:",
+                    "options": [
+                        "vitamin C",
+                        "vitamin D",
+                        "Acid folic",
+                        "Vitamin K"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q10",
+                    "question": "Dung dịch vệ sinh phụ nữ được sử dụng cho:",
+                    "options": [
+                        "Phụ nữa thường xuyên ra khí hư nhiều",
+                        "Những phụ nữ đã được thăm khám và có đơn của bác sĩ",
+                        "Tất cả phụ nữ trong độ tuổi sinh sản",
+                        "Tất cả phụ nữ trong thời kì hành kinh"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q11",
+                    "question": "Khi có thai hoàng thể thai nghén thường tồn tại trong thời gian:",
+                    "options": [
+                        "2 tháng",
+                        "3 tuần",
+                        "4 tuần",
+                        "4 tháng"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q12",
+                    "question": "Điều cần làm odois với một thai phụ nghi ngờ thai chết trong tử cung:",
+                    "options": [
+                        "Xét nghiệm Fibrinogen",
+                        "Xác định chắc chắn thai còn sống hay đã chết",
+                        "Xét nghiệm công thức máu",
+                        "Khám lâm sàng"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q13",
+                    "question": "Kinh nguyệt là hiện tượng chảy máu từ:",
+                    "options": [
+                        "Tất cả niêm mạc tử cung",
+                        "Lớp đáy của niêm mạc tử cung",
+                        "Cơ tử cung",
+                        "Lớp nông của niêm mạc tử cung"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q14",
+                    "question": "Hiện tượng mở cổ tử cung khi chuyển dạ là:",
+                    "options": [
+                        "Giãn cơ tử cung",
+                        "Giãn lỗ trong cơ tử cung",
+                        "Giãn lỗ trong và lỗ ngoài cổ tử cung",
+                        "Giãn lỗ ngoài cổ tử cung"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q15",
+                    "question": "Chăm sóc sản phụ trong ngày đầu sau đẻ, cần đặc biệt theo dõi tình trạng:",
+                    "options": [
+                        "Trung, đại tiện",
+                        "Nhiễm khuẩn hậu sản",
+                        "Xuống sữa",
+                        "Chảy máu sau đẻ"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q16",
+                    "question": "Nhiệt độ phòng nằm của trẻ bình thường tốt nhất vào khoảng:",
+                    "options": [
+                        "20-25 độ C",
+                        "25-28 độ C",
+                        "28-30 độ C",
+                        "30-32 độ C"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q17",
+                    "question": "Thời gian nên tránh thai sau chửa trứng là:",
+                    "options": [
+                        "2 năm",
+                        "1 tuần",
+                        "6 tháng",
+                        "6 tuần"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q18",
+                    "question": "Dung dịch để vệ sinh rốn hàng ngày:",
+                    "options": [
+                        "Nước sạch",
+                        "Cồn 70 độ",
+                        "Cồn 90 độ",
+                        "Cồn iod"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q19",
+                    "question": "Bà mẹ sau sinh 4 tháng, chưa hành kinh trở lại và đang nuôi con hoàn toàn bằng sữa mẹ. Biện pháp tránh thai nào chị ấy không được áp dụng?",
+                    "options": [
+                        "Vô kinh cho con bú",
+                        "Thuốc viên tránh thai hằng ngày",
+                        "Xuất tinh ngoài âm đạo",
+                        "Thuốc tránh thai chỉ có Progestin"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q20",
+                    "question": "Lượng máu kinh trung bình của một chu kỳ kinh nguyệt bình thường khoảng:",
+                    "options": [
+                        "120-150 ml",
+                        "trên 100ml",
+                        "40-100ml",
+                        "Dưới 40ml"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q21",
+                    "question": "Vi chất dự phòng nguy cơ dị tật ống thần kinh của thai nhi:",
+                    "options": [
+                        "Canxi",
+                        "Sắt",
+                        "Vitamin B9",
+                        "DHA"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q22",
+                    "question": "thuốc gây co tử cung sau đẻ không bao gồm:",
+                    "options": [
+                        "Oxytocin",
+                        "Ergotamin",
+                        "Spasmaverin",
+                        "Duratocin"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q23",
+                    "question": "Đặc điểm của cơn co thành bụng:",
+                    "options": [
+                        "Xuất hiện từ cuối quá trình mang thai",
+                        "Theo ý muốn của sản phụ",
+                        "Trước thưa, sau mau",
+                        "Trước ngắn, sau dài"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q24",
+                    "question": "Với mẫu nước tiểu ngẫu nhiên, protein niệu gọi là dương tính khi có ít nhất:",
+                    "options": [
+                        "0,3 g/l",
+                        "0,4 g/l",
+                        "0,1 g/l",
+                        "0,5 g/l"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q25",
+                    "question": "Khi nhận định sản phụ sau đẻ ngày thứ 3, chỉ sổ quan trọng nhất phát hiện nhiễm khuẩn là:",
+                    "options": [
+                        "Da, niêm mạc",
+                        "Mạch",
+                        "Nhiệt độ",
+                        "Huyết áp"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q26",
+                    "question": "Sau khi sinh, trung bình mỗi ngày tử cung co lại được:",
+                    "options": [
+                        "4cm",
+                        "2cm",
+                        "1cm",
+                        "3cm"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q27",
+                    "question": "Dịch tiết âm đạo trong các trường hợp u xơ tử cung thường là:",
+                    "options": [
+                        "Loãng như nước",
+                        "Lẫn máu",
+                        "Lẫn mủ",
+                        "Không có gì đặc biệt"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q28",
+                    "question": "Sau sinh các cơ quan sinh dục của sản phụ sẽ dần trở lại bình thường trừ:",
+                    "options": [
+                        "Vú",
+                        "Âm hộ",
+                        "Tử cung",
+                        "Buồng trứng"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q29",
+                    "question": "Sau đẻ, lỗ trong cổ tửng cung thường:",
+                    "options": [
+                        "Đóng sau 2 tuần",
+                        "Đóng sau lỗ ngoài",
+                        "Đóng trước lỗ ngoài",
+                        "Đóng sau 3 tuần"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q30",
+                    "question": "Phân loại mức độ nặng nhẹ của tiền sản giật chủ yếu dựa vào:",
+                    "options": [
+                        "Mức độ tăng huyết áp",
+                        "Mức độ Protein niệu",
+                        "Mức độ phù",
+                        ""
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q31",
+                    "question": "Bao cao su phù hợp nhất cho đối tượng nào sau đây:",
+                    "options": [
+                        "Có bệnh lây truyền qua đường tình dục",
+                        "Đang cho con bú, hay đau bụng tiểu khung",
+                        "Kinh nhiều, đau bụng kinh",
+                        "Kinh ít, kinh thưa"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q32",
+                    "question": "Trước một thai phụ nghi ngờ bị rau bongn non, xét nghiệm nào dưới đây có giá trị chẩn đoán nhất:",
+                    "options": [
+                        "Siêu âm",
+                        "Thử nhóm máu",
+                        "Làm công thức máu",
+                        "Thử nước tiểu tìm protein"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q33",
+                    "question": "Các phương pháp tránh thai dùng chon nam giới sau đây, phương pháp nào có tác dụng ngừa thai cao nhất:",
+                    "options": [
+                        "Giao hợp gián đoạn",
+                        "Bao cao su",
+                        "Thắt và cắt ống dẫn tinh",
+                        "Các phương pháp có tác dụng như nhau"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q34",
+                    "question": "Với chu kỳ kinh nguyệt 35 ngày, hiện tượng phóng noãn thường xảy ra vào:",
+                    "options": [
+                        "Ngày thứ 14",
+                        "Ngày thứ 18",
+                        "Ngày thứ 16",
+                        "Ngày thứ 21"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q35",
+                    "question": "Để đánh giá chính xác tần số, cường độ và thời gian cơn co tử cung trên lâm sàng cần theo dõi ít nhất 10 phút bằng cách:",
+                    "options": [
+                        "Đặt tay trên bụng sản phụ tương ứng với đáy tử cung",
+                        "Thăm âm đạo sản phụ",
+                        "Hỏi về cảm giác đau của sản phụ",
+                        "Theo dõi qua máy monitoring sản khoa"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q36",
+                    "question": "Người phụ nữa có thai > 5 tháng ra máu đen ít một, nghe tim thai không thấy, tử cung nhỏ dần so với tuổi thai, vú tiết sữa non, nên nghĩ đến:",
+                    "options": [
+                        "Chửa ngoài tử cung",
+                        "Chửa trứng",
+                        "Dọa sảy thai",
+                        "Thai chết lưu"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q37",
+                    "question": "Thời gian xuống sữa ở sản phụ con rạ:",
+                    "options": [
+                        "Ngay sau khi đẻ",
+                        "Sau đẻ 1-2 ngày",
+                        "Sau đẻ 2-3 ngày",
+                        "Sau đẻ 3-4 ngày"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q38",
+                    "question": "Gọi là sụt cân sinh lý khi trọng lượng cơ thể của trẻ giảm:",
+                    "options": [
+                        "10%",
+                        "10-15%",
+                        "15%",
+                        "6-9%"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q39",
+                    "question": "Acid folic được khuyến cáo sử dụng cho phụ nữ có thai từ thời điểm:",
+                    "options": [
+                        "Ngay khi phát hiện có thai",
+                        "Qúy 2 của thai kì",
+                        "Trước khi dự định có thai 1 tháng",
+                        "Có triệu chứng nôn nghén"
+                    ],
+                    "correct":2
+                },
+                {
+                    "id": "q40",
+                    "question": "Thai chết lưu có thể gây biến chứng:",
+                    "options": [
+                        "Sản giật",
+                        "Rau bong non",
+                        "Rau tiền đạo",
+                        "Rối loạn đông máu"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q41",
+                    "question": "Khối u buồng trứng ở độ tuổi nào sau đây có nguy cơ ung thư cao nhất:",
+                    "options": [
+                        "10-19 tuổi"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q42",
+                    "question": "Cơ chế chính của tránh thai bằng dụng cụ tử cung là:",
+                    "options": [
+                        "Ức chế phóng noãn",
+                        "Ngăn cản làm tổ",
+                        "Ngăn cản sự di chuyển của tinh trùng",
+                        "Ngăn không cho noãn gặp tinh trùng"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q43",
+                    "question": "Để theo dõi co hồi tử cung trên lâm sàng cần:",
+                    "options": [
+                        "Nhìn, sờ tử cung",
+                        "Sờ tử cung, gõ vùng đục để xác định ranh giới tử cung",
+                        "Đờ tử cung trên khớp vệ sau khi sờ xác định đáy tử cung",
+                        "Gõ, đo chiều cao tử cung trên khớp vệ"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q44",
+                    "question": "Tuổi thai thường được tính dựa vào:",
+                    "options": [
+                        "Ngày thai máy",
+                        "Ngày giao hợp",
+                        "Ngày đầu tiên của kỳ kinh cuối cùng",
+                        "Ngày thụ tinh"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q45",
+                    "question": "Thuốc viên tránh thai hàng ngày phù hợp nhất cho đối tượng nào sau đây:",
+                    "options": [
+                        "Kinh nhiều, đau bụng kinh",
+                        "Có tiền sử tắc mạch chi",
+                        "Kinh ít, kinh thưa",
+                        "Đang cho con bú, hay đau bụng tiểu khung"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q46",
+                    "question": "Sản phụ không có biểu hiện sốc, chảy máu ở âm đạo và có tiền sử sản giật, siêu âm có hình ảnh khối máu tụ sau rau nhỏ, lượng Fibrinogen bình thường, nên nghĩ đến:",
+                    "options": [
+                        "Vỡ tử cung",
+                        "Rau bong non thể nặng",
+                        "Thai chết lưu",
+                        "Rau bong non thể nhẹ"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q47",
+                    "question": "Thời gian của mỗi cơn co tử cung khi mới chuyển dạ:",
+                    "options": [
+                        "15-20 giây",
+                        "5-10 giây",
+                        "30-45 giây",
+                        "45-60 giây"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q48",
+                    "question": "Các biện pháp được khuyến cáo đối với thai phụ bị tiền sản giật nhẹ bao gồm:",
+                    "options": [
+                        "Thuốc hạ huyết áp Aldomet",
+                        "Magienium sulfate",
+                        "Nghỉ ngơi, ăn giảm muốn và theo dõi sát",
+                        "Dùng thuốc lợi tiểu để giảm phù"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q49",
+                    "question": "Lỗ trong cổ tử cung đóng ngày:",
+                    "options": [
+                        "6 ngày",
+                        "3 ngày",
+                        "4 ngày",
+                        "5 ngày"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q50",
+                    "question": "Thuốc có tác dụng co hồi tử cung là:",
+                    "options": [
+                        "Papaverin",
+                        "Oxytocin",
+                        "Magne B6",
+                        "Magne sulfat"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q51",
+                    "question": "Thai phụ ra máu âm đạo vào lúc thai 7 tháng ít một rồi tự hết và tái phát từng đợt, thăm khám âm đạo cảm giác sờ thấy màng rau, nên nghĩ đến:",
+                    "options": [
+                        "Dọa đẻ non",
+                        "Thai chết lưu",
+                        "Chửa trứng",
+                        "Rau bám thấp"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q52",
+                    "question": "Khi thực hiện khám thai có mấy bước:",
+                    "options": [
+                        "6 bước",
+                        "8 bước",
+                        "9 bước",
+                        "7 bước"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q53",
+                    "question": "Khi nhận định sản phụ sau đẻ trong vòng 6 giờ, chỉ số giúp phát hiện chảy máu sau đẻ là:",
+                    "options": [
+                        "Da, niêm mạc",
+                        "Huyết áp",
+                        "Nhiệt độ",
+                        "Mạch"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q54",
+                    "question": "Thời điểm xuất hiện các cơn co thành bụng là giai đoạn nào của chuyển dạ:",
+                    "options": [
+                        "Giai đoạn IV",
+                        "Giai đoạn II",
+                        "Giai đoạn III",
+                        "Giai đoạn I"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q55",
+                    "question": "Vào cuối giai đoạn I, sản phụ thường phải trải qua bao nhiêu cơn co tử cung trong 10 phút:",
+                    "options": [
+                        "4 cơn",
+                        "5 cơn",
+                        "2 cơn",
+                        "3 cơn"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q56",
+                    "question": "Với mẫu nước tiểu 24 giờ, protein niệu gọi là dương tính khi có ít nhất:",
+                    "options": [
+                        "0,1 g/l",
+                        "0,2 g/l",
+                        "0,3 g/l",
+                        "0,4 g/l"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q57",
+                    "question": "Sử dụng postinor trong tránh thai khẩn cấp, chỉ có tác dụng tránh thai khi uống viên thứ nhất sau giao hợp trong vòng:",
+                    "options": [
+                        "72 giờ",
+                        "36 giờ",
+                        "48 giờ",
+                        "24 giờ"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q58",
+                    "question": "Phương pháp để chẩn đoán chính xác sớm rau tiền đạo:",
+                    "options": [
+                        "Khám lâm sàng",
+                        "Siêu âm xác định vị trí rau bám",
+                        "Xét nghiệm máu",
+                        "Hỏi tiền sử sản khoa"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q59",
+                    "question": "Để chẩn đoán sớm tiền sản giật trong thai kì cần phải:",
+                    "options": [
+                        "Theo dõi cân nặng thường xuyên",
+                        "Thử nước tiểu định kì",
+                        "Đo huyết áp",
+                        "Làm tốt công tác quản lý thai nghén ở mọi tuyến"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q60",
+                    "question": "Thuốc tránh thai khẩn cấp cần được uống ngay càng sớm càng tốt sau giao hợp không được bảo vệ, trong vòng:",
+                    "options": [
+                        "12 giờ",
+                        "72 giờ",
+                        "24 giờ",
+                        "48 giờ"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q61",
+                    "question": "Trong 6 giờ đầu sau đẻ, biến cố hay gặp nhất với bà mẹ là:",
+                    "options": [
+                        "Nhiễm khuẩn",
+                        "Chảy máu",
+                        "Mệt mỏi",
+                        "Trầm cảm sau sinh"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q62",
+                    "question": "Dấu hiệu “con ngươi” khi khám âm đạo người phụ nữ bằng mỏ vịt là dấu hiệu của hiện tượng sinh lý:",
+                    "options": [
+                        "Chuẩn bị phóng noãn",
+                        "Phóng noãn được 3 ngày",
+                        "Nang noãn bắt đầu phát triển",
+                        "Chuẩn bị hành kinh"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q63",
+                    "question": "Thời gian của mỗi cơn co tử cung khi mới chuyển dạ:",
+                    "options": [
+                        "5-10 giây",
+                        "45-60 giây",
+                        "15-20 giây",
+                        "30-45 giây"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q64",
+                    "question": "Trong nửa sau của thai khì, không còn dấu hiệu:",
+                    "options": [
+                        "Nghén",
+                        "Mất kinh",
+                        "Thay đổi ở vú",
+                        "Bụng to dần lên"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q65",
+                    "question": "Một phụ nữ đang có thai, ngày kinh cuối cùng của chị là 20/07/2021, ngày dự kiến sinh của chị sẽ là:",
+                    "options": [
+                        "27/4/2022",
+                        "20/4/2022",
+                        "30/04/2022",
+                        "17/05/2022"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q66",
+                    "question": "Thời gian tắm cho trẻ sơ sinh nên là",
+                    "options": [
+                        "Từ 5-10 phút",
+                        "Dưới 5 phút",
+                        "Từ 7-10 phút",
+                        "Từ 5-7 phút"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q67",
+                    "question": "Thời gian nên cho trẻ bú mẹ hoàn toàn:",
+                    "options": [
+                        "6 tháng tuổi",
+                        "5 tháng tuổi",
+                        "12 tháng tuổi",
+                        "4 tháng tuổi"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q68",
+                    "question": "Đặc điểm về xóa mở cổ tử cung của sản phụ chuyển dạ đẻ con so:",
+                    "options": [
+                        "Mở xong rồi xóa",
+                        "Xóa xong rồi mở",
+                        "Xóa một nửa rồi mở",
+                        "Vừa xóa vừa mở"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q69",
+                    "question": "Rau bong non thường đi kèm với bệnh lý:",
+                    "options": [
+                        "Suy tim",
+                        "Nhiễm trùng đường tiểu",
+                        "Cao huyết áp",
+                        "Sốt rét"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q70",
+                    "question": "Thái độ xử trí thai chết lưu tại y tế cơ sở là:",
+                    "options": [
+                        "Chỉ chuyển tuyến nếu chảy máu nhiều",
+                        "Chuyển tuyến",
+                        "Nếu không chảy máu thì nạo thai lưu",
+                        "Nạo thai lưu"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q71",
+                    "question": "Cơ chế chính của tránh thai bằng thuốc viên phối hợp là:",
+                    "options": [
+                        "Ức chế phóng noãn",
+                        "Ngăn cản làm tổ",
+                        "Ngăn cản sự di chuyển của tinh trùng",
+                        "Ngăn không cho noãn gặp tinh trùng"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q72",
+                    "question": "Thứ tự 4 giai đoạn của 1 chu kỳ kinh nguyệt là:",
+                    "options": [
+                        "Bong niêm mạc tử cung, phát triển nang noãn, phóng noãn, hoàng thể",
+                        "Phóng noãn, hoàng thể, bong niêm mạc tử cung, phát triển nang noãn",
+                        "Phát triển nang noãn, phóng noãn, hoàng thể, bong niêm mạc tử cung",
+                        "Hoàng thể, bong niêm mạc tử cung, phát triển nang noãn, phóng noãn"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q73",
+                    "question": "Yếu tố không giúp trứng di chuyển về buồng tử cung:",
+                    "options": [
+                        "Nhu động ống dẫn trứng",
+                        "Chuyển động từ ngoài vào trong của những mao niêm mạc ống dẫn trứng",
+                        "Chất dịch nhày của cổ tử cung vào ngày phóng noãn",
+                        "Luồng chất dịch chẩy từ loa vòi trứng về buồng trứng"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q74",
+                    "question": "Dịch tiết âm đạo trong viêm âm đạo do nấm có biểu hiện:",
+                    "options": [
+                        "Đặc, màu xám trắng",
+                        "Đặc, bột trắng như cặn sữa",
+                        "Loãng, màu vàng nhạt",
+                        "Đặc, có mủ"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q75",
+                    "question": "Sản phụ ra máu ồ ạt đỏ tươi vào lúc chuyển dạ để kèm theo tim thai suy, thăm âm đạo cổ tử cung mở <2cm, sờ thấy mũi rau, nên nghĩ:",
+                    "options": [
+                        "Rau tiền đạo trung tâm",
+                        "Rau bám mép",
+                        "Rau bám thấp",
+                        "Rau bám bên"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q76",
+                    "question": "Một phụ nữ muốn tránh thai, trong tiền sử đã bị chửa ngoài tử cung một lần, biên pháp tránh thai không nên sử dụng:",
+                    "options": [
+                        "Dụng cụ tử cung",
+                        "Bao cao su",
+                        "Thuốc tránh thai tiêm",
+                        "Thuốc tránh thai uống"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q77",
+                    "question": "Đặc điểm ra máu kinh nguyệt là:",
+                    "options": [
+                        "Ngày đầu ít, ngày giữa ra nhiều, ngày cuối ra ít",
+                        "Ngày đầu ra nhiều, ngày giữa ra nhiều, ngày cuối ra ít",
+                        "Ngày đầu ra ít, ngày giữa ra ít, ngày cuối ra nhiều",
+                        "Ngày đầu ra nhiều, ngày giữa ra ít, ngày cuối ra ít"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q78",
+                    "question": "Khi người phụ nữa chậm kinh nghén và ra máu âm đạo bung trướng, thăm âm đạo thấy dấu hiệu “tử cung bơi trong nước” nên nghĩ:",
+                    "options": [
+                        "Chửa ngoài tử cung vỡ",
+                        "Chửa trứng",
+                        "Chửa ngoài tử cung thể huyết tụ thành nang",
+                        "Viêm phần phụ"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q79",
+                    "question": "Hormon nào sau đây có vai trò quan trọng trong việc bài tiết sữa của sản phụ sau đẻ?",
+                    "options": [
+                        "Progesteron",
+                        "Estrogen",
+                        "HCG",
+                        "Prolactin và Oxytocin"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q80",
+                    "question": "Chú ý khi chăm sóc rốn cho trẻ sơ sinh:",
+                    "options": [
+                        "Để ngỏ rốn, không băng",
+                        "Băng hàng ngày, để ngỏ về đêm",
+                        "Băng rốn càng kín càng tốt",
+                        "Băng rốn xen kẽ ngỏ rốn"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q81",
+                    "question": "Thuốc được chỉ định sớm nhất cho trẻ sơ sinh bình thường là:",
+                    "options": [
+                        "Vaccin viêm gan B",
+                        "Vaccin BCG",
+                        "Vitamin K",
+                        "Vitamin D"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q82",
+                    "question": "Phụ nữ trên 35 tuổi, nghiện thuốc lá thì được khuyên không nên dùng biện pháp tránh thai nào sau đây:",
+                    "options": [
+                        "Đặt dụng cụ tử cung",
+                        "Triệt sản",
+                        "Viên ngừa thai chứ Progesteron đơn thuần",
+                        "Viên ngừa thai dạng kết hộ"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q83",
+                    "question": "Vị trí hay gặp nhất của chửa ngoài tử cung:",
+                    "options": [
+                        "Cổ tử cung",
+                        "Buồng trứng",
+                        "Ổ bụng",
+                        "Vòi trứng"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q84",
+                    "question": "Tác dụng của xoa đáy tử cung 15 phút một lần trong 2 giờ đầu:",
+                    "options": [
+                        "Giarm đau do co bóp tử cung",
+                        "Làm cho bà mẹ dễ chịu",
+                        "Kích thích sữa về sớm hơn",
+                        "Giúp tử cung co chắc giảm nguy cơ chảy máu"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q85",
+                    "question": "Cơ chế tác dụng của bao cao su là:",
+                    "options": [
+                        "Cản trở sự di chuyển của trứng",
+                        "Ức chế phóng noãn",
+                        "Ngăn cản thụ tinh",
+                        "Ngăn cản làm tổ của trứng"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q86",
+                    "question": "Sau sinh, bao nhiêu lâu sản phụ có thể được ăn:",
+                    "options": [
+                        "Ngay sau sinh",
+                        "Sau sinh 2 giờ",
+                        "Sau sinh 6 giờ",
+                        "Sau sinh 4 giờ"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q87",
+                    "question": "U nang buồng trứng cơ năng là những u:",
+                    "options": [
+                        "Phát triển chậm, không bao giờ mất",
+                        "Lớn nhanh, không bao giờ mất",
+                        "Sinh ra do tổn thương thực thể giải phẫu buồng trứng",
+                        "Lơn nhanh, mất sớm, chỉ tồn tại trong vài chu kỳ kinh"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q88",
+                    "question": "Sản phụ có biểu hiện sốc rõ, chảy máu ở âm đạo nhiều và có tiền sản giật, tử cung co cứng như gỗ, định lượng Fibrinogen giảm nhiều, nên nghĩ đến:",
+                    "options": [
+                        "Rau bong non thể nhẹ",
+                        "Rau bong non thể nặng",
+                        "Thai chết lưu",
+                        "Vỡ tử cung"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q89",
+                    "question": "Hiện tượng uốn khuôn của thai trong chuyển dạ:",
+                    "options": [
+                        "giúp thai lọt dễ hơn",
+                        "giúp sản phụ đỡ mệt mỏi",
+                        "giúp sản phụ dễ rặn đẻ",
+                        "giúp thai nhận được nhiều oxy từ mẹ"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q90",
+                    "question": "Khi có thai người phụ nữa sẽ tăng cân trung bình 1 tuần là:",
+                    "options": [
+                        ">2kg/tuần",
+                        "0,5 kg/tuần",
+                        "2 kg/tuần",
+                        "1,5 kg/tuần"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q91",
+                    "question": "Những yếu tố nguy cơ từ bên ngoài có thể gây dị dạng cho thai nhi nhiều nhất vào thời gian:",
+                    "options": [
+                        "Ngay khi vừa thụ tinh xong",
+                        "Trong thời kỳ sắp xếp tổ chức",
+                        "Trong giai đoạn di chuyển của trứng vào tử cung",
+                        "Ngay khi trứng vừa làm tổ"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q92",
+                    "question": "Đặc điểm của dịch tiết âm đạo bình thường:",
+                    "options": [
+                        "Dịch không màu, màu xám",
+                        "Dịch đục, loãng, không màu",
+                        "Dịch trong, loãng, không màu",
+                        "Dịch trong, đặc, không màu"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q93",
+                    "question": "Dấu hiệu chảy máu trong trường hợp rau tiền đạo trung tâm thường vào thời điểm:",
+                    "options": [
+                        "Khi chuyển dạ",
+                        "tuần thứ 36",
+                        "Tuần thứ 30",
+                        "Tuần thứ 28"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q94",
+                    "question": "Từ sau tháng thứ 3 của thai kỳ, Estrogen và Progesteron do cơ quan nào sản xuất:",
+                    "options": [
+                        "Thận",
+                        "Rau thai",
+                        "Buồng trứng",
+                        "Niêm mạc tử cung"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q95",
+                    "question": "Công việc nào không cần thiết phải thực hiện cho tất cả các lần khám thai:",
+                    "options": [
+                        "Đo huyết Áp",
+                        "Xác định cân nặng",
+                        "Đếm mạch",
+                        "Đo chiều cao"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q96",
+                    "question": "Nội tiết do nang noãn tiết ra là:",
+                    "options": [
+                        "Estrogen và Progesteron",
+                        "FSH, LH",
+                        "Prolactin",
+                        "Oxytocin"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q97",
+                    "question": "Thuốc được sử dụng để điều trị tiền sản giật và sản giật là:",
+                    "options": [
+                        "Magne sulfat",
+                        "Misoprostol",
+                        "Magne B6",
+                        "Canxi"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q98",
+                    "question": "Sau khi rụng trứng thì trứng vẫn còn khả năng thụ tinh trong thời gian tối đa là:",
+                    "options": [
+                        "36 giờ",
+                        "12 giờ",
+                        "24 giờ",
+                        "48 giờ"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q99",
+                    "question": "Các câu sau đây về bao cao su đều đúng, NGOẠI TRỪ:",
+                    "options": [
+                        "BCS ngăn cản không cho tinh trùng gặp noãn",
+                        "BCS dễ sử dụng, sẵn có, giá rẻ",
+                        "BCS không có tác dụng phụ",
+                        "BCS có tác dụng phòng chống các bệnh lây truyền qua đường tình dục"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q100",
+                    "question": "Không thuận lợi của bao cao su là:",
+                    "options": [
+                        "Luôn phải sẵn có",
+                        "Hiệu quả tránh thai không cao",
+                        "Khó sử dụng",
+                        "Có nhiều tác dụng phụ"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q101",
+                    "question": "Sản phụ ngay sau sinh không nên ăn:",
+                    "options": [
+                        "Sữa nóng",
+                        "Sữa lạnh",
+                        "Cơm",
+                        "Cháo"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q102",
+                    "question": "Đặc điểm của dịch âm đạo của chuyển dạ có hiện tượng vỡ ối:",
+                    "options": [
+                        "Màu đỏ tươi",
+                        "Ra dịch nhầy hồng",
+                        "Nước, nhiều, trong",
+                        "Số lượng ít, có màu, hôi"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q103",
+                    "question": "Thời gian khối cầu an toàn tồn tại sau đẻ:",
+                    "options": [
+                        "6 giờ",
+                        "4 giờ",
+                        "2 giờ",
+                        "24 giờ"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q104",
+                    "question": "Viên tránh thai kết hợp là sự lựa chọn tốt cho phụ nữ:",
+                    "options": [
+                        "Tăng huyết áp",
+                        "Đang dùng thuốc chống trầm cảm",
+                        "Tiểu đường",
+                        "Chu kỳ kinh nguyệt ngắn, lượng kinh nhiều"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q105",
+                    "question": "Đoạn dưới tử cung được thành lập từ bộ phận nào:",
+                    "options": [
+                        "Thân tử cung",
+                        "Cổ tử cung",
+                        "Đáy tử cung",
+                        "Eo tử cung"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q106",
+                    "question": "Trong 3 ngày đầu sau đẻ, sự thay đổi lớn nhất của cơ thể người phụ nữ diễn ra ở:",
+                    "options": [
+                        "Toàn thân",
+                        "Đường sinh dục",
+                        "Huyết động",
+                        "Vú"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q107",
+                    "question": "Hình dáng tử cung trong 3 ngày đầu thai kỳ:",
+                    "options": [
+                        "Hình trứng, cực nhỏ ở dưới",
+                        "Hình cầu",
+                        "Hình tròn",
+                        "Hình trứng, cực nhỏ ở trên"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q108",
+                    "question": "Hormon nào sau đây có giá trị để chẩn đoán thai nghén sớm:",
+                    "options": [
+                        "Progesteron",
+                        "Hcg",
+                        "FSH",
+                        "Estrogen"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q109",
+                    "question": "Dấu hiệu của bí tiểu sau đẻ là:",
+                    "options": [
+                        "Sau đẻ 4 giờ chưa đi tiểu được",
+                        "Sau đẻ 8 giờ chưa đi tiểu được",
+                        "Sau đẻ 6 giờ chưa đi tiểu được",
+                        "Sau đẻ 12 giờ chưa đi tiểu được"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q110",
+                    "question": "Khi khai thác tiền sử sản khoa của thai phụ (PARA) chữ cái P là:",
+                    "options": [
+                        "Số lần sinh con đủ tháng",
+                        "Số lần sinh con",
+                        "Số lần sinh con sống",
+                        "Số lần sinh con đủ tháng sống"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q111",
+                    "question": "Thời điểm đầu tiên cần đi khám thai:",
+                    "options": [
+                        "Khi thai 8 tuần",
+                        "Khi thai 12 tuần",
+                        "Khi thai 4 tuần",
+                        "Ngay khi phát hiện có thai"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q112",
+                    "question": "Sử dụng viên portinor 75mcg trong tránh thai khẩn cấp, dùng viên thứ hai sau viên thứ nhất là:",
+                    "options": [
+                        "6 giờ",
+                        "10 giờ",
+                        "8 giờ",
+                        "12 giờ"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q113",
+                    "question": "Bình thường vào ngày thứ 6 sau đẻ, sản dịch có màu:",
+                    "options": [
+                        "Đỏ tươi",
+                        "Đỏ thẫm",
+                        "Dịch nhầy trong",
+                        "Hồng nhạt"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q114",
+                    "question": "Người phụ nữ bị hành kinh trong quá trình đang điều trị viêm âm đạo bằng viên đặt âm đạo nên:",
+                    "options": [
+                        "Bỏ đơn thuốc và đi khám lại sau khi sạch kinh",
+                        "Dừng đặt thuốc trong thời kì hành kinh và đặt tiếp sau đó",
+                        "Không cần đặt nốt đơn thuốc nếu thấy tình trạng viêm âm đạo đã ổn",
+                        "Đợi sạch kinh xong sẽ đặt lại từ đầu theo đơn thuốc"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q115",
+                    "question": "Nguyên nhân gây chửa ngoài tử cung hay gặp nhất là:",
+                    "options": [
+                        "Vòi trứng bị gấp khúc",
+                        "Chít hẹp bẩm sinh ở vòi trứng",
+                        "Viêm nhiễm tử cung, vòi trứng",
+                        "Vòi trứng bị khối u chèn ép"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "q116",
+                    "question": "Ergotamin là thuốc không được sử dụng trong trường hợp:",
+                    "options": [
+                        "Sản phụ tăng huyết áp",
+                        "Sau khi mổ lấy thai",
+                        "Sau kiểm soát tử cung",
+                        "Đờ tử cung"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q117",
+                    "question": "Chuyển dạ sau đẻ đối với thai chết lưu thường có đặc điểm:",
+                    "options": [
+                        "Có nguy cơ gây vỡ tử cung",
+                        "Đầu ối dẹt",
+                        "Ngôi thai bình chỉnh tốt",
+                        "Chuyển dạ kéo dài"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q118",
+                    "question": "Thời kỳ sắp xếp thành các tổ chức của bào thai diễn ra trong khoảng thời gian bao nhiêu lâu:",
+                    "options": [
+                        "4 tuần",
+                        "6 tuần",
+                        "10 tuần",
+                        "8 tuần"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q119",
+                    "question": "Ngay sau khi sinh, trẻ sơ sinh được dùng vitamin K để:",
+                    "options": [
+                        "Phòng xuất huyết não",
+                        "Phòng còi xương",
+                        "Phòng vàng da sơ sinh",
+                        "Phòng uốn ván rốn"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q120",
+                    "question": "Nhịp thở bình thường của trẻ sơ sinh khỏe mạnh:",
+                    "options": [
+                        "30-60 l/p",
+                        "40-60 l/p",
+                        "40-50 l/p",
+                        "40-80 l/p"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q121",
+                    "question": "Tính chất dịch cổ tử cung trong thời kỳ phóng noãn:",
+                    "options": [
+                        "Trong, dai",
+                        "Loãng, có màu vàng",
+                        "Trắng, đục, dính",
+                        "Loãng, có bọt"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q122",
+                    "question": "Thời điểm thuận lợi đặt dụng cụ tử cung là:",
+                    "options": [
+                        "Bất kể ngày nào",
+                        "Ngay trước ngày có kinh",
+                        "Sau sạch kinh 1 tuần",
+                        "Ngay sau sạch kinh"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q123",
+                    "question": "Điều quan trọng nhất khi cho trẻ bú mẹ để tăng tiết sữa và duy trì nguồn sữa mẹ là;",
+                    "options": [
+                        "Cho trẻ bú hết từng bên một",
+                        "Cho trẻ bú cả 2 bên để sữa về đều",
+                        "Vừa cho trẻ bú, vừa cho thêm sữa ngoài",
+                        "Cho trẻ bú nhiều lần để sữa về nhiều"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q124",
+                    "question": "Nước ối thai nhi đủ tháng có màu:",
+                    "options": [
+                        "Trắng trong suốt",
+                        "Màu xanh",
+                        "Màu vàng chanh",
+                        "Lờ lờ trắng"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q125",
+                    "question": "Dấu hiệu chảy máu trong trường hợp rau tiền đạo trung tâm thường vào thời điểm:",
+                    "options": [
+                        "Khi chuyển dạ",
+                        "Tuần thứ 28",
+                        "Tuần thứ 36",
+                        "Tuần thứ 30"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q126",
+                    "question": "Thời gian sống trung bình của tinh trùng trong đường sinh dục nữ là:",
+                    "options": [
+                        "5 ngày",
+                        "2-3 ngày",
+                        "1 ngày",
+                        "7 ngày"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q127",
+                    "question": "Giai đoạn II của cuộc chuyển dạ được tính từ khi",
+                    "options": [
+                        "Bắt đầu có dấu hiệu chuyển dạ",
+                        "Cổ tử cung mở hết",
+                        "Trước khi thai xổ ra ngoài",
+                        "2 giờ đầu sau đẻ"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q128",
+                    "question": "Môi trường âm đạo thuận lợi cho Trùng roi phát triển:",
+                    "options": [
+                        "Môi trường kiềm và thiểu năng estrogen",
+                        "Môi trường âm đạo acid",
+                        "Dùng xà phòng acid",
+                        "Môi trường âm đạo của người mãn kinh"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q129",
+                    "question": "Bánh rau thai nhi đủ tháng có trong lượng trung bình là:",
+                    "options": [
+                        "1000g",
+                        "500g",
+                        "1200g",
+                        "400g"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q130",
+                    "question": "Để đề phòng tiền sản giật thì việc làm quan trọng nhất khi khám thai là:",
+                    "options": [
+                        "Theo dõi nhiệt độ",
+                        "Theo dõi cân nặng",
+                        "Theo dõi phù",
+                        "Theo dõi huyết áp thường xuyên"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q131",
+                    "question": "Thuốc tiêm tránh thai DMPA 150mg có tác dụng tránh thai trong thời gian là:",
+                    "options": [
+                        "4 tháng",
+                        "2 tháng",
+                        "1 tháng",
+                        "3 tháng"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q132",
+                    "question": "Nhịp tim bình thường của trẻ ngay sau sinh:",
+                    "options": [
+                        "120-140 l/p",
+                        "100-120 l/p",
+                        "80-100 l/p",
+                        "80-120 l/p"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q133",
+                    "question": "Điều trị viêm âm đạo do Trichomonas, nên tư vấn điều trị cho:",
+                    "options": [
+                        "Chồng/bạn tình",
+                        "Vợ, chồng",
+                        "Không phải điều trị cho cả vợ và chồng",
+                        "Vợ, chồng/bạn tình"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "q134",
+                    "question": "Chăm sóc rốn cho trẻ sơ sinh, việc làm tốt nhất là:",
+                    "options": [
+                        "Tăm không được để ướt rốn, lau riêng bằng iode 1%",
+                        "Tắm cả rốn, chăm sóc bằng cồn 90 độ",
+                        "Tắm cả rốn, chăm sóc bằng cồn 70 độ",
+                        "Tắm không để ướt rốn, mở ra chăm sóc khi rụng rốn"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "q135",
+                    "question": "Đối với thai phụ lên cơn sản giật, việc đầu tiên cần làm là:",
+                    "options": [
+                        "Thực hiện y lệnh thuốc",
+                        "Ngáng miệng thai phụ tránh cắn phải lưỡi",
+                        "Đóng cửa tránh ánh sáng",
+                        "Hút đờm rãi cho thai phụ"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "q136",
+                    "question": "Triệt sản nữ là phương pháp:",
+                    "options": [
+                        "Thắt và cắt cổ tử cung",
+                        "Thắt vòi tử cung",
+                        "Cắt rời vòi tử cung",
+                        "Thắt và cắt vòi tử cung"
+                    ],
+                    "correct": 3
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,1070 @@
+{
+    "title": "Nội tiết",
+    "description": "Câu hỏi lượng giá Modun 7",
+    "sections": [
+        {
+            "id": "b1",
+            "title": "B1: Giải phẩu, sinh lý hệ nội tiết",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b1_q1",
+                    "question": "Vùng chi phối chức năng nội tiết ở não",
+                    "options": [
+                        "Vùng bán cầu phải",
+                        "Vùng bán cầu trái",
+                        "Vùng thái dương",
+                        "Vùng dưới đồi"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q2",
+                    "question": "Chức năng hệ nội tiết",
+                    "options": [
+                        "Kiểm soát vận động",
+                        "Kiểm soát cảm giác",
+                        "Kiểm soát quá trình phát triển, chuyển hóa",
+                        "Kiểm soát thần kinh"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q3",
+                    "question": "Vị trí vùng dưới đồi (điều khiển hoạt động nội tiết)",
+                    "options": [
+                        "Não giữa",
+                        "Não bên",
+                        "Não trung gian",
+                        "Não sau"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q4",
+                    "question": "Vị trí tuyến giáp",
+                    "options": [
+                        "Nằm trước sụn giáp",
+                        "Nằm trước sụn nhẫn",
+                        "Nằm sau sụn giáp",
+                        "Nằm vùng cổ trên"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q5",
+                    "question": "Tác dụng Hormon tuyến cận giáp (parahormon)",
+                    "options": [
+                        "Tăng calci huyết",
+                        "Giảm calci huyết",
+                        "Tăng magie huyết",
+                        "Giảm magie huyết"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q6",
+                    "question": "Tế bào tiết ra insulin",
+                    "options": [
+                        "Tế bào anpha của tuyến tụy",
+                        "Tế bào bê ta của tuyến tụy",
+                        "Tất cả các tế bào của tuyến tụy",
+                        "Tất cả sai"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q7",
+                    "question": "Tế bào tiết ra glucagon",
+                    "options": [
+                        "Tế bào anpha của tuyến tụy",
+                        "Tế bào bê ta của tuyến tụy",
+                        "Tất cả các tế bào của tuyến tụy",
+                        "Tất cả sai"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q8",
+                    "question": "Cấu tạo Tuyến thượng thận.",
+                    "options": [
+                        "Vùng vỏ thượng thận",
+                        "Tủy thượng thận",
+                        "Vùng vở thượng thận, tủy thượng thận",
+                        "Nằm ở cực bên của thận"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q9",
+                    "question": "Tính chất của tuyến nội tiết",
+                    "options": [
+                        "Tiết ra hormon đổ trực tiếp vào máu",
+                        "Có ống dẫn tuyến",
+                        "Có tuyến có ống dẫn, có tuyến không có ống dẫn",
+                        "Tiết ra chất đổ vào khoang rỗng cơ thể"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q10",
+                    "question": "Tính chất của tuyến ngoại tiết",
+                    "options": [
+                        "Không có ống dẫn tuyến",
+                        "Tiết ra các chất đổ vào các khoang cơ thể",
+                        "Có tuyến có ống dẫn, có tuyến không có ống dẫn",
+                        "Tiết ra hormon đổ trực tiếp vào máu"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q11",
+                    "question": "Cơ chế điều hoà hệ thống nội tiết.",
+                    "options": [
+                        "Cơ chế điều hòa ngược",
+                        "Cơ chế điều hòa dựa vào chất bài tiết",
+                        "Cơ chế điều hòa hóa học",
+                        "Cơ chế điều hòa theo hệ thống"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q12",
+                    "question": "Tác dụng của oxytocin.",
+                    "options": [
+                        "Tăng bài xuất sữa",
+                        "Tăng co bóp cơ tử cung",
+                        "Tăng bài xuất sữa và co bóp cơ tử cung",
+                        "Giảm bài xuất sữa và co bóp cơ tử cung"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q13",
+                    "question": "Tác dụng của glucagon.",
+                    "options": [
+                        "ức chế phân giải glycogen, glucose,",
+                        "Giảm phân giải glycogen thành glucose.",
+                        "Tăng phân giải protein",
+                        "Tăng phân giải glycogen thành glucose"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q14",
+                    "question": "Cơ quan nội tiết tiết ra hormon parahormon",
+                    "options": [
+                        "Tuyến cận giáp",
+                        "Tuyến giáp",
+                        "Tuyến yên",
+                        "Tuyến ức"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q15",
+                    "question": "Cơ quan nội tiết tiết ra hormon calcitonin",
+                    "options": [
+                        "Tuyến cận giáp",
+                        "Tuyến giáp",
+                        "Tuyến yên",
+                        "Tuyến ức"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q16",
+                    "question": "Cơ quan nội tiết tiết ra hormon Oxytocin",
+                    "options": [
+                        "Tuyến cận giáp",
+                        "Tuyến giáp",
+                        "Tuyến yên",
+                        "Tuyến ức"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q17",
+                    "question": "Cơ quan nội tiết tiết ra hormon insulin",
+                    "options": [
+                        "Tuyến cận giáp",
+                        "Tuyến giáp",
+                        "Tuyến yên",
+                        "Tuyến tụy nội tiết"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q18",
+                    "question": "Cơ quan nội tiết tiết ra hormon glucagon",
+                    "options": [
+                        "Tuyến cận giáp",
+                        "Tuyến giáp",
+                        "Tuyến yên",
+                        "Tuyến tụy nội tiết"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q19",
+                    "question": "Cơ quan nội tiết tiết ra hormon cortisol",
+                    "options": [
+                        "Tuyến cận giáp",
+                        "Tuyến giáp",
+                        "Tuyến yên",
+                        "Tuyến thượng thận"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q20",
+                    "question": "Cơ quan nội tiết tiết ra hormon Prolactin",
+                    "options": [
+                        "Tuyến cận giáp",
+                        "Tuyến giáp",
+                        "Tuyến yên",
+                        "Tuyến thượng thận"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q21",
+                    "question": "Hormon Prolactin có tác dụng",
+                    "options": [
+                        "Kích thích tuyến vú bài tiết sữa",
+                        "Kích thích nang trứng phát triển",
+                        "Kích thích thai nhi phát triển",
+                        "Kích thích hoàng thể phát triển"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q22",
+                    "question": "Tác dụng Hormon calcitonin",
+                    "options": [
+                        "Tăng calci huyết",
+                        "Giảm calci huyết",
+                        "Tăng magie huyết",
+                        "Giảm magie huyết"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q23",
+                    "question": "Biểu hiện ưu năng tuyến giáp",
+                    "options": [
+                        "Bướu cổ",
+                        "Mạch nhanh",
+                        "Lồi mắt",
+                        "Tất cả đều đúng"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q24",
+                    "question": "Các hormon hướng sinh dục của thuỳ trước tuyến yên",
+                    "options": [
+                        "PRL, FSH, LH.",
+                        "FSH, ACTH, TSH.",
+                        "ACTH, FSH, GH.",
+                        "FSH, LH, ACTH."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q25",
+                    "question": "Tác dụng của insulin lên đường huyết",
+                    "options": [
+                        "Tăng hấp thu glucose ở ruột.",
+                        "Tăng phân giải glycogen thành glucose ở gan.",
+                        "Tăng thoái hoá glucose ở cơ.",
+                        "Tăng tạo đường mới ở gan."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q26",
+                    "question": "Tác dụng của GH là",
+                    "options": [
+                        "Tăng vận chuyển glucose vào tế bào.",
+                        "Giảm vận chuyển acid amin vào tế bào.",
+                        "Giảm thoái hoá lipid",
+                        "Tăng huy động mỡ cho quá trình sinh năng lượng."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q27",
+                    "question": "Các hormon ảnh hưởng tới sự phát triển của tinh trùng",
+                    "options": [
+                        "Testosteron, inhibin, TSH, ACTH.",
+                        "GH, GnRH, testosteron, ACTH, corticoid.",
+                        "GH, GnRH, FSH, LH, testosteron, inhibin.",
+                        "FSH, LH, testosteron, inhibin, ACTH."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q28",
+                    "question": "Điều hoà hệ thống nội tiết theo cơ chế thể dịch:",
+                    "options": [
+                        "Theo cơ chế điều hoà ngược vòng dài, ngắn và cực ngắn.",
+                        "Theo cơ chế điều hoà ngược ấm tính và dương tính.",
+                        "Theo cơ chế thần kinh và thần kinh thể dịch.",
+                        "Theo cơ chế điều hoà của các tuyến điều khiển đối với các tuyến bị điều khiển và theo cơ chế điều hoà ngược."
+                    ],
+                    "correct": 3
+                }
+            ]
+        },
+        {
+            "id": "b3",
+            "title": "B3: THUỐC ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG, BASEDOW, SUY THƯỢNG THẬN",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b3_q1",
+                    "question": "Thuốc nào sau đây sử dụng trong điều trị đái tháo đường",
+                    "options": [
+                        "Acarbose",
+                        "Vancomycin",
+                        "Methylpresnisolon",
+                        "Omeprazol"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b3_q2",
+                    "question": "Lạm dụng corticoid có thể gặp tác dụng nào sau đây:",
+                    "options": [
+                        "Suy thượng thận do thuốc",
+                        "Gây hạ nhiệt độ cơ thể",
+                        "Gây hạ đường huyết",
+                        "Gây kết tập tiểu cầu"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b3_q3",
+                    "question": "Tác dụng không mong muốn thường gặp của Insulin là:",
+                    "options": [
+                        "Nôn",
+                        "Tiêu chảy",
+                        "Ho khan",
+                        "Hạ đường huyết quá mức"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b3_q4",
+                    "question": "Tác dụng không mong muốn thường gặp của Metformin là:",
+                    "options": [
+                        "Vàng da",
+                        "Tiêu chảy",
+                        "Ho khan",
+                        "Giảm tiểu cầu"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b3_q5",
+                    "question": "Nhiệt độ bảo quản của lọ Insulin chưa mở nắp là:",
+                    "options": [
+                        "Từ 2 - 8⁰C",
+                        "Dưới 25⁰C",
+                        "Nhiệt độ phòng (dưới 30⁰C)",
+                        "Dưới 8⁰C"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b3_q6",
+                    "question": "Nhiệt độ bảo quản của lọ Insulin đã mở nắp (đã sử dụng) là:",
+                    "options": [
+                        "Từ 2 - 8⁰C, trong 4-6 tuần (tùy từng loại)",
+                        "Dưới 25⁰C, trong 4-6 tuần (tùy từng loại)",
+                        "Nhiệt độ phòng (dưới 30⁰C), trong 4-6 tuần (tùy từng loại)",
+                        "Dưới 8⁰C, trong 4-6 tuần (tùy từng loại)"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b3_q7",
+                    "question": "Thuốc Metformin được chỉ định trong trường hợp nào sau đây",
+                    "options": [
+                        "Đái tháo đường typ 1",
+                        "Đái tháo đường thai kỳ",
+                        "Đái tháo đường typ 2",
+                        "A và C đúng"
+                    ],
+                    "correct": 2
+                }
+            ]
+        },
+        {
+            "id": "b4",
+            "title": "B4: DINH DƯỠNG CHO BỆNH ĐÁI THÁO ĐƯỜNG; SUY THẬN ĐÁI THÁO ĐƯỜNG VÀ NGƯỜI BỆNH ĐÁI THÁO ĐƯỜNG THAI KỲ",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b4_q1",
+                    "question": "Nhu cầu năng lượng cho người bệnh ĐTĐ lao động nhẹ:",
+                    "options": [
+                        "20kcal/kg CN lý tưởng/ngày",
+                        "25kcal/kg CN lý tưởng/ngày",
+                        "30kcal/kg CN lý tưởng/ngày",
+                        "35kcal/kg CN lý tưởng/ngày"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q2",
+                    "question": "Nhu cầu Glucid đối với người bệnh ĐTĐ suy thận:",
+                    "options": [
+                        "50-60% tổng năng lượng",
+                        "50-65% tổng năng lượng",
+                        "50-55% tổng năng lượng",
+                        "55-65% tổng năng lượng"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b4_q3",
+                    "question": "Nhu cầu Glucid cho người bệnh ĐTĐ là:",
+                    "options": [
+                        "50-55% tổng năng lượng",
+                        "55-60% tổng năng lượng",
+                        "50-60% tổng năng lượng",
+                        "50-65% tổng năng lượng"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q4",
+                    "question": "Nhu cầu Glucid cho người bệnh ĐTĐ thai kỳ:",
+                    "options": [
+                        "50-55% tổng năng lượn",
+                        "55-60% tổng năng lượng",
+                        "50-60% tổng năng lượng",
+                        "50-65% tổng năng lượng"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q5",
+                    "question": "Nhu cầu chất xơ cho người bệnh ĐTĐ là:",
+                    "options": [
+                        "10g/1000kcal",
+                        "15g/1000kcal",
+                        "20g/ 1000kcal",
+                        "25g/ 1000kcal"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q6",
+                    "question": "Chỉ số đường huyết của thực phẩm nói đến nội dung",
+                    "options": [
+                        "Hàm lượng đường",
+                        "Chất lượng đường",
+                        "Nồng độ Glucose máu",
+                        "Hàm lượng chất xơ"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b4_q7",
+                    "question": "Tính nhu cầu chất đạm cho người bệnh ĐTĐ suy thận cần:",
+                    "options": [
+                        "Tính theo cân nặng lý tưởng",
+                        "Tính theo cân nặng thực",
+                        "Tính theo BMI lý tưởng",
+                        "Không có đáp án nào đúng"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b4_q8",
+                    "question": "Tiêu chí khi lựa chọn thực phẩm cho người bệnh ĐTĐ:",
+                    "options": [
+                        "Dựa vào hàm lượng đường trong thực phẩm",
+                        "Dựa vào chỉ số đường huyết của thực phẩm",
+                        "Dựa vào hàm lượng chất xơ trong thực phẩm",
+                        "Cả 3 đáp án trên"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b4_q9",
+                    "question": "Mục tiêu dinh dưỡng quan trọng nhất đối với người bệnh ĐTĐ thai kỳ:",
+                    "options": [
+                        "Ăn đủ chất dinh dưỡng",
+                        "Kiểm soát đường máu tốt",
+                        "Hạn chế tai biến sản khoa",
+                        "Tránh hạ đường huyết sau sinh"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q10",
+                    "question": "Lời khuyên nào sau đây là đúng cho người bệnh ĐTĐ:",
+                    "options": [
+                        "Không nên ăn thực phẩm có chỉ số đường huyết cao",
+                        "Chỉ nên ăn thực phẩm có chỉ số đường huyết thấp.",
+                        "Nên ăn thực phẩm có chỉ số đường huyết trung bình",
+                        "Nên ăn đa dạng thực phẩm và phối hợp nhiều chất xơ khi ăn thực phẩm có chỉ số đường huyết cao"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b4_q11",
+                    "question": "Nguyên tắc nào là đúng khi thay thế thực phẩm cho người bệnh ĐTĐ:",
+                    "options": [
+                        "Thay thế thực phẩm trong cùng nhóm",
+                        "Thay thế thực phẩm đảm bảo ổn định lượng đường bột",
+                        "Thay thế thực phẩm không cần ổn định lượng đường bột",
+                        "Cả A và B"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b4_q12",
+                    "question": "Tính nhu cầu năng lượng cho người bệnh ĐTĐ có cân nặng lý tưởng 50kg, lao động nhẹ:",
+                    "options": [
+                        "1400kcal/ ngày",
+                        "1500 kcal/ ngày",
+                        "1600 kcal/ ngày",
+                        "1700 kcal/ ngày"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b4_q13",
+                    "question": "Người bệnh Nguyễn Văn N, 45 tuổi, cân nặng 60 kg, chẩn đoán của người bệnh ĐTĐ – CKD giai đoạn III. Anh/ chị hạy tính nhu cầu Protein của người bệnh/ ngày",
+                    "options": [
+                        "36 - 42g/ ngày",
+                        "30 - 35g/ ngày",
+                        "40 - 45g/ ngày",
+                        "45 - 50g/ ngày"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q14",
+                    "question": "Một thai phụ ĐTĐ thai kỳ, 32 tuần, trọng lượng thai nhỏ hơn so với bình thường nhưng thai phụ này sợ ăn tinh bột sẽ gây tăng đường máu, lời khuyên hợp lý với thai phụ trong trường hợp này là:",
+                    "options": [
+                        "Nên ăn nhiều để đáp ứng nhu cầu phát triển của thai nhi",
+                        "Nên ăn hạn chế để tránh tình trạng tăng đường máu",
+                        "Nên ăn đủ năng lượng để đáp ứng nhu cầu phát triển của thai nhi",
+                        "Nên ăn đủ năng lượng và cân đối các thành phần sinh năng lượng để đáp ứng nhu phát triển của thai nhi"
+                    ],
+                    "correct": 3
+                }
+            ]
+        },
+        {
+            "id": "b5",
+            "title": "B5: NHẬN ĐỊNH NGƯỜI BỆNH NỘI TIẾT",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b5_q1",
+                    "question": "Yếu tố nguy cơ gây lý nội tiết:",
+                    "options": [
+                        "Tiền sự dị ứng thuốc",
+                        "Tiền sử dị ứng phấn hoa",
+                        "Tiền sử dị ứng thời tiết",
+                        "Tiền sử gia đình bị bệnh"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b5_q2",
+                    "question": "Bệnh lý khác làm tăng nguy cơ gây bệnh lý nội tiết:",
+                    "options": [
+                        "Tăng huyết áp",
+                        "Thiếu máu",
+                        "Viêm phổi",
+                        "Viêm phế quản"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b5_q3",
+                    "question": "Nếu đã từng bị thương ở chân, ông/bà có để ý thời gian vết thương liền lại là bao lâu? Để xác định triệu chứng:",
+                    "options": [
+                        "Suy giảm trí nhớ, hay quên",
+                        "Bị thương vết thương lâu lành",
+                        "Đi tiểu nhiều, uống nhiều",
+                        "Tăng sụt giảm cân bất thường"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b5_q4",
+                    "question": "Khám tuyến giáp theo nguyên tắc:",
+                    "options": [
+                        "Nghiệm pháp Pemberton, nhìn, nghe, sờ",
+                        "Nhìn, sờ, nghe, nghiệm pháp Pemberton",
+                        "Khám, gõ, sờ, nghiệm pháp, Pemberton",
+                        "Nhìn sờ gõ nghe"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b5_q5",
+                    "question": "Nghe tuyến giáp nhằm mục đích xác định:",
+                    "options": [
+                        "Tiếng thổi bất thường của các mạch máu",
+                        "Bướu giáp mạch",
+                        "Nghe tiếng thở của người bệnh",
+                        "Tẩt cả các đáp án trên"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b5_q6",
+                    "question": "Sờ tuyến giáp nhằm mục đích xác định:",
+                    "options": [
+                        "Hình dạng, kích thước, mật độ, đau khi sờ.",
+                        "Vùng da viêm đỏ, kính thước, loại trừ hạch, u mỡ",
+                        "Nhiệt đô ở da, kích thước, có di động hay không di động",
+                        "Tổn thương của tạng phản ứng sắc mặt người bệnh"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b5_q7",
+                    "question": "Nghiệm pháp Pemberton dương tính sẽ thấy mặt người bệnh:",
+                    "options": [
+                        "Đỏ bừng và có thể chóng mặt, choáng váng",
+                        "Đau đầu, hoa mắt, chóng mặt",
+                        "Da xanh ẩm lạnh, vã mồ hôi",
+                        "Mệt mỏi,cảm lạnh, yếu cơ"
+                    ],
+                    "correct": 0
+                }
+            ]
+        },
+        {
+            "id": "b6",
+            "title": "B6: CHĂM SÓC NGƯỜI BỆNH BASEDOW",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b6_q1",
+                    "question": "Bệnh Basedow có đặc điểm",
+                    "options": [
+                        "Là bệnh tự miễn, có tính chất gia đình",
+                        "Bệnh hay gặp ở nam giới",
+                        "Người bị Basedow thường ở độ tuổi > 60 tuổi",
+                        "Là bệnh không thể chữa khỏi được"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q2",
+                    "question": "Chăm sóc người bệnh Basedow có biểu hiện mắt bao gồm",
+                    "options": [
+                        "Nhỏ nước muối sinh lý hoặc nước mắt nhân tạo để tránh khô giác mạc",
+                        "Đeo kính bảo vệ mắt tránh bị tổn thương, nhiễm bẩn",
+                        "Khám bác sĩ chuyên khoa ngay khi có biểu hiện bất thường",
+                        "Tất cả các ý trên"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b6_q3",
+                    "question": "Biến chứng nguy hiểm nhất của bệnh Basedow:",
+                    "options": [
+                        "Cơn bão giáp trạng",
+                        "Rối loạn nhịp tim",
+                        "Lồi mắt ác tính",
+                        "Suy tim"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q4",
+                    "question": "Đặc điểm phù đặc trưng trong bệnh Basedow",
+                    "options": [
+                        "Phù mềm, ấn lõm, đối xứng 2 bên, ở vùng cẳng chân hoặc mu chân, tổn thương màu vàng hay đỏ cam",
+                        "Phù ấn không lõm, đối xứng 2 bên, ở vùng cẳng chân hoặc mu chân, tổn thương màu vàng hay đỏ cam",
+                        "Phù mềm, ấn lõm, chỉ phù 1 bên chi thể (vùng cẳng chân, mu chân, bàn tay), tổn thương màu vàng hay đỏ cam.",
+                        "Phù ấn không lõm, chỉ phù 1 bên chi thể (vùng cẳng chân, mu chân, bàn tay), tổn thương màu vàng hay đỏ cam"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b6_q5",
+                    "question": "Thuốc kháng giáp tổng hợp cho người bệnh uống vào thời gian nào trong ngày",
+                    "options": [
+                        "Chia 2 - 3 lần trong ngày, Uống trước các bữa ăn",
+                        "Uống tất cả liều trong ngày vào 8h sáng",
+                        "Chia 2 - 3 lần trong ngày, Uống sau các bữa ăn",
+                        "Uống tất cả liều trong ngày vào 8h tối"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b6_q6",
+                    "question": "Giáo dục người bệnh Basedow bao gồm:",
+                    "options": [
+                        "Hướng dẫn người bệnh tự theo dõi triệu chứng và biến chứng của bệnh. đi khám bác sĩ chuyên khoa theo đúng hẹn hoặc khi có triệu chứng bất thường",
+                        "Người bệnh có thể tự điều trị và chỉnh liều thuốc",
+                        "Người bệnh chỉ cần đi khám khi có biến chứng",
+                        "Basedow là bệnh cần điều trị suốt đời nên không được tự ý bỏ điều trị."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q7",
+                    "question": "Chế độ ăn cho người bệnh Basedow là, TRỪ:",
+                    "options": [
+                        "Ăn uống bình thường không cần kiêng thức ăn gì",
+                        "Cung cấp đủ năng lượng, protein, vitamin và khoáng chất, uống nhiều nước.",
+                        "Khi người bệnh có ỉa chảy, nên chia nhỏ bữa, cho ăn thức ăn lỏng dễ tiêu.",
+                        "Trong những tuần đầu điều trị thuốc kháng giáp trạng nên kiêng thức ăn giàu iod như: hải sản, rong biển…"
+                    ],
+                    "correct": 0
+                }
+            ]
+        },
+        {
+            "id": "b7",
+            "title": "B7: CHĂM SÓC NGƯỜI BỆNH SUY THƯỢNG THẬN DO DÙNG GLUCOCORTICOID",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b7_q1",
+                    "question": "Trong trường hợp NB suy thượng thận cấp có huyết áp tụt, tình trạng mất nước người điều dưỡng cần:",
+                    "options": [
+                        "Tiêm truyền thuốc chứa corticoid",
+                        "Bù dịch nâng huyết áp",
+                        "Cả 2 câu đều đúng",
+                        "Thực hiện các chăm sóc khác"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b7_q2",
+                    "question": "Các nguyên nhân gây suy thượng thận cấp, NGOẠI TRỪ",
+                    "options": [
+                        "Sau stress như: chấn thương, phẫu thuật",
+                        "Ngừng corticoid một cách từ từ",
+                        "Sau mổ cắt bỏ hai tuyến thượng thận",
+                        "Sau suy chức năng tuyến giáp cấp"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b7_q3",
+                    "question": "Khi dùng thuốc glucocorticoid cho người bệnh uống vào thời điểm nào:",
+                    "options": [
+                        "Sau khi ăn",
+                        "Trước bữa ăn",
+                        "Xa bữa ăn",
+                        "Cả ba ý trên đều đúng"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q4",
+                    "question": "Người bệnh suy thượng thận cấp được điều trị bằng hydrocortison, khi người bệnh ổn định cần",
+                    "options": [
+                        "Giảm liều hydrocortison",
+                        "Tăng liều hydrocortison",
+                        "Dừng thuốc hydrocortisone",
+                        "Chuyển sang dùng thuốc khác"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q5",
+                    "question": "Người bệnh Lê Thu V, bị suy thượng thận. Là điều dưỡng chăm sóc người bệnh, anh (chị) sẽ tư vấn cho người bệnh cách dùng thuốc corticoid",
+                    "options": [
+                        "uống 1 lần vào buổi sáng",
+                        "uống vào buổi chiều tối",
+                        "uống chia 2 lần 1/3 liều vào buổi trưa và 2/3 liều vào buổi chiều",
+                        "uống chia 2 lần 2/3 liều dùng vào 8h sáng, 1/3 liều còn lại dùng vào buổi chiều"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b7_q6",
+                    "question": "Người bệnh Lê Thu P, bị suy thượng thận. Là điều dưỡng chăm sóc người bệnh, anh (chị) sẽ tư vấn cho người bệnh cần cung cấp chế độ ăn",
+                    "options": [
+                        "ăn nhiều đạm, bổ sung nhiều vitamin B",
+                        "thực phẩm có hàm lượng photpho cao như: bánh quế, yến mạch,...",
+                        "các thực phẩm carbohydrate tinh chế",
+                        "bổ sung các thực phẩm khác như: tôm, cua, dứa, nhộng,..."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q7",
+                    "question": "Người bệnh Trần Thị H, 54 tuổi, chẩn đoán Suy thượng thận, đang điều trị hydrocorticoid uống. Hiện tại, người bệnh mệt nhiều, đau đầu, đau bụng, nhiệt độ 38,8⁰ C, huyết áp: 90/60 mmHg. Theo anh/ chị chẩn đoán điều dưỡng phù hợp với người bệnh",
+                    "options": [
+                        "Phù não do truyền nhiều dịch",
+                        "Mệt mỏi, buồn nôn do rối loạn tiêu hóa",
+                        "Sốt, trụy mạch do tình trạng suy thượng thận cấp",
+                        "Dinh dưỡng không đáp ứng nhu cầu cơ thể do chán ăn"
+                    ],
+                    "correct": 2
+                }
+            ]
+        },
+        {
+            "id": "b8",
+            "title": "B8: CHĂM SÓC NGƯỜI BỆNH ĐÁI THÁO ĐƯỜNG",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b8_q1",
+                    "question": "Các nguyên nhân của bệnh đái tháo đường thứ phát, NGOẠI TRỪ:",
+                    "options": [
+                        "Đái tháo đường khởi phát ở người trẻ (MODY)",
+                        "Do bệnh tụy: xơ tụy, viêm tụy mạn",
+                        "Do bất thường về hormone",
+                        "Bệnh nội tiết khác: to đầu chi, bệnh Basedow"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q2",
+                    "question": "Biến chứng mạn tính ở người bệnh đái tháo đường:",
+                    "options": [
+                        "Hôn mê hạ đường máu",
+                        "Hôn mê do tăng đường máu",
+                        "Tắc mạch chi dưới",
+                        "Hôn mê toan ceton"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b8_q3",
+                    "question": "Tư vấn và giáo dục đối với bệnh nhân lớn tuổi, mắc bệnh Đái tháo đường type 2 kèm nhiều bệnh lý mạn tính khác",
+                    "options": [
+                        "Tập luyện, vận động nhẹ nhàng 20 - 30ph/ngày, dừng tập luyện ngay khi thấy mệt mỏi",
+                        "Không ăn các thực phẩm có chứa đường, tinh bột, chỉ ăn các thực phẩm giàu protein và chất xơ",
+                        "Không cần đi khám thường xuyên, chỉ nên khám khi có các triệu chứng bất thường.",
+                        "Tất cả các phương án trên"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q4",
+                    "question": "Biến chứng cấp tính ở người bệnh đái tháo đường:",
+                    "options": [
+                        "Tăng áp lực thẩm thấu",
+                        "Đợt cấp suy thận mạn",
+                        "Tắc động mạch chi dưới cấp",
+                        "Nhồi máu cơ tim cấp"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q5",
+                    "question": "Theo dõi người bệnh bị nhiễm toan ceton gồm các triệu chứng sau, NGOẠI TRỪ:",
+                    "options": [
+                        "Da và niêm mạch khô",
+                        "Hạ thân nhiệt",
+                        "Mạch nhanh, huyết áp hạ",
+                        "Co giật, liệt nhẹ nửa người"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b8_q6",
+                    "question": "Nguyên tắc ăn uống dành cho người bệnh Đái tháo đường, TRỪ:",
+                    "options": [
+                        "Ăn chậm, nhai kỹ, dừng lại khu vừa đủ no",
+                        "Cách chế biến thực phẩm: chiên, xào nướng",
+                        "Nên ăn 3 bữa trong ngày (sáng, trưa, chiều) và có thể thêm 1 hoặc 2 bữa phụ khi người bệnh sử dụng Insulin",
+                        "Ăn nhiều rau quả, chất xơ, hạn chế chất đường, chất béo, tinh bột, thức ăn nhanh/chế biến sẵn"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b8_q7",
+                    "question": "Người bệnh Hoàng Văn B, 56 tuổi, chẩn đoán đái tháo đường, là điều dưỡng chăm sóc người bệnh anh/ chị hãy hướng dẫn người bệnh phòng ngừa biến chứng hạ đường huyết",
+                    "options": [
+                        "Phải biết các triệu chứng báo động của hạ đường huyết",
+                        "Cần cân đối các chế độ ăn uống, sinh hoạt và vận động",
+                        "Tuân thủ chế độ sử dụng thuốc điều trị Đái tháo đường và các bệnh khác do bác sĩ chỉ định",
+                        "Tất cả đều đúng"
+                    ],
+                    "correct": 3
+                }
+            ]
+        },
+        {
+            "id": "b9",
+            "title": "B9: CHĂM SÓC NGƯỜI BỆNH ĐÁI THÁO ĐƯỜNG CÓ BIẾN CHỨNG BÀN CHÁN",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b9_q1",
+                    "question": "Để phòng biến chứng bàn chân do ĐTĐ người bệnh cần:",
+                    "options": [
+                        "Kiểm soát tốt đường máu.",
+                        "Thăm khám bàn chân hằng ngày.",
+                        "Thăm khám bàn chân mỗi 3 - 6 tháng bởi bác sĩ chuyên khoa bàn chân.",
+                        "Cả 3 ý trên"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b9_q2",
+                    "question": "Khi thăm khám bàn chân ở người bệnh ĐTĐ cần:",
+                    "options": [
+                        "Không phải yêu cầu người bệnh tháo bỏ tất và giày dép.",
+                        "Các biến dạng bàn chân: chai, sẹo, biến dạng ngón - bàn chân",
+                        "Tháo bỏ giày dép, quan sát các biến dạng và khả năng vận động ở người bệnh.",
+                        "Quan sát về khả năng vận động đi lại của người bệnh."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b9_q3",
+                    "question": "Vết loét bàn chân ở người bệnh ĐTĐ cần được xử trí:",
+                    "options": [
+                        "Cần rửa vết loét bằng dung dịch nước muối sinh lý, băng lại bằng gạc sạch.",
+                        "Rửa bằng oxy già sau đó rửa lại bằng nước muối và băng lại bằng gạc sạch.",
+                        "Sát trùng bằng cồn 700, betadin và băng lại bằng gạc sạch.",
+                        "Đáp án B và C đúng."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b9_q4",
+                    "question": "Chăm sóc vệ sinh bàn chân ở người bệnh ĐTĐ hằng ngày bằng tốt nhất bằng:",
+                    "options": [
+                        "Rửa chân bằng xà phòng trung tính sau đó thấm khô các kẽ ngón chân.",
+                        "Ngâm chân bằng nước ấm.",
+                        "Ngâm chân bằng nước muối.",
+                        "Chỉ cần rửa bằng nước sạch."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b9_q5",
+                    "question": "Một người bệnh 60 tuổi được phát hiện ĐTĐ 7 năm trước và không đi khám bệnh thường xuyên. Người bệnh vào viện do gót chân trái có vết loét do chai chân lâu ngày không liền. Là điều dưỡng anh chị chăm sóc vết loét như thế nào?",
+                    "options": [
+                        "Rửa vết loét bằng dung dịch nước muối sinh lý, băng lại bằng gạc sạch.",
+                        "Rửa bằng oxy già sau đó rửa lại bằng nước muối và băng lại bằng gạc sạch.",
+                        "Cần nạo bỏ chai chân,rửa vết loét bằng nướcmuốisinh lý và băng lại bằng gạc sạch.",
+                        "Dùng cồn 70 độ sát khuẩn vết loét và băng lại bằng gạc mỏng"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b9_q6",
+                    "question": "Các dấu hiệu của biến chứng bàn chân ở bệnh nhân Đái tháo đường",
+                    "options": [
+                        "Đau về đêm, teo cơ, biến dạng bàn chân, dễ dẫn tới loét và hoạt tử chân",
+                        "Bàn chân phù mềm, ấn lõm, mất cảm giác toàn bộ bàn chân",
+                        "Xuất hiện nhiều hạt nhỏ dưới da gần vị trí các khớp bàn ngón chân",
+                        "Đau nhức các khớp liên đốt bàn ngón chân, khớp ngón chân, hạn chế vận động ngón chân"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b9_q7",
+                    "question": "Người bệnh Nguyễn Thị H, 55 tuổi được chẩn đoán đái tháo đường 10 năm nay, người bệnh vẫn đi khám bệnh thường xuyên. Để giúp người bệnh phòng ngừa các biến chứng bàn chân, là điều dưỡng anh/ chị sẽ hướng dẫn người bệnh tự chăm sóc bàn chân hàng ngày như thế nào cho phù hợp:",
+                    "options": [
+                        "Rửa sạch bàn chân, lau khô bằng khăn mềm, không nên ngâm chân trong nước muối hoặc dầu nóng;",
+                        "Tự khám bàn chân để’ phát hiện các vết phồng rộp, vết đỏ da, vết cắt, vết chai…",
+                        "Không nên đi chân đất, chọn giầy vừa vặn bàn chân;",
+                        "Tất cả đều đúng."
+                    ],
+                    "correct": 3
+                }
+            ]
+        },
+        {
+            "id": "b10",
+            "title": "B10: DỰ PHÒNG SÀNG LỌC CHẨN ĐOÁN SỚM ĐÁI THÁO ĐƯỜNG",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b10_q1",
+                    "question": "Hạ đường huyết là khi giá trị đường máu là bao nhiêu",
+                    "options": [
+                        "< 3.7 mmol/l",
+                        "< 3.8 mmol/l",
+                        "< 3.9 mmol/l",
+                        "< 4.0 mmol/l"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b10_q2",
+                    "question": "Các yếu tố góp phần gây nên tình trạng kháng insulin ở người bệnh Đái tháo đường type 2",
+                    "options": [
+                        "Yếu tố di truyền",
+                        "Béo phì",
+                        "Không hoạt động thể lực",
+                        "Tất cả các ý kiến trên"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b10_q3",
+                    "question": "Test dung nạp glucose bằng đường uống được đánh giá sau khi uống glucose bao nhiêu lâu",
+                    "options": [
+                        "150 phút",
+                        "120 phút",
+                        "90 phút",
+                        "60 phút"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b10_q4",
+                    "question": "Các xét nghiệm cần làm để theo dõi điều trị Đái tháo đường, TRỪ",
+                    "options": [
+                        "Tổng phân tích nước tiểu",
+                        "Sinh hóa máu: Creatinin, cholesterol, triglyceride, HDL.C, LDL.C",
+                        "Siêu âm Doppler mạch cảnh, mạch chi dưới",
+                        "Điện não đồ"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b10_q5",
+                    "question": "Những đặc điểm của tiêm insulin cho người bệnh Đái tháo đường, TRỪ",
+                    "options": [
+                        "Tiêm dưới da",
+                        "Sử dụng các loại bơm, kim tiêm phù hợp và phải thay đổi vị trí tiêm",
+                        "Chỉ được tiêm insulin ở vùng bụng (xung quanh rốn)",
+                        "Tiêm các mũi insulin nhanh ở bụng/cánh tay và tiêm các mũi insulin bán chậm, nền ở đùi, mông"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b10_q6",
+                    "question": "Những đặc điểm lâm sàng của người bệnh Đái tháo đường typ 2, TRỪ",
+                    "options": [
+                        "Chỉ điều trị bằng insulin, thuốc uống không có tác dụng hạ đường máu",
+                        "Thường khởi phát từ 30 tuổi trở lên",
+                        "Thường phát hiện tình cờ khi đi kiểm tra định kỳ, triệu chứng không biểu hiện rầm rộ",
+                        "Thường gặp ở người có thể trạng béo"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b10_q7",
+                    "question": "Các vấn đề cần chăm sóc thường gặp ở người bệnh Đái tháo đường, TRỪ",
+                    "options": [
+                        "Lồi mắt nặng liên quan đến tổn thương cơ vận nhãn và tổ chức sau hốc mắt",
+                        "Tình trạng chán nản, bi quan hoặc lo lắng quá mức",
+                        "Tiểu nhiều liên quan đến tăng đường máu",
+                        "Nguy cơ tổn thương bàn chân liên quan đến tê bì mất cảm giác"
+                    ],
+                    "correct": 0
+                }
+            ]
+        }
+    ]
+}

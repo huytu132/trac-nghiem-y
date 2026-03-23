@@ -1,0 +1,734 @@
+{
+    "title": "Cơ xương khớp",
+    "description": "Câu hỏi lượng giá Modun 7",
+    "sections": [
+        {
+            "id": "bai1",
+            "title": "BÀI 1: GIẢI PHẪU SINH LÝ KHỚP NGOẠI VI, KHỚP CỘT SỐNG, KHUNG CHẬU",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b1_q1",
+                    "question": "Xương nào sau đây thuộc xương dẹt",
+                    "options": [
+                        "Xương quay",
+                        "Xương vai",
+                        "Xương thuyền",
+                        "Xương ghe"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q2",
+                    "question": "Dựa vào chức năng và vị trí mà người ta chia các cơ vùng cổ trước thành các nhóm:",
+                    "options": [
+                        "Nhóm cơ nông, nhóm cơ móng và nhóm cơ sâu.",
+                        "Nhóm cơ nông, nhóm cơ sâu",
+                        "Nhóm cơ nông, nhóm cơ giữa, nhóm cơ sâu",
+                        "Nhóm cơ nông, nhóm cơ giữa, nhóm cơ móng, nhóm cơ sâu"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q3",
+                    "question": "Khớp hoạt dịch là khớp",
+                    "options": [
+                        "Khớp động",
+                        "Khớp bán động",
+                        "Khớp bất động",
+                        "Khớp sụn"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q4",
+                    "question": "Cơ tham gia gấp đùi và duỗi cẳng chân là:",
+                    "options": [
+                        "Cơ bán màng",
+                        "Cơ may",
+                        "Cơ bụng chân",
+                        "Cơ thẳng đùi"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q5",
+                    "question": "Đường trắng ở bụng có các đặc điểm sau, TRỪ:",
+                    "options": [
+                        "Từ mũi ức đến xương mu",
+                        "Hai phần phải và trái của thành bụng trước gặp nhau",
+                        "Thường được sử dụng trong phẫu thuật bụng",
+                        "Có nhiều dây thần kinh và mạch máu đi qua"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q6",
+                    "question": "Xương nào sau đây là xương đôi",
+                    "options": [
+                        "Xương trán",
+                        "Xương thái dương",
+                        "Xương sàng",
+                        "Xương bướm"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q7",
+                    "question": "Cơ giữ vai trò chính trong sự hô hấp",
+                    "options": [
+                        "Cơ gian sườn trong",
+                        "Cơ ngang ngực",
+                        "Cơ hoành",
+                        "Cơ ngực lớn"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q8",
+                    "question": "Xương nào sau đây không tiếp khớp với các xương khác của cơ thể",
+                    "options": [
+                        "Xương hàm trên",
+                        "Xương móng",
+                        "Xương hàm dưới",
+                        "Xương lá mía"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q9",
+                    "question": "Chi tiết nào sau đây của đốt sống có thể sờ được dưới da",
+                    "options": [
+                        "Mỏm ngang",
+                        "Mảnh cung đốt sống",
+                        "Cuống cung đốt sống",
+                        "Mỏm gai"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q10",
+                    "question": "Nhóm cơ nào thực hiện nhiệm vụ duỗi ngón chân, xoay ngoài bàn chân và gấp mu bàn chân",
+                    "options": [
+                        "Cơ vùng cẳng chân trước",
+                        "Cơ vùng cẳng chân sau",
+                        "Cơ vùng đùi trước",
+                        "Cơ vùng đùi sau"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q11",
+                    "question": "Các cơ thành bụng trước bên gồm:",
+                    "options": [
+                        "Cơ chéo bụng ngoài, cơ chéo bụng trong và cơ ngang bụng",
+                        "Cơ ngang bụng, cơ che, cơ thẳng bụng, cơ tháp",
+                        "Cơ chéo bụng ngoài, cơ thẳng bụng, cơ ngang bụng",
+                        "Cơ chéo bụng trong. Cơ thẳng bụng, cơ ngang bụng"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q12",
+                    "question": "Mắt cá trong thuộc xương",
+                    "options": [
+                        "Xương chày",
+                        "Xương mác",
+                        "Xương gót",
+                        "Xương hộp"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q13",
+                    "question": "Cơ lớp nông vùng mông",
+                    "options": [
+                        "Cơ mông bé",
+                        "Cơ mông nhỡ",
+                        "Cơ mông lớn",
+                        "Cơ bịt trong"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q14",
+                    "question": "Khớp vai là khớp giữa",
+                    "options": [
+                        "Ổ chảo với củ lớn",
+                        "Chỏm cánh tay với ổ cối",
+                        "Ổ chảo với chỏm cánh tay",
+                        "Cánh tay sau"
+                    ],
+                    "correct": 2
+                }
+            ]
+        },
+        {
+            "id": "bai3",
+            "title": "BÀI 3: NHẬN ĐỊNH NGƯỜI BỆNH CƠ XƯƠNG KHỚP",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b3_q1",
+                    "question": "Các yếu tố không thay đổi được liên quan đến bệnh cơ xương khớp như:",
+                    "options": [
+                        "Tuổi",
+                        "Giới tính",
+                        "Di truyền.",
+                        "Cả A, B, C"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b3_q2",
+                    "question": "Bệnh cơ xương khớp không chỉ gây đau nhức, mệt mỏi mà còn ảnh hưởng đến…, chất lượng cuộc sống của người bệnh.",
+                    "options": [
+                        "Toàn thân",
+                        "Vận động",
+                        "Tâm lý",
+                        "Cảm xúc"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b3_q3",
+                    "question": "Dấu hiệu triệu chứng liên quan đến bệnh cơ xương khớp:",
+                    "options": [
+                        "Đau khớp",
+                        "Cứng khớp",
+                        "Sưng nóng các khớp",
+                        "Cả A, B, C"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b3_q4",
+                    "question": "Dấu hiệu cứng khớp trong bệnh xương khớp thường gặp vào:",
+                    "options": [
+                        "Buổi sáng",
+                        "Buổi trưa",
+                        "Buổi chiều",
+                        "Buổi tối"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b3_q5",
+                    "question": "Dấu hiệu đau trong bệnh cơ xương khớp thường tăng lên khi:",
+                    "options": [
+                        "Vận động",
+                        "Nghỉ ngơi",
+                        "Nằm",
+                        "Ngồi"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b3_q6",
+                    "question": "Dấu hiệu đau trong bệnh cơ xương khớp giảm khi:",
+                    "options": [
+                        "Vận động",
+                        "Nghỉ ngơi",
+                        "Nằm",
+                        "Ngồi"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b3_q7",
+                    "question": "Khi tiếp cận với người bệnh mắc các bệnh lý về cơ, xương, khớp, người điều dưỡng cần:",
+                    "options": [
+                        "Hỏi nguyên nhân gây bệnh",
+                        "Nhận định các dấu hiệu triệu chứng lâm sàng liên quan bệnh lý của người bệnh",
+                        "Hỏi địa chỉ nơi cư trú",
+                        "Tín ngưỡng tôn giáo"
+                    ],
+                    "correct": 1
+                }
+            ]
+        },
+        {
+            "id": "bai4",
+            "title": "BÀI 4: CHĂM SÓC NGƯỜI BỆNH VIÊM KHỚP DẠNG THẤP",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b4_q1",
+                    "question": "Tỷ lệ viêm khớp dạng thấp ở nữ giới chiếm",
+                    "options": [
+                        "60 - 65%",
+                        "60 - 70%",
+                        "70 - 75%",
+                        "70 - 80 %"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b4_q2",
+                    "question": "Tỷ lệ viêm khớp dạng thấp ở tuổi trung niên chiếm",
+                    "options": [
+                        "60 - 65%",
+                        "60 - 70%",
+                        "70 - 75%",
+                        "70 - 80 %"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b4_q3",
+                    "question": "Người bệnh bị viêm khớp dạng thấp, trước khi xuất hiện các triệu chứng ở khớp người bệnh thường",
+                    "options": [
+                        "sốt nhẹ",
+                        "sốt vừa",
+                        "sốt cao",
+                        "sốt rất cao"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q4",
+                    "question": "Triệu chứng cận lâm sàng của viêm khớp dạng thấp là",
+                    "options": [
+                        "xét nghiệm máu hồng cầu tăng",
+                        "xét nghiệm máu tốc độ máu lắng giảm",
+                        "điện di protein: Albumin giảm",
+                        "điện di protein: Globulin giảm"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q5",
+                    "question": "Chẩn đoán xác định viêm khớp dạng thấp theo tiêu chuẩn của Hội thấp học Mỹ năm 1987:",
+                    "options": [
+                        "Gồm 7 tiêu chuẩn, trong đó tiêu chuẩn từ 1 đến 4 phải có thời gian ít nhất 6 tuần.",
+                        "Gồm 7 tiêu chuẩn, trong đó tiêu chuẩn từ 1 đến 4 phải có thời gian dưới 6 tuần.",
+                        "Gồm 7 tiêu chuẩn, trong đó tiêu chuẩn từ 1 đến 4 phải có thời gian diễn biến ≥ 6 tuần.",
+                        "Gồm 7 tiêu chuẩn, trong đó tiêu chuẩn từ 1 đến 4 phải có thời gian diễn biến ≤ 6 tuần."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q6",
+                    "question": "Cách đánh giá hiệu quả chăm sóc người bệnh viêm khớp dạng thấp",
+                    "options": [
+                        "Đánh giá mức độ đau theo VAS, số khớp sưng đau, thời gian cứng khớp buổi sáng, khả năng vận động hàng ngày",
+                        "Chỉ cần đánh giá khả năng đi lại của người bệnh",
+                        "Đo mạch, nhiệt độ, huyết áp hàng ngày",
+                        "Đánh giá số lượng thuốc và thức ăn mà người bệnh đã sử dụng hôm trước"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q7",
+                    "question": "Trong viêm khớp dạng thấp, làm xét nghiệm axit uric là để phân biệt với bệnh",
+                    "options": [
+                        "Viêm cột sống dính khớp.",
+                        "Gout.",
+                        "Thấp khớp phản ứng",
+                        "Hội chứng Reiter."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b4_q8",
+                    "question": "Tính chất viêm khớp không phù hợp với viêm khớp dạng thấp",
+                    "options": [
+                        "Di chuyển.",
+                        "Đối xứng.",
+                        "Đau nhiều về đêm và sáng.",
+                        "Cứng khớp vào buổi sáng."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q9",
+                    "question": "Người bệnh viêm khớp đã có biến dạng khớp nhiều, điều hữu ích nhất mà điều dưỡng cần thực hiện cho người bệnh là",
+                    "options": [
+                        "hướng dẫn luyện tập các động tác khớp",
+                        "hướng dẫn giải trí, thư giãn",
+                        "thực hiện thuốc tiêm giảm đau, giảm viêm theo y lệnh",
+                        "vận động người bệnh tự phục vụ mình bằng các dụng cụ trợ giúp"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b4_q10",
+                    "question": "Người bệnh Hoàng Hồng A, nữ 57 tuổi được chẩn đoán và điều trị viêm khớp dạng thấp ổn định, tuy nhiên người bệnh tự ý bỏ thuốc, đợt này bệnh tái phát nặng hơn. Theo anh chị kế hoạch chăm sóc phù hợp nhất với người bệnh A là",
+                    "options": [
+                        "Tư vấn chế độ tuân thủ điều trị bệnh viêm khớp dạng thấp cho người bệnh",
+                        "Phát cho người bệnh quy trình khám bệnh để người bệnh tự tìm hiểu",
+                        "Tư vấn chế độ dinh dưỡng bệnh viêm khớp dạng thấp cho người bệnh",
+                        "Lập kế hoạch chăm sóc giảm đau, tập vận động theo y lệnh của bác sĩ"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q11",
+                    "question": "Người bệnh Hoàng Thị H, 55 tuổi, bị viêm khớp dạng thấp. Bác sỹ chỉ định cho người bệnh dùng thuốc Indometacin. Người bệnh thắc mắc về tác dụng của thuốc. Anh (chị) sẽ giải thích cho người bệnh, dùng thuốc Indometacin cho người bệnh có tác dụng",
+                    "options": [
+                        "giãn cơ",
+                        "chống thấp",
+                        "chống viêm",
+                        "ức chế miễn dịch"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q12",
+                    "question": "Người bệnh Đỗ Thị G, vào viện với chẩn đoán “Viêm khớp dạng thấp”. Hiện tại thầy thuốc đã chỉ định cho người bệnh ra viện. Là điều dưỡng chăm sóc người bệnh, anh (chị) sẽ giáo dục cho người bệnh, để hạn chế hiện tượng teo cơ, cứng khớp xuất hiện người bệnh cần",
+                    "options": [
+                        "chườm lạnh tại khớp viêm và nên nghỉ ngơi nhiều",
+                        "chườm lạnh tại khớp viêm và thường xuyên tập vận động như đi bộ, đạp xe",
+                        "chườm nóng tại khớp viêm và nên nghỉ ngơi nhiều",
+                        "chườm nóng tại khớp viêm và thường xuyên tập vận động như đi bộ, đạp xe"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b4_q13",
+                    "question": "Người bệnh Trịnh Thị M bị viêm khớp dạng thấp. Hiện tại người bệnh xuất hiện sưng đau nhiều ở các khớp viêm. Là điều dưỡng chăm sóc người bệnh, anh chị sẽ thực hiện can thiệp điều dưỡng để giảm đau cho người bệnh là",
+                    "options": [
+                        "cho người bệnh nghỉ ngơi, chườm lạnh khớp viêm",
+                        "chườm nóng khớp viêm, nghỉ ngơi, thực hiện y lệnh thuốc giảm đau, chống viêm",
+                        "chườm lạnh khớp viêm, nghỉ ngơi, thực hiện y lệnh thuốc giảm đau, chống viêm",
+                        "chườm lạnh hoặc chườm nóng khớp viêm, nghỉ ngơi, thực hiện y lệnh thuốc giảm đau, chống viêm"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b4_q14",
+                    "question": "Người bệnh Nguyễn Thị V, 42 tuổi, bị viêm khớp dạng thấp. Hiện tại: Người bệnh sưng, đau ở khớp gối, khớp cổ chân của cả 2 bên, đi lại khó khăn. Người bệnh mệt mỏi, gầy sút , ăn uống kém, luôn lo lắng về bệnh. Chẩn đoán chăm sóc ưu tiên nhất với người bệnh là",
+                    "options": [
+                        "giảm khả năng hoạt động do hạn chế vận động khớp",
+                        "mệt mỏi, lo lắng do tình trạng đau khớp",
+                        "người bệnh đau và khó chịu do viêm các khớp",
+                        "nguy cơ thiếu hụt về dinh dưỡng do người bệnh ăn uống kém"
+                    ],
+                    "correct": 2
+                }
+            ]
+        },
+        {
+            "id": "bai5",
+            "title": "BÀI 5: CHĂM SÓC NGƯỜI BỆNH GÚT",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b5_q1",
+                    "question": "Bệnh gút là bệnh",
+                    "options": [
+                        "Rối loạn glucose trong máu.",
+                        "Rối loạn điện giải.",
+                        "Rối loạn chuyển hóa.",
+                        "Rối loạn chuyển hóa các nhân purin."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b5_q2",
+                    "question": "Bệnh gút thường có đặc điểm xét nghiệm máu",
+                    "options": [
+                        "Tăng Glucose.",
+                        "Tăng Acid uric.",
+                        "Tăng Creatine.",
+                        "Tăng Cholesteron."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b5_q3",
+                    "question": "Tính chất viêm khớp khởi phát trong đợt gút cấp thường có biểu hiện:",
+                    "options": [
+                        "Đau vào buổi sáng",
+                        "Đau vào buổi tối",
+                        "Đau vào buổi trưa",
+                        "Đau dữ dội về đêm và gần sáng"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b5_q4",
+                    "question": "Mục tiêu kiểm soát nồng độ Acid uric trong máu của người bệnh gút:",
+                    "options": [
+                        "≤360µmol/l",
+                        "≤416µmol/l",
+                        "≤480µmol/l",
+                        "≤500µmol/l"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b5_q5",
+                    "question": "Bệnh nhân không tuân thủ điều trị khiến tình trạng bệnh tăng đến giai đoạn gút mạn có hạt tophi, biến chứng hay gặp đối với người bệnh có hạt tophi:",
+                    "options": [
+                        "Hạ đường huyết",
+                        "Đau bụng",
+                        "Tăng huyết áp",
+                        "Nhiễm trùng hạt tophi."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b5_q6",
+                    "question": "Thuốc có thể test để chẩn đoán theo tiêu chuẩn Benet và Wood (1968) trong bệnh gút:",
+                    "options": [
+                        "Corticoid",
+                        "Chống viên Non-steroid",
+                        "Cochicin",
+                        "Paracetamol"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b5_q7",
+                    "question": "Chăm sóc người bệnh vỡ hạt tophi cần:",
+                    "options": [
+                        "Tránh cọ sát, tỳ đè lên vết thuơng",
+                        "Thay băng rửa vết thương hàng ngày.",
+                        "Chườm mát",
+                        "A và B"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b5_q8",
+                    "question": "Anh Nguyễn Văn A đi kiểm tra xét nghiệm máu, có chỉ số Acid uric trong máu 600µmol/l, thể trạng trung bình, vị trí các khớp chưa bao giờ xuất hiện sưng nóng đỏ, đau. Người bệnh đang ở giai đoạn:",
+                    "options": [
+                        "Gút mạn.",
+                        "Cơn Gút cấp.",
+                        "Tăng Acid uric máu không triệu chứng.",
+                        "Khỏe mạnh."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b5_q9",
+                    "question": "Bệnh nhân Lê Văn M được chẩn đoán Nhiễm trùng hạt tophi/ gút mạn. Hạt tophi tại vị trí mắt cá chân phải chảy dịch ra ga giường. Việc của điều dưỡng viên cần làm là:",
+                    "options": [
+                        "Thực hiện kháng sinh theo y lệnh",
+                        "Thay băng rửa vết thương.",
+                        "Thay ga trải giường.",
+                        "A, B và C"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b5_q10",
+                    "question": "Tư vấn dinh dưỡng cho bệnh nhân gút Trừ:",
+                    "options": [
+                        "Không sử dụng rượu, bia, uống > 2l nước mỗi ngaỳ.",
+                        "Giảm đạm",
+                        "Tuyệt đối không ăn các loại thịt.",
+                        "A và B"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b5_q11",
+                    "question": "Đánh giá hiệu quả chăm sóc người bệnh viêm khớp dạng thấp điều dưỡng dựa vào",
+                    "options": [
+                        "Đánh giá mức độ đau theo VAS, số khớp sưng đau, thời gian cứng khớp buổi sáng, khả năng vận động hàng ngày",
+                        "Chỉ cần đánh giá khả năng đi lại của người bệnh",
+                        "Đo mạch, nhiệt độ, huyết áp hàng ngày",
+                        "Đánh giá số lượng thuốc và thức ăn mà người bệnh đã sử dụng hôm trước"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b5_q12",
+                    "question": "Người bệnh Hoàng Văn A, được chẩn đoán và điều trị bệnh gút đã ổn định, tuy nhiên người bệnh tự ý bỏ thuốc, đợt này bệnh tái phát nặng hơn. Sau khi điều trị tại khoa 10 ngày, bệnh nhân không còn triệu chứng viêm và có kế hoạch cho ra viện. Bạn là điều dưỡng, bạn nên tư vấn giáo dục sức khỏe như thế nào cho bệnh nhân",
+                    "options": [
+                        "Hướng dẫn bệnh nhân hiểu về bệnh gút và mục tiêu điều trị.",
+                        "Hướng dẫn chế độ dinh dưỡng bệnh gút, chế độ tập thể dục.",
+                        "Hướng dẫn sử dụng thuốc và kế hoạch khám lại.",
+                        "Tất cả các ý trên."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b5_q13",
+                    "question": "Người bệnh Nguyễn Trung T, 56 tuổi, bị cơn gút cấp với khớp sưng, nóng, đỏ, đau, không đi lại được. Chẩn đoán điều dưỡng phù hợp nhất với người bệnh",
+                    "options": [
+                        "Cơn gút cấp.",
+                        "Đau khớp và hạn chế vận động.",
+                        "Đau và hạn chế vận động khớp liên quan đến tình trạng viêm khớp",
+                        "Gút có hạn chế vận động."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b5_q14",
+                    "question": "Người bệnh Vũ Văn B chẩn đoán cơn gút cấp, khớp bàn ngón I chân trái sưng nóng đỏ, đau, không có tổn thương da tại vị trí khớp viêm. Bạn là điều dưỡng sẽ thực hiện giảm đau cho bệnh nhân B bằng cách:",
+                    "options": [
+                        "Thực hiện y lệnh thuốc giảm đau, chống viêm.",
+                        "Chườm nóng tại vị trí khớp viêm.",
+                        "Chườm mát tại vị trí khớp viêm",
+                        "A và C"
+                    ],
+                    "correct": 3
+                }
+            ]
+        },
+        {
+            "id": "bai6",
+            "title": "BÀI 6: CHĂM SÓC NGƯỜI BỆNH VIÊM CỘT SỐNG DÍNH KHỚP",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b6_q1",
+                    "question": "Các tổn thương có thể gặp trong bệnh viêm cột sống dính khớp:",
+                    "options": [
+                        "Các điểm bám gân, dây chằng",
+                        "Bao khớp dẫn đến canci hóa",
+                        "Xơ hóa và dính khớp",
+                        "Tất cả các đáp án trên"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b6_q2",
+                    "question": "Tổn thương sớm nhất và điển hình nhất trong bệnh viêm cột sống dính khớp ở:",
+                    "options": [
+                        "Khớp cùng chậu",
+                        "Khớp háng hai bên",
+                        "Khớp gối hai bên",
+                        "Tất cả các khớp"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q3",
+                    "question": "Thuốc điều trị trong bệnh viêm cột sống dính khớp, trừ:",
+                    "options": [
+                        "Kháng sinh",
+                        "Giảm đau",
+                        "Chống viêm",
+                        "Thuốc chống thấp khớp"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q4",
+                    "question": "Nguyên nhân gây bệnh viêm cột sống dính khớp:",
+                    "options": [
+                        "Do di truyền",
+                        "Chưa rõ ràng",
+                        "Do nhiễm trùng",
+                        "Do tương tác thuốc"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b6_q5",
+                    "question": "Triệu chứng toàn phát của bệnh viêm Cột sống dính khớp:",
+                    "options": [
+                        "Sưng đau, hạn chế vận động nhiều khớp, teo cơ, biến dạng nhanh",
+                        "Sưng đau, hạn chế vận động nhiều khớp, teo cơ",
+                        "Sưng đau nhiều khớp, teo cơ, biến dạng nhanh",
+                        "Hạn chế vận động nhiều khớp, teo cơ, biến dạng nhanh"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q6",
+                    "question": "Viêm cột sống dính khớp thường",
+                    "options": [
+                        "Đau đối xứng, đau tăng về đêm.",
+                        "Đau đối xứng, cứng khớp.",
+                        "Đau nhiều khớp, đau tăng về đêm.",
+                        "Đau nhiều khớp đối xứng, đau tăng về đêm, đau đối xứng."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q7",
+                    "question": "Bệnh viêm cột sống dính khớp ảnh hưởng nhiều đến:",
+                    "options": [
+                        "Chức năng vận động khớp",
+                        "Khả năng lao động, sinh hoạt",
+                        "Chức năng hô hấp của người bệnh",
+                        "Đáp án A, B"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b6_q8",
+                    "question": "Người bệnh viêm cột sống dính khớp nếu không được chẩn đoán và điều trị kịp thời sẽ:",
+                    "options": [
+                        "Dẫn đến tàn phế suốt đời",
+                        "Suy giảm miễn dịch",
+                        "Đau nhức các khớp lớn",
+                        "Tổn thương tất cả các điểm bám gân"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q9",
+                    "question": "Xét nghiệm quan trọng để chẩn đoán bệnh viêm cột sống dính khớp:",
+                    "options": [
+                        "Kháng nguyên bạch cầu HLA B27",
+                        "Kháng thể bạch cầu HLA B27",
+                        "Yếu tố dạng thấp RF",
+                        "Chỉ số Aciduric"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q10",
+                    "question": "Dấu hiệu gợi ý chẩn đoán viêm cột sống dính khớp thể trục:",
+                    "options": [
+                        "Khi bệnh nhân có đau thắt lưng",
+                        "Khi bệnh nhân có đau thắt lưng kiểu viêm kéo dài trên 3 tháng ở người dưới 45 tuổi",
+                        "Dấu hiệu toàn thân (sốt, gầy sút cân...)",
+                        "Viêm khớp ngoại vi, viêm điểm bám tận"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b6_q11",
+                    "question": "Đặc điểm của cử động khép thuộc khớp hoạt dịch có nghĩa:",
+                    "options": [
+                        "Khép là cử động của một xương ra xa đường giữa của cơ thể",
+                        "Khép là cử động của một xương ra xa hai chi trên",
+                        "Khép là cử động của một xương vào gần đường giữa của cơ thể",
+                        "Khép là cử động của một xương gần hai chi trên"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b6_q12",
+                    "question": "Người bệnh Đoàn Văn K, 21 tuổi, bị viêm cột sống dính khớp. Hiện tại người bệnh xuất hiện sưng đau nhiều ở vùng cột sống thắt lưng cùng, mệt mỏi, lo lắng về bệnh, ăn kém. VAS 7 điểm, hạn chế vận động CSTL. Xét nghiệm máu: Máu lắng tăng 45/70 mm, CRP tăng nhẹ 0,95 mg/dl. HLA B27 dương tính, X- quang khớp cùng chậu viêm giai đoạn 2 cả hai bên. Theo anh/ chị chẩn đoán chăm sóc ưu tiên với người bệnh",
+                    "options": [
+                        "giảm khả năng hoạt động do đau",
+                        "mệt mỏi, lo lắng do tình trạng bệnh",
+                        "người bệnh đau và khó chịu do viêm cột sống dính khớp",
+                        "thiếu hụt dinh dưỡng do ăn kém"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b6_q13",
+                    "question": "Người bệnh Trần Đình Y, nam 21 tuổi, vào viện vì đau cột sống thắt lưng trên 5 tháng, đau nhiều về đêm và gần sáng, không đỡ đau khi nghỉ ngơi. Khám thời điểm nhập viện, người bệnh đau nhiều vùng cột sống thắt lưng lan xuống mặt trước đùi bên phải. Tham khảo hồ sơ bệnh án người bệnh được làm xét nghiệm HLA-B27 dương tính”. Với những triệu chứng trên, theo anh/ chị chẩn đoán được cho là phù hợp nhất với người bệnh là",
+                    "options": [
+                        "Đau cột sống lưng do thoát vị đĩa đệm",
+                        "Đau cột sống thắt lưng, đau thần kinh toại phải",
+                        "Viêm cột sống dính khớp",
+                        "Viêm khớp dạng thấp"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b6_q14",
+                    "question": "Người bệnh Nguyễn Văn T, vào viện với chẩn đoán “Viêm cột sống dính khớp”. Hiện tại bác sỹ đã chỉ định cho người bệnh ra viện. Là điều dưỡng chăm sóc người bệnh, anh (chị) sẽ giáo dục cho người bệnh, để hạn chế các biến chứng tại cột sống thắt lưng người bệnh nên",
+                    "options": [
+                        "nằm đệm mềm khi ngủ",
+                        "nằm võng",
+                        "nằm đệm cứng",
+                        "nằm đệm nước"
+                    ],
+                    "correct": 2
+                }
+            ]
+        }
+    ]
+}

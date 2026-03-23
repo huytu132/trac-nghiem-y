@@ -1,0 +1,1377 @@
+{
+    "title": "Thận tiết niệu",
+    "description": "Câu hỏi lượng giá Modun 7",
+    "sections": [
+        {
+            "id": "b1",
+            "title": "B1: GIẢI PHẪU SINH LÝ THẬN TIẾT NIỆU",
+            "description": "Chọn câu trả lời đúng nhất bằng cách khoanh tròn vào chữ cái đầu câu",
+            "questions": [
+                {
+                    "id": "b1_q1",
+                    "question": "Những mô tả sau về thận phải đều đúng, ngoại trừ:",
+                    "options": [
+                        "Thường nằm cao hơn thận trái",
+                        "Liên quan bờ trong với tĩnh mạch chủ dưới",
+                        "Liên quan mặt trước với gan, góc đại tràng phải và tá tràng",
+                        "Liên quan ở mặt sau giống thận trái"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q2",
+                    "question": "Liên quan phía trước của thận trái:",
+                    "options": [
+                        "Gan, dạ dày, tụy, lách, đại tràng",
+                        "Dạ dày, tụy, lách, tiểu tràng, đại tràng",
+                        "Gan, tá tràng, đại tràng",
+                        "Gan, tụy, lách, tiểu tràng, đại tràng"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q3",
+                    "question": "Cực trên của thận là:",
+                    "options": [
+                        "Cơ hoành",
+                        "Xương sườn XI và XII",
+                        "Phổi và màng phổi",
+                        "Tuyến thượng thận"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q4",
+                    "question": "Những mô tả sau về bàng quang của nam và nữ đều đúng, trừ:",
+                    "options": [
+                        "Mặt trên có phúc mạng phủ",
+                        "Đỉnh có dây chằng rốn giữa",
+                        "Có hình thể thay đổi theo thể tích nước tiểu",
+                        "Có tuyến tiên liệt nằm dưới cổ bàng quang"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q5",
+                    "question": "Quá trình lọc xảy ra khi:",
+                    "options": [
+                        "Ph > Pk + Pb",
+                        "Ph = Pk + Pb",
+                        "Ph < Pk + Pb",
+                        "Ph > Pk - Pb"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q6",
+                    "question": "Hấp thu Glucose ở ống thận:",
+                    "options": [
+                        "Hấp thu tất cả các đoạn của ống thận",
+                        "100% hấp thu ở ống lượn gần",
+                        "Hấp thu ở ống lượn gần và ống lượn xa",
+                        "Hấp thu ở quai Henle"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q7",
+                    "question": "H20 được hấp thu ở ống lược gần:",
+                    "options": [
+                        "100%",
+                        "65%",
+                        "15%",
+                        "9%"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q8",
+                    "question": "Hấp thu H20 ở ống thận:",
+                    "options": [
+                        "Hấp thu ở tất cả các đoạn của ống thận",
+                        "Hấp thu nhiều nhất ở ống lược gần",
+                        "Hấp thu ở ống lượn xa và ống lượn gần",
+                        "Được điều hòa bởi Aldosteron"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q9",
+                    "question": "Hấp thu Acid amin và protein:",
+                    "options": [
+                        "100% hấp thu ở ống lượn gần",
+                        "Protein hấp thu bằng cơ chế ẩm bào",
+                        "Acidamin được hấp thu tích cực",
+                        "Cả A,B và C"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q10",
+                    "question": "Natri không được hấp thu ở:",
+                    "options": [
+                        "Ống lượn gần",
+                        "Ống góp",
+                        "Ngành lên quai Henle",
+                        "Ngành xuống quai henle"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q11",
+                    "question": "Tính chất nước tiểu bình thường: Màu vàng, mùi khai",
+                    "options": [
+                        "PH acid, ure và creatinin cao",
+                        "PH kiềm, Ure và Creatinin cao",
+                        "Không có bạch cầu, hồng cầu, Protein.",
+                        "A, B và D",
+                        "A, B, C và D"
+                    ],
+                    "correct": 4
+                },
+                {
+                    "id": "b1_q12",
+                    "question": "Kích thước và phân đọan niệu đạo nam:",
+                    "options": [
+                        "Dài khoảng 4.5 cm chia làm 4 đoạn",
+                        "Dài khoảng 4.5 cm chia thành 2 đoạn",
+                        "Dài khoảng 16 cm chia thành 2 đoạn",
+                        "Dài khoảng 16 cm chia thành 4 đoạn"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q13",
+                    "question": "Nhu mô thận gồm:",
+                    "options": [
+                        "Vùng tủy thận và vùng vỏ thận",
+                        "Vỏ thận và các cột thận",
+                        "Tiểu thùy vỏ và tháp thận",
+                        "Vùng tủy thận và các đài thận"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q14",
+                    "question": "Mỗi một Nephron bao gồm:",
+                    "options": [
+                        "Tiểu cầu thận và ống lượn gần",
+                        "Tiểu cầu thận và ống thu thập",
+                        "Tiểu cầu thận và hệ thống ống sinh niệu",
+                        "Tiểu cầu thận và quai Helle"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q15",
+                    "question": "Đoạn chậu hông của niệu quản nam đi sau:",
+                    "options": [
+                        "Túi tinh",
+                        "Ống dẫn tinh",
+                        "Trực tràng",
+                        "Động mạch chậu ngoài"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q16",
+                    "question": "Niệu quản của nam giới chia thành các đoạn theo thứ tự từ trong ra ngoài:",
+                    "options": [
+                        "Tiền liệt, nội thành, màng, xốp",
+                        "Nội thành, tiền liệt, màng, xốp",
+                        "Màng, tiền liệt, nội thành, xốp",
+                        "Màng, nội thành, tiền liệt, xốp"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q17",
+                    "question": "Hố thuyền thuộc phần niệu đạo:",
+                    "options": [
+                        "Đoạn màng",
+                        "Đoạn nội thành",
+                        "Đoạn tiền liệt",
+                        "Đoạn xốp"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q18",
+                    "question": "Hấp thu Glucose ở ống thận:",
+                    "options": [
+                        "Hấp thu tất cả các đoạn của ống thận",
+                        "100% hấp thu ở ống lượn gần",
+                        "Hấp thu ở ống lượn gần và ống lượn xa",
+                        "Hấp thu ở quai Henle"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q19",
+                    "question": "Hấp thu H20 ở ống thận:",
+                    "options": [
+                        "Hấp thu ở tất cả các đoạn của ống thận",
+                        "Hấp thu nhiều nhất ở ống lược gần",
+                        "Hấp thu ở ống lượn xa và ống lượn gần",
+                        "Được điều hòa bởi Aldosteron"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q20",
+                    "question": "Natri không được hấp thu ở:",
+                    "options": [
+                        "Ống lượn gần",
+                        "Ống góp",
+                        "Ngành lên quai Henle",
+                        "Ngành xuống quai henle"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b1_q21",
+                    "question": "Tính chất nước tiểu bình thường, trừ:",
+                    "options": [
+                        "Màu vàng, mùi khai",
+                        "pH acid, ure và creatinin cao",
+                        "pH kiềm, ure và creatinin cao",
+                        "Không có bạch cầu, hồng cầu, Protein."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q22",
+                    "question": "Bình thường nước tiểu không tràn vào niệu đạo do:",
+                    "options": [
+                        "Cơ thắt ngoài (cơ thắt vân) bàng quang co",
+                        "Cơ thắt trong bàng quang co",
+                        "Bàng quang co",
+                        "Vỏ não bị kích thích"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q23",
+                    "question": "Niệu đạo nam gồm các đoạn:",
+                    "options": [
+                        "Tiền liệt, màng và xốp",
+                        "Tiền liệt, dương vật và vật xốp",
+                        "Tiền liệt, màng và dương vật",
+                        "Màng, xốp, dương vật"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q24",
+                    "question": "Tạng nào là tạng nằm ngoài phúc mạc",
+                    "options": [
+                        "Gan",
+                        "Tá tràng",
+                        "Thận",
+                        "Buồng trứng"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q25",
+                    "question": "Cơ quan chỉ huy giãn cơ thắt vân gây động tác tiểu tiện chủ động:",
+                    "options": [
+                        "Vỏ não",
+                        "Tiểu não",
+                        "Hành não",
+                        "Cầu não"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b1_q26",
+                    "question": "Protein và acid amin được tái hấp thu ở:",
+                    "options": [
+                        "Cầu thận",
+                        "Ống lượn gần",
+                        "Quai Henle",
+                        "Ống lượn xa"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b1_q27",
+                    "question": "Mô tả nào sau đây không đúng đối với bàng quang:",
+                    "options": [
+                        "Hai niệu quản đổ vào bàng quang ở hai góc cao nhất của tam giác bàng quang.",
+                        "Khi cơ bàng quang co, các cơ thành bàng quang áp chặt vào lỗ niệu đạo, làm nước tiểu không trào ngược lên bể thận",
+                        "Trương lực tự nhiên của cơ thắt trong thuận lợi cho nước tiểu từ bàng quang thoát ra niệu đạo",
+                        "Cơ thắt ngoài là cơ thắt vân chịu sự chi phối của vỏ não"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b1_q28",
+                    "question": "Sự tái hấp thu glucose ở ống gần, ngoại trừ:",
+                    "options": [
+                        "Glucose chỉ được hấp thu tại ống lượn gần",
+                        "Nếu mức đường huyết trên ngưỡng, phần glucose trên ngưỡng sẽ bị đào thải hết",
+                        "Glucose máu thấp hơn 1,8g/l được hấp thu hoàn toàn theo cơ chế vận chuyển tích cực thứ phát.",
+                        "Glucose máu trên ngưỡng của thận thì một phần bị đào thải qua nước tiểu"
+                    ],
+                    "correct": 2
+                }
+            ]
+        },
+        {
+            "id": "b3",
+            "title": "B3: CÁC CĂN NGUYÊN GÂY NHIỄM KHUẨN TIẾT NIỆU; HƯỚNG DẪN LẤY, VẬN CHUYỂN BẢO QUẢN XÉT NGHIỆM VI SINH",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b3_q1",
+                    "question": "Thời điểm lấy bệnh phẩm nước tiểu tốt nhất:",
+                    "options": [
+                        "Bãi nước tiểu đầu tiên vào buổi sáng sớm",
+                        "Lấy trước khi bệnh nhân sử dụng kháng sinh",
+                        "Lấy bãi nước tiểu cuối, trước khi bệnh nhân đi ngủ",
+                        "Lấy lúc nào cũng được."
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b3_q2",
+                    "question": "Bệnh phẩm nước tiểu nào sau đây không được lấy để làm xét nghiệm nuôi cấy.",
+                    "options": [
+                        "Nước tiểu giữa dòng",
+                        "Nước tiểu lấy qua catheter",
+                        "Nước tiểu lấy qua chọc hút vào bàng quang trên xương mu.",
+                        "Nước tiểu trong túi chứa nước tiểu."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b3_q3",
+                    "question": "Trong trường hợp nghi nghờ người bệnh nhiễm khuẩn tiết niệu do lậu cầu (Neisseria gonorrhoeae) lấy bệnh phẩm nước tiểu như thế nào:",
+                    "options": [
+                        "Buổi sáng, ngay dòng nước tiểu đầu tiên",
+                        "Buổi sáng và hứng nước tiểu giữa dòng",
+                        "Buổi tối và hứng nước tiểu cuối dòng",
+                        "Tốt nhất là lấy nước tiểu đầu dòng trước khi BN dùng kháng sinh"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b3_q4",
+                    "question": "Tác nhân chính gây nhiễm khuẩn tiết niệu ở nước ta là:",
+                    "options": [
+                        "Staphylococcus aureus",
+                        "Pseudomonas aeruginosa",
+                        "Escherichia coli",
+                        "Enteroccocus."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b3_q5",
+                    "question": "Triệu chứng nào sau đây là triệu chứng của nhiễm khuẩn đường tiết niệu:",
+                    "options": [
+                        "Tiểu mủ",
+                        "Tiểu máu",
+                        "Đau tức vùng bụng dưới",
+                        "Tất cả các ý trên đều đúng"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b3_q6",
+                    "question": "Đường lây nhiễm khuẩn tiết niệu chủ yếu ở Việt Nam:",
+                    "options": [
+                        "Nhiễm khuẩn tiết niệu ngược dòng",
+                        "Nhiễm khuẩn tiết niệu theo đường máu",
+                        "Nhiễm khuẩn tiết niệu theo đường bạch huyết",
+                        "Nhiễm khuẩn tiết niệu từ các cơ quan phụ cận."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b3_q7",
+                    "question": "Để phát hiện chẩn đoán nhanh nhiểm khuẩn đường tiểu, người ta dùng giấy thử nhúng nước tiểu, kết luận nhiểm khuẩn đường tiểu khi:",
+                    "options": [
+                        "Có vi khuẩn niệu và bạch cầu niệu",
+                        "Có bạch cầu niệu và protein niệu dương tính",
+                        "Có bạch cầu niệu và pH kiềm",
+                        "Có bạch cầu niệu và nitrite dương tính"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b3_q8",
+                    "question": "Đối tượng nào có yếu tố nguy cơ cao gây nhiễm khuẩn tiết niệu:",
+                    "options": [
+                        "Phụ nữ đang mang thai",
+                        "Bệnh nhân bị lupus ban đỏ hệ thống",
+                        "Bệnh nhân đái tháo đường",
+                        "Tất cả các ý trên"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b3_q9",
+                    "question": "Các yếu tố nào sau đây không làm tăng nguy cơ gây nhiễm khuẩn tiết niệu",
+                    "options": [
+                        "Uống nhiều nước",
+                        "Bệnh nhân mắc các bệnh mạn tính (HIV, đái tháo đường…)",
+                        "Phụ nữ mang thai",
+                        "Bệnh nhân bị sỏi đường tiết niệu."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b3_q10",
+                    "question": "Biện pháp nào sau đây không có tác dụng phòng nhiễm khiễm khuẩn tiết niệu:",
+                    "options": [
+                        "Uống nhiều nước",
+                        "Không nhịn tiểu",
+                        "Tắm ngâm mình trong bồn tắm có chứa xà phòng",
+                        "Tăng cường thực phẩm giàu vitamin C."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b3_q11",
+                    "question": "Một trong những nguyên tắc xử dụng kháng sinh trong nhiểm trùng đường tiểu là:",
+                    "options": [
+                        "Điều trị ngay sau khi có kết quả nhuộm soi.",
+                        "Điều trị ngay khi lâm sàng có triệu chứng gợi ý nhiểm trùng đường tiểu",
+                        "Điều trị ngay sau khi lấy nước tiểu xét nghiệm vi trùng học",
+                        "Đợi kết quả nuôi cấy và kháng sinh đồ."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b3_q12",
+                    "question": "Vi khuẩn nào sau đây không thuộc họ vi khuẩn đường ruột:",
+                    "options": [
+                        "Escherichia coli",
+                        "Klebsiella pneumonia",
+                        "Proteus mirabillis",
+                        "Pseudomonas aeruginosa."
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b3_q13",
+                    "question": "Cầu khuẩn gây nhiễm khuẩn tiết niệu hàng đầu ở Việt Nam.",
+                    "options": [
+                        "Staphylococcus aureus",
+                        "Streptococcus agalactiae",
+                        "Enterococcus sp",
+                        "Staphylococcus saprophyticus."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b3_q14",
+                    "question": "Câu hỏi tình huống: Bà A đi khám vì lý do buốt, rát khi đi tiểu. Nhuộm soi nước tiểu bệnh nhân thấy có nhiều bạch cầu đa nhân. Kết quả cấy đếm cho thấy có > 100.000 CFU/ ml vi khuẩn Escherichia coli và 10.000 vi khuẩn Staphylococcus epidermidis. BN A có bị viêm đường tiết niệu không và căn nguyên là gì?",
+                    "options": [
+                        "Có bị viêm đường tiết niệu, căn nguyên là E. Coli do số lượng lớn > 100.000 CFU/ml (Staphylococcus epidermidis chỉ là vi khuẩn vi hệ).",
+                        "Không bị viêm đường tiết niệu vì Staphylococcus epidermidis chỉ là vi khuẩn vi hệ.",
+                        "Có bị viêm đường tiết niệu, căn nguyên là Staphylococcus epidermidis.",
+                        "Không xác định được căn nguyên gây bệnh."
+                    ],
+                    "correct": 0
+                }
+            ]
+        },
+        {
+            "id": "b4",
+            "title": "BÀI 4: DINH DƯỠNG CHO NGƯỜI BỆNH SUY THẬN MẠN, HỘI CHỨNG THẬN HƯ",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b4_q1",
+                    "question": "Nguyên tắc năng lượng một ngày ở người bệnh mắc hội chứng thận hư là",
+                    "options": [
+                        "Năng lượng 20 – 25Kcal/kg cân nặng/24h.",
+                        "Năng lượng 25 – 30Kcal/kg cân nặng/24h.",
+                        "Năng lượng 30 – 35Kcal/kg cân nặng/24h.",
+                        "Năng lượng 35 – 40Kcal/kg cân nặng/24h."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q2",
+                    "question": "Nguyên tắc trong xây dựng thực đơn hội chứng thận hư Protein bao nhiêu?",
+                    "options": [
+                        "1,0 – 1,2g/kg/ngày + lượng protein mất qua nước tiểu",
+                        "1,2 – 1,5g/kg/ngày",
+                        "1,5 – 2g/kg/ngày",
+                        "2 – 2,5g/kg/ngày"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q3",
+                    "question": "Nguyên tắc trong xây dựng thực đơn hội chứng thận hư Lipid chiếm tỉ lệ bao nhiêu?",
+                    "options": [
+                        "15 - 20% tổng năng lượng",
+                        "20 - 25% tổng năng lượng",
+                        "25 - 30% tổng năng lượng",
+                        "30 - 35% tổng năng lượng"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q4",
+                    "question": "Thực phẩm nào nên hạn chế sử dụng đối với người bệnh hội chứng thận hư",
+                    "options": [
+                        "Thực phẩm chế biến sẵn.",
+                        "Khoai tây chiên tẩm gia vị mặn.",
+                        "Các loại thịt nhiều mỡ",
+                        "Nhóm ngũ cốc"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q5",
+                    "question": "1g Muối có chứa bao nhiêu miligam natri",
+                    "options": [
+                        "1g muối = 200mg",
+                        "1g muối = 300mg",
+                        "1g muối = 400mg",
+                        "1g muối = 500mg"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q6",
+                    "question": "Nguyên tắc năng lượng một ngày ở người bệnh mắc suy thận mạn tính chưa lọc máu là",
+                    "options": [
+                        "Năng lượng 20 – 25Kcal/kg cân nặng/24h.",
+                        "Năng lượng 25 – 30Kcal/kg cân nặng/24h.",
+                        "Năng lượng 30 – 35Kcal/kg cân nặng/24h.",
+                        "Năng lượng 35 – 40Kcal/kg cân nặng/24h."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q7",
+                    "question": "Nguyên tắc trong xây dựng thực đơn suy thận mạn tính chưa lọc máu giai đoạn 3 thì lượng protein là bao nhiêu?",
+                    "options": [
+                        "Protein: 0,8 – 1g/kg cân nặng/ngày.",
+                        "Protein: 0,7 – 0,8g/kg cân nặng/ngày.",
+                        "Protein: 0,6 – 0,7g/kg cân nặng/ngày.",
+                        "Protein: 0,5 – 0,6g/kg cân nặng/ngày."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q8",
+                    "question": "Nguyên tắc trong xây dựng thực đơn suy thận mạn tính chưa lọc máu thì lượng Lipid chiếm tỉ lệ bao nhiêu?",
+                    "options": [
+                        "15 - 20% tổng năng lượng",
+                        "20 - 25% tổng năng lượng",
+                        "20 - 30% tổng năng lượng",
+                        "25 - 30% tổng năng lượng"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q9",
+                    "question": "Thực phẩm nào nên sử dụng đối với người bệnh suy thận mạn tính chưa lọc máu",
+                    "options": [
+                        "Thực phẩm chế biến sẵn.",
+                        "Khoai tây chiên tẩm gia vị mặn.",
+                        "Các loại thịt nhiều mỡ",
+                        "Nhóm ngũ cốc"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b4_q10",
+                    "question": "Loại quả chín nào sau đây coc chứa hàm lượng kali thấp nhất?",
+                    "options": [
+                        "Quả mơ",
+                        "Quả sầu riêng",
+                        "Quả cam",
+                        "Quả lê"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q11",
+                    "question": "Nguyên tắc năng lượng một ngày ở người bệnh mắc suy thận mạn tính có lọc máu là",
+                    "options": [
+                        "Năng lượng 20 – 25Kcal/kg cân nặng/24h.",
+                        "Năng lượng 25 – 30Kcal/kg cân nặng/24h.",
+                        "Năng lượng 30 – 35Kcal/kg cân nặng/24h.",
+                        "Năng lượng 35 – 40Kcal/kg cân nặng/24h."
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b4_q12",
+                    "question": "Nguyên tắc trong xây dựng thực đơn suy thận mạn tính có lọc máu 1 lần 1 tuần thì lượng potein là bao nhiêu?",
+                    "options": [
+                        "Protein: 1g/kg cân nặng sau lọc máu/ngày.",
+                        "Protein: 1,2g/kg cân nặng sau lọc máu/ngày.",
+                        "Protein: 1,4g/kg cân nặng sau lọc máu/ngày.",
+                        "Protein: Không cần khống chế."
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q13",
+                    "question": "Nguyên tắc trong xây dựng thực đơn suy thận mạn tính chưa lọc máu thì lượng Lipid chiếm tỉ lệ bao nhiêu?",
+                    "options": [
+                        "15 - 20% tổng năng lượng",
+                        "20 - 25% tổng năng lượng",
+                        "20 - 30% tổng năng lượng",
+                        "25 - 30% tổng năng lượng"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q14",
+                    "question": "Thực phẩm nào không nên sử dụng đối với người bệnh suy thận mạn tính đã lọc máu",
+                    "options": [
+                        "Các thực phẩm chế biến sẵn có nhiều muối, mỳ chính.",
+                        "Đậu đỗ, sữa đậu nành.",
+                        "Các loại thịt nhiều mỡ",
+                        "Nhóm ngũ cốc"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b4_q15",
+                    "question": "Loại quả chín nào sau đây không chứa hàm lượng kali:",
+                    "options": [
+                        "Quả mơ",
+                        "Quả sầu riêng",
+                        "Chôm chôm",
+                        "Quả lê"
+                    ],
+                    "correct": 2
+                }
+            ]
+        },
+        {
+            "id": "b5_2",
+            "title": "BÀI 5: NHẬN ĐỊNH NGƯỜI BỆNH THẬN TIẾT NIỆU",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b5_2_q1",
+                    "question": "Vô niệu hoàn toàn là khi lượng nước tiểu trong 24 giờ dưới",
+                    "options": [
+                        "100 ml",
+                        "150 ml",
+                        "200 ml",
+                        "250 ml"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b5_2_q2",
+                    "question": "Một trong những nguyên nhân gây vô niệu ở nam giới là",
+                    "options": [
+                        "viêm ống thận cấp do ngộ độc",
+                        "sỏi bàng quang",
+                        "viêm niệu đạo",
+                        "viêm tuyến tiền liệt"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b5_2_q3",
+                    "question": "Triệu chứng đặc trưng nhất trong bệnh cầu thận là",
+                    "options": [
+                        "sốt cao",
+                        "thiếu máu",
+                        "đau",
+                        "phù"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b5_2_q4",
+                    "question": "Sỏi thận dẫn đến hiện tượng",
+                    "options": [
+                        "đái buốt",
+                        "đái rắt",
+                        "vô niệu",
+                        "bí đái"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b5_2_q5",
+                    "question": "Viêm bàng quang sẽ không dẫn đến hiện tượng",
+                    "options": [
+                        "đái buốt",
+                        "vô niệu",
+                        "đái rắt",
+                        "đái ra máu"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b5_2_q6",
+                    "question": "Người bệnh Vũ Thu M; bị vô niệu. Thầy thuốc ra chỉ định dùng thuốc Furosemid cho người bệnh. Là điều dưỡng chăm sóc người bệnh, anh (chị) sẽ hướng dẫn người bệnh dùng thuốc Furosemid vào",
+                    "options": [
+                        "buổi sáng",
+                        "buổi trưa",
+                        "buổi chiều",
+                        "buổi tối"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b5_2_q7",
+                    "question": "Người bệnh Trần Thị H; bị bí tiểu. Là điều dưỡng chăm sóc người bệnh, anh (chị) sẽ hướng dẫn người bệnh",
+                    "options": [
+                        "chườm lạnh vùng hạ vị",
+                        "chườm lạnh vùng hạ vị, mở vòi nước chảy mỗi khi đi tiểu",
+                        "chườm nóng vùng hạ vị",
+                        "chườm nóng vùng hạ vị, mở vòi nước chảy mỗi khi đi tiểu"
+                    ],
+                    "correct": 3
+                }
+            ]
+        },
+        {
+            "id": "b6",
+            "title": "BÀI 6: CHĂM SÓC NGƯỜI BỆNH SUY THẬN MẠN",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b6_q1",
+                    "question": "Theo định nghĩa của Hội Thận học Hoa Kỳ (2002), bệnh thận mạn tính được xác định khi có tổn thương thận kéo dài:",
+                    "options": [
+                        "≥2 tháng",
+                        "≥ 3 tháng",
+                        "≥ 4 tháng",
+                        "≥ 5 tháng"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b6_q2",
+                    "question": "Chăm sóc người bệnh suy thận mạn có tăng huyết áp cần phải chú ý:",
+                    "options": [
+                        "Bổ sung đạm trong khẩu phần ăn",
+                        "Theo dõi cân nặng",
+                        "Ăn giảm muối",
+                        "Tăng cường lượng nước vào"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b6_q3",
+                    "question": "Người bệnh suy thận có hội chứng ure máu cao thường có các dấu hiệu:",
+                    "options": [
+                        "Buồn nôn, nôn",
+                        "Sốt cao, môi khô, lưỡi bẩn",
+                        "Tiểu buốt, tiểu rắt",
+                        "Tất cả các ý trên"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q4",
+                    "question": "Người bệnh suy thận mạn có tăng ure máu cần hạn chế loại thức ăn nào sau đây:",
+                    "options": [
+                        "Protit",
+                        "Gluxit",
+                        "Lipit",
+                        "Tất cả các ý trên"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b6_q5",
+                    "question": "Xét nghiệm nào sau đây có giá trị đánh giá chính xác nhất mức độ suy thận:",
+                    "options": [
+                        "Nồng độ hemoglobin máu",
+                        "Nồng độ ure máu",
+                        "Mức lọc cầu thận",
+                        "Điện giải đồ máu"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b6_q6",
+                    "question": "Người bệnh suy thận mạn trong chế độ ăn cần tăng cường loại thức ăn nào sau đây:",
+                    "options": [
+                        "Hoa quả sấy khô",
+                        "Tinh bột ít đạm như các loại khoai, sắn",
+                        "Các loại đường, mật ong, mật mía",
+                        "Cả B và C"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b6_q7",
+                    "question": "Trong suy thận mạn có thể gặp một số biểu hiện lâm sàng và cận lâm sàng sau, TRỪ:",
+                    "options": [
+                        "Phù",
+                        "Tăng huyết áp",
+                        "Tăng nồng độ creatinin nước tiểu",
+                        "Tăng kali máu"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b6_q8",
+                    "question": "Chế độ ăn giảm đạm trong điều trị bảo tồn suy thận mạn nhằm các mục đích sau đây, TRỪ:",
+                    "options": [
+                        "Hạn chế tăng ure máu",
+                        "Hạn chế tăng kali máu",
+                        "Làm chậm tiến triển của suy thận mạn",
+                        "Ngăn ngừa các biến chứng"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b6_q9",
+                    "question": "Nguyên nhân chính gây thiếu máu trong suy thận mạn là:",
+                    "options": [
+                        "Mất hồng cầu qua nước tiểu",
+                        "Suy tủy xương",
+                        "Giảm tổng hợp erythropoietin từ thận",
+                        "Suy dinh dưỡng"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b6_q10",
+                    "question": "Suy thận mạn được điều trị thay thế thận suy khi:",
+                    "options": [
+                        "Mức lọc cầu thận < 30 ml/phút",
+                        "Tăng huyết áp nặng",
+                        "Mức lọc cầu thận < 15 ml/phút",
+                        "Thiếu máu nặng"
+                    ],
+                    "correct": 2
+                }
+            ]
+        },
+        {
+            "id": "b7",
+            "title": "BÀI 7: CHĂM SÓC NGƯỜI BỆNH HỘI CHỨNG THẬN HƯ",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b7_q1",
+                    "question": "Tổn thương trong hội chứng thận hư ở:",
+                    "options": [
+                        "Cầu thận",
+                        "Ống thận",
+                        "Ống góp",
+                        "Nhu mô thận"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q2",
+                    "question": "Nguyên nhân do bệnh tự miễn gây hội chứng thận hư là:",
+                    "options": [
+                        "Bệnh thận do đái tháo đường",
+                        "Bệnh lupus ban đỏ",
+                        "Bệnh nhiễm trùng",
+                        "Dùng thuốc"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b7_q3",
+                    "question": "Nguyên nhân chủ yếu của phù trong hội chứng thận hư là:",
+                    "options": [
+                        "Giữ nước",
+                        "Giữ muối",
+                        "Giảm áp lực keo trong máu",
+                        "Uống nhiều nước"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b7_q4",
+                    "question": "Trong chẩn đoán hội chứng thận hư, protein niệu:",
+                    "options": [
+                        ">3.5g/24h",
+                        "<3.5g/24h",
+                        ">3.0g/24h",
+                        ">4.0g/24h"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q5",
+                    "question": "Sử dụng thuốc lợi tiểu trong hội chứng thận hư có tác dụng chính là:",
+                    "options": [
+                        "Tăng mức lọc cầu thận",
+                        "Đái nhiều",
+                        "Tăng cường chức năng thận",
+                        "Giảm phù"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b7_q6",
+                    "question": "Thuốc nào sau đây là quan trọng nhất trong điều trị hội chứng thận hư nguyên nhân tự miễn:",
+                    "options": [
+                        "Kháng sinh",
+                        "Chống đông",
+                        "Thuốc Corticoid",
+                        "Bảo vệ niêm mạc dạ dày"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b7_q7",
+                    "question": "Khi người bệnh phù 2 chi dưới trong hội chứng thận hư thì gọi là:",
+                    "options": [
+                        "Phù 2 chi dưới",
+                        "Phù toàn thân",
+                        "Phù trắng mềm",
+                        "Phù khu trú"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b7_q8",
+                    "question": "Người bệnh có hội chứng thận hư thì số lượng nước tiểu:",
+                    "options": [
+                        "Ít",
+                        "Thiểu niệu",
+                        "Bình thường hoặc đái ít",
+                        "Nhiều"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b7_q9",
+                    "question": "Trong hội chứng thận hư:",
+                    "options": [
+                        "Phù liên quan đến giữ nước",
+                        "Phù liên quan đến đái ít",
+                        "Phù liên quan đến giảm áp lực keo trong máu",
+                        "Protein niệu liên quan đến tổn thương ống thận"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b7_q10",
+                    "question": "Cung cấp dinh dưỡng cho người bệnh có hội chứng thận hư:",
+                    "options": [
+                        "Giảm đạm",
+                        "Giảm mỡ",
+                        "Tăng đạm, giảm mỡ",
+                        "Tăng đạm, tăng mỡ"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b7_q11",
+                    "question": "Tình huống lâm sàng: Người bệnh Phạm Văn M, 27 tuổi. Lý do vào viện: phù; Tiền sử: Phát hiện hội chứng thận hư cách đây 3 năm/ đang điều trị medrol. Chẩn đoán: Hội chứng thận hư. Nhận định: người bệnh tỉnh, mệt, phù toàn thân. Huyết áp 130/90 mmHg; Người bệnh đau nhẹ vùng thắt lưng, tiểu 1500 ml/24 giờ (không dùng thuốc lợi tiểu), nước tiểu màu vàng nhạt. Người bệnh mệt, chán ăn, hay buồn nôn. Cận lâm sàng: Hồng cầu 4,3T/l; Ure: 6,4 mmol/l; Creatinin: 90 micmol/l; Triglycerid: 5,6 mmol/l, Albumin máu: 28 g/l. Protein niệu: 4,5g/24h. Người bệnh ngứa đầu. Người bệnh đang dùng thuốc theo chỉ định của bác sĩ. Nhận định cận lâm sàng nào là đúng:",
+                    "options": [
+                        "Ure cao",
+                        "Creatinin cao",
+                        "Triglycerid cao",
+                        "Albumin máu bình thường"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b7_q12",
+                    "question": "Tình huống lâm sàng: Người bệnh Phạm Văn M, 27 tuổi. Lý do vào viện: phù; Tiền sử: Phát hiện hội chứng thận hư cách đây 3 năm/ đang điều trị medrol. Chẩn đoán: Hội chứng thận hư. Nhận định: người bệnh tỉnh, mệt, phù toàn thân. Huyết áp 130/90 mmHg; Người bệnh đau nhẹ vùng thắt lưng, tiểu 1500 ml/24 giờ (không dùng thuốc lợi tiểu), nước tiểu màu vàng nhạt. Người bệnh mệt, chán ăn, hay buồn nôn. Cận lâm sàng: Hồng cầu 4,3T/l; Ure: 6,4 mmol/l; Creatinin: 90 micmol/l; Triglycerid: 5,6 mmol/l, Albumin máu: 28 g/l. Protein niệu: 4,5g/24h. Người bệnh ngứa đầu. Người bệnh đang dùng thuốc theo chỉ định của bác sĩ. Nhận định cận lâm sàng nào là đúng:",
+                    "options": [
+                        "Albumin máu giảm",
+                        "Protein niệu cao",
+                        "Triglycerid cao",
+                        "Cả A, B và C"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b7_q13",
+                    "question": "Tình huống lâm sàng: Người bệnh Phạm Văn M, 27 tuổi. Lý do vào viện: phù; Tiền sử: Phát hiện hội chứng thận hư cách đây 3 năm/ đang điều trị medrol. Chẩn đoán: Hội chứng thận hư. Nhận định: người bệnh tỉnh, mệt, phù toàn thân. Huyết áp 130/90 mmHg; Người bệnh đau nhẹ vùng thắt lưng, tiểu 1500 ml/24 giờ (không dùng thuốc lợi tiểu), nước tiểu màu vàng nhạt. Người bệnh mệt, chán ăn, hay buồn nôn. Cận lâm sàng: Hồng cầu 4,3T/l; Ure: 6,4 mmol/l; Creatinin: 90 micmol/l; Triglycerid: 5,6 mmol/l, Albumin máu: 28 g/l. Protein niệu: 4,5g/24h. Người bệnh ngứa đầu. Người bệnh đang dùng thuốc theo chỉ định của bác sĩ.  Chẩn đoán điều dưỡng phù hợp:",
+                    "options": [
+                        "Phù liên quan đến giữ muối",
+                        "Phù liên quan đến giảm protein máu",
+                        "Phù liên quan đến đái ít",
+                        "Phù liên quan đến giữa muối và đái protein"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b7_q14",
+                    "question": "Tình huống lâm sàng: Người bệnh Phạm Văn M, 27 tuổi. Lý do vào viện: phù; Tiền sử: Phát hiện hội chứng thận hư cách đây 3 năm/ đang điều trị medrol. Chẩn đoán: Hội chứng thận hư. Nhận định: người bệnh tỉnh, mệt, phù toàn thân. Huyết áp 130/90 mmHg; Người bệnh đau nhẹ vùng thắt lưng, tiểu 1500 ml/24 giờ (không dùng thuốc lợi tiểu), nước tiểu màu vàng nhạt. Người bệnh mệt, chán ăn, hay buồn nôn. Cận lâm sàng: Hồng cầu 4,3T/l; Ure: 6,4 mmol/l; Creatinin: 90 micmol/l; Triglycerid: 5,6 mmol/l, Albumin máu: 28 g/l. Protein niệu: 4,5g/24h. Người bệnh ngứa đầu. Người bệnh đang dùng thuốc theo chỉ định của bác sĩ. Nhận định nào sau đây là đúng:",
+                    "options": [
+                        "Miệng hôi",
+                        "Chưa thay quần áo",
+                        "Đầu bẩn",
+                        "Cơ thể chưa tắm"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b7_q15",
+                    "question": "Tình huống lâm sàng: Người bệnh Phạm Văn M, 27 tuổi. Lý do vào viện: phù; Tiền sử: Phát hiện hội chứng thận hư cách đây 3 năm/ đang điều trị medrol. Chẩn đoán: Hội chứng thận hư. Nhận định: người bệnh tỉnh, mệt, phù toàn thân. Huyết áp 130/90 mmHg; Người bệnh đau nhẹ vùng thắt lưng, tiểu 1500 ml/24 giờ (không dùng thuốc lợi tiểu), nước tiểu màu vàng nhạt. Người bệnh mệt, chán ăn, hay buồn nôn. Cận lâm sàng: Hồng cầu 4,3T/l; Ure: 6,4 mmol/l; Creatinin: 90 micmol/l; Triglycerid: 5,6 mmol/l, Albumin máu: 28 g/l. Protein niệu: 4,5g/24h. Người bệnh ngứa đầu. Người bệnh đang dùng thuốc theo chỉ định của bác sĩ. Nhận định số lượng nước tiểu trong tình huống trên là:",
+                    "options": [
+                        "Tiểu ít",
+                        "Thiểu niệu",
+                        "Đái nhiều",
+                        "Đái bình thường"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b7_q16",
+                    "question": "Tình huống lâm sàng: Người bệnh Phạm Văn M, 27 tuổi. Lý do vào viện: phù; Tiền sử: Phát hiện hội chứng thận hư cách đây 3 năm/ đang điều trị medrol. Chẩn đoán: Hội chứng thận hư. Nhận định: người bệnh tỉnh, mệt, phù toàn thân. Huyết áp 130/90 mmHg; Người bệnh đau nhẹ vùng thắt lưng, tiểu 1500 ml/24 giờ (không dùng thuốc lợi tiểu), nước tiểu màu vàng nhạt. Người bệnh mệt, chán ăn, hay buồn nôn. Cận lâm sàng: Hồng cầu 4,3T/l; Ure: 6,4 mmol/l; Creatinin: 90 micmol/l; Triglycerid: 5,6 mmol/l, Albumin máu: 28 g/l. Protein niệu: 4,5g/24h. Người bệnh ngứa đầu. Người bệnh đang dùng thuốc theo chỉ định của bác sĩ. Chăm sóc phù hợp với tình huống:",
+                    "options": [
+                        "Gội đầu cho người bệnh",
+                        "Theo dõi huyết áp hàng ngày",
+                        "Giảm đạm trong khẩu phần ăn",
+                        "Uống nước bình thường"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q17",
+                    "question": "Tình huống lâm sàng: Người bệnh Phạm Văn M, 27 tuổi. Lý do vào viện: phù; Tiền sử: Phát hiện hội chứng thận hư cách đây 3 năm/ đang điều trị medrol. Chẩn đoán: Hội chứng thận hư. Nhận định: người bệnh tỉnh, mệt, phù toàn thân. Huyết áp 130/90 mmHg; Người bệnh đau nhẹ vùng thắt lưng, tiểu 1500 ml/24 giờ (không dùng thuốc lợi tiểu), nước tiểu màu vàng nhạt. Người bệnh mệt, chán ăn, hay buồn nôn. Cận lâm sàng: Hồng cầu 4,3T/l; Ure: 6,4 mmol/l; Creatinin: 90 micmol/l; Triglycerid: 5,6 mmol/l, Albumin máu: 28 g/l. Protein niệu: 4,5g/24h. Người bệnh ngứa đầu. Người bệnh đang dùng thuốc theo chỉ định của bác sĩ. Các chăm sóc phù hợp với tình huống trên, trừ:",
+                    "options": [
+                        "Theo dõi dấu hiệu sinh tồn hàng ngày",
+                        "Làm các xét nghiệm theo chỉ định và báo BS khi có kết quả",
+                        "Theo dõi màu sắc nước tiểu",
+                        "Theo dõi phù"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b7_q18",
+                    "question": "Tình huống lâm sàng: Người bệnh Phạm Văn M, 27 tuổi. Lý do vào viện: phù; Tiền sử: Phát hiện hội chứng thận hư cách đây 3 năm/ đang điều trị medrol. Chẩn đoán: Hội chứng thận hư. Nhận định: người bệnh tỉnh, mệt, phù toàn thân. Huyết áp 130/90 mmHg; Người bệnh đau nhẹ vùng thắt lưng, tiểu 1500 ml/24 giờ (không dùng thuốc lợi tiểu), nước tiểu màu vàng nhạt. Người bệnh mệt, chán ăn, hay buồn nôn. Cận lâm sàng: Hồng cầu 4,3T/l; Ure: 6,4 mmol/l; Creatinin: 90 micmol/l; Triglycerid: 5,6 mmol/l, Albumin máu: 28 g/l. Protein niệu: 4,5g/24h. Người bệnh ngứa đầu. Người bệnh đang dùng thuốc theo chỉ định của bác sĩ. Dinh dưỡng cho người bệnh phù hợp với tình huống trên là:",
+                    "options": [
+                        "Tăng đạm",
+                        "Giảm đạm",
+                        "Ăn đạm bình thường",
+                        "Cả A, B và C"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b7_q19",
+                    "question": "Tình huống lâm sàng: Người bệnh Phạm Văn M, 27 tuổi. Lý do vào viện: phù; Tiền sử: Phát hiện hội chứng thận hư cách đây 3 năm/ đang điều trị medrol. Chẩn đoán: Hội chứng thận hư. Nhận định: người bệnh tỉnh, mệt, phù toàn thân. Huyết áp 130/90 mmHg; Người bệnh đau nhẹ vùng thắt lưng, tiểu 1500 ml/24 giờ (không dùng thuốc lợi tiểu), nước tiểu màu vàng nhạt. Người bệnh mệt, chán ăn, hay buồn nôn. Cận lâm sàng: Hồng cầu 4,3T/l; Ure: 6,4 mmol/l; Creatinin: 90 micmol/l; Triglycerid: 5,6 mmol/l, Albumin máu: 28 g/l. Protein niệu: 4,5g/24h. Người bệnh ngứa đầu. Người bệnh đang dùng thuốc theo chỉ định của bác sĩ. Giảm phù cho người bệnh tình huống trên cần:",
+                    "options": [
+                        "Giảm muối và nước",
+                        "Truyền Albumin",
+                        "Lợi tiểu",
+                        "Cả A, B và C đều đúng"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b7_q20",
+                    "question": "Tình huống lâm sàng: Người bệnh Phạm Văn M, 27 tuổi. Lý do vào viện: phù; Tiền sử: Phát hiện hội chứng thận hư cách đây 3 năm/ đang điều trị medrol. Chẩn đoán: Hội chứng thận hư. Nhận định: người bệnh tỉnh, mệt, phù toàn thân. Huyết áp 130/90 mmHg; Người bệnh đau nhẹ vùng thắt lưng, tiểu 1500 ml/24 giờ (không dùng thuốc lợi tiểu), nước tiểu màu vàng nhạt. Người bệnh mệt, chán ăn, hay buồn nôn. Cận lâm sàng: Hồng cầu 4,3T/l; Ure: 6,4 mmol/l; Creatinin: 90 micmol/l; Triglycerid: 5,6 mmol/l, Albumin máu: 28 g/l. Protein niệu: 4,5g/24h. Người bệnh ngứa đầu. Người bệnh đang dùng thuốc theo chỉ định của bác sĩ. Dinh dưỡng phù hợp cho tình huống trên là:",
+                    "options": [
+                        "Ăn chất béo bình thường",
+                        "Giảm chất béo",
+                        "Thuốc giảm mỡ máu",
+                        "Giảm chất béo và đạm"
+                    ],
+                    "correct": 1
+                }
+            ]
+        },
+        {
+            "id": "b8",
+            "title": "BÀI 8: CHĂM SÓC NGƯỜI BỆNH NHIỄM KHUẨN TIẾT NIỆU",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b8_q1",
+                    "question": "Căn nguyên gây nhiễm khuẩn tiết niệu là:",
+                    "options": [
+                        "Vi rút",
+                        "Vi khuẩn Gram dương (+)",
+                        "Vi khuẩn Gram âm (-)",
+                        "Nấm"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b8_q2",
+                    "question": "Yếu tố thuận lợi thường gặp gây nhiễm khuẩn tiết niệu là, TRỪ:",
+                    "options": [
+                        "Sử dụng nguồn nước máy trong sinh hoạt",
+                        "U xơ tiền liệt tuyến",
+                        "Thai nghén",
+                        "Đái tháo đường"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q3",
+                    "question": "Nhận định nào sau đây ít giá trị trong nhiễm khuẩn đường tiết niệu:",
+                    "options": [
+                        "Sốt",
+                        "Đái buốt",
+                        "Đái rắt",
+                        "Thiếu máu"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b8_q4",
+                    "question": "Nhận định về sốt trong nhiễm khuẩn tiết niệu là:",
+                    "options": [
+                        "Rét run khi sốt cao",
+                        "Sốt cao không rét run",
+                        "Sốt cách quãng",
+                        "Sốt theo chu kỳ"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q5",
+                    "question": "Nước tiểu trong nhiểm khuẩn tiết niệu có màu sắc:",
+                    "options": [
+                        "Vàng nhạt",
+                        "Vàng sẫm",
+                        "Đục, vẩn đục",
+                        "Trắng sữa"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b8_q6",
+                    "question": "Tiêu chuẩn chẩn đoán nhiễm khuẩn tiết niệu khi vi khuẩn niệu:",
+                    "options": [
+                        "> 1.000 VK/ml",
+                        "> 100.000 VK/ml",
+                        "> 10.000 VK/ml",
+                        "> 1.000.000 VK/ml"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b8_q7",
+                    "question": "Nhận định trong chăm sóc NB nhiễm khuẩn tiết niệu, triệu chứng đau buốt thường xuất hiện ở vị trí:",
+                    "options": [
+                        "Mạn sườn",
+                        "Vùng bàng quang và sinh dục ngoài",
+                        "Hố chậu và sinh dục ngoài",
+                        "Mạn sườn và hạ vị"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b8_q8",
+                    "question": "Chẩn đoán điều dưỡng đúng nhất trong nhiễm khuẩn tiết niệu là:",
+                    "options": [
+                        "Sốt liên quan đến rối loạn điều hòa thân nhiệt",
+                        "Sốt liên quan đến sự xuất hiện vi khuẩn trong đường tiết niệu",
+                        "Sốt liên quan đến nhiễm khuẩn tiết niệu",
+                        "Đái máu liên quan đến tổn thương cầu thận"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b8_q9",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn M, 69 tuổi. Lý do vào viện: tiểu buốt sau tán sỏi ngoài cơ thể lần 2; Tiền sử: sỏi thận đã tán lần 1 cách vào viện 2 năm. Nhận định: người bệnh tỉnh, mệt, đau hạ vị. Sốt 3809C, rét run. Đái buốt lan từ bang quang xuống bộ phận sinh dục ngoài, đái rắt, khó đi tiểu. Màu sắc nước tiểu đục, số lượng nước tiểu mỗi lần đái ít 50 ml/lần. Xét nghiệm nước tiểu: bạch cầu niệu nhiều (+++), có vi khuẩn trong nước tiểu (125.000 vk/ml). Yếu tố thuận lợi gây nhiễm khuẩn tiết niệu trong tình huống là:",
+                    "options": [
+                        "Tuổi cao",
+                        "Giới tính",
+                        "Tiền sử sỏi thận",
+                        "Đái buốt"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b8_q10",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn M, 69 tuổi. Lý do vào viện: tiểu buốt sau tán sỏi ngoài cơ thể lần 2; Tiền sử: sỏi thận đã tán lần 1 cách vào viện 2 năm. Nhận định: người bệnh tỉnh, mệt, đau hạ vị. Sốt 3809C, rét run. Đái buốt lan từ bang quang xuống bộ phận sinh dục ngoài, đái rắt, khó đi tiểu. Màu sắc nước tiểu đục, số lượng nước tiểu mỗi lần đái ít 50 ml/lần. Xét nghiệm nước tiểu: bạch cầu niệu nhiều (+++), có vi khuẩn trong nước tiểu (125.000 vk/ml). Mức độ sốt trong tình huống là:",
+                    "options": [
+                        "Sốt nhẹ",
+                        "Sốt vừa",
+                        "Sốt cao",
+                        "Sốt rất cao"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b8_q11",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn M, 69 tuổi. Lý do vào viện: tiểu buốt sau tán sỏi ngoài cơ thể lần 2; Tiền sử: sỏi thận đã tán lần 1 cách vào viện 2 năm. Nhận định: người bệnh tỉnh, mệt, đau hạ vị. Sốt 3809C, rét run. Đái buốt lan từ bang quang xuống bộ phận sinh dục ngoài, đái rắt, khó đi tiểu. Màu sắc nước tiểu đục, số lượng nước tiểu mỗi lần đái ít 50 ml/lần. Xét nghiệm nước tiểu: bạch cầu niệu nhiều (+++), có vi khuẩn trong nước tiểu (125.000 vk/ml). Tính chất của sốt trong nhiễm khuẩn tiết niệu tình huống là:",
+                    "options": [
+                        "Sốt cao",
+                        "Da khô",
+                        "Sốt cao và rét run",
+                        "Mệt"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b8_q12",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn M, 69 tuổi. Lý do vào viện: tiểu buốt sau tán sỏi ngoài cơ thể lần 2; Tiền sử: sỏi thận đã tán lần 1 cách vào viện 2 năm. Nhận định: người bệnh tỉnh, mệt, đau hạ vị. Sốt 3809C, rét run. Đái buốt lan từ bang quang xuống bộ phận sinh dục ngoài, đái rắt, khó đi tiểu. Màu sắc nước tiểu đục, số lượng nước tiểu mỗi lần đái ít 50 ml/lần. Xét nghiệm nước tiểu: bạch cầu niệu nhiều (+++), có vi khuẩn trong nước tiểu (125.000 vk/ml). Tính chất đái của người bệnh trong tình huống là:",
+                    "options": [
+                        "Đái buốt",
+                        "Đái rắt",
+                        "Khó đi tiểu",
+                        "Cả A, B và C"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b8_q13",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn M, 69 tuổi. Lý do vào viện: tiểu buốt sau tán sỏi ngoài cơ thể lần 2; Tiền sử: sỏi thận đã tán lần 1 cách vào viện 2 năm. Nhận định: người bệnh tỉnh, mệt, đau hạ vị. Sốt 3809C, rét run. Đái buốt lan từ bang quang xuống bộ phận sinh dục ngoài, đái rắt, khó đi tiểu. Màu sắc nước tiểu đục, số lượng nước tiểu mỗi lần đái ít 50 ml/lần. Xét nghiệm nước tiểu: bạch cầu niệu nhiều (+++), có vi khuẩn trong nước tiểu (125.000 vk/ml). Số lượng nước tiểu mỗi lần đi tiểu của tình huống là:",
+                    "options": [
+                        "Bình thường",
+                        "Nhiều",
+                        "Ít",
+                        "Rất nhiều"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "id": "b8_q14",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn M, 69 tuổi. Lý do vào viện: tiểu buốt sau tán sỏi ngoài cơ thể lần 2; Tiền sử: sỏi thận đã tán lần 1 cách vào viện 2 năm. Nhận định: người bệnh tỉnh, mệt, đau hạ vị. Sốt 3809C, rét run. Đái buốt lan từ bang quang xuống bộ phận sinh dục ngoài, đái rắt, khó đi tiểu. Màu sắc nước tiểu đục, số lượng nước tiểu mỗi lần đái ít 50 ml/lần. Xét nghiệm nước tiểu: bạch cầu niệu nhiều (+++), có vi khuẩn trong nước tiểu (125.000 vk/ml). Lập kế hoạch chăm sóc trong tình huống là đúng:",
+                    "options": [
+                        "Giảm số lượng vi khuẩn trong nước tiểu",
+                        "Hạ sốt và giảm đau cho người bệnh",
+                        "Giảm đau cho người bệnh",
+                        "Tăng số lượng nước tiểu mỗi lần cho người bệnh"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "id": "b8_q15",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn M, 69 tuổi. Lý do vào viện: tiểu buốt sau tán sỏi ngoài cơ thể lần 2; Tiền sử: sỏi thận đã tán lần 1 cách vào viện 2 năm. Nhận định: người bệnh tỉnh, mệt, đau hạ vị. Sốt 3809C, rét run. Đái buốt lan từ bang quang xuống bộ phận sinh dục ngoài, đái rắt, khó đi tiểu. Màu sắc nước tiểu đục, số lượng nước tiểu mỗi lần đái ít 50 ml/lần. Xét nghiệm nước tiểu: bạch cầu niệu nhiều (+++), có vi khuẩn trong nước tiểu (125.000 vk/ml). Thực hiện chăm sóc phù hợp với tình huống, trừ:",
+                    "options": [
+                        "Chườm mát cho người bệnh",
+                        "Uống nhiều nước",
+                        "Thực hiện y lệnh",
+                        "Theo doi đái máu"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b8_q16",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn M, 69 tuổi. Lý do vào viện: tiểu buốt sau tán sỏi ngoài cơ thể lần 2; Tiền sử: sỏi thận đã tán lần 1 cách vào viện 2 năm. Nhận định: người bệnh tỉnh, mệt, đau hạ vị. Sốt 3809C, rét run. Đái buốt lan từ bang quang xuống bộ phận sinh dục ngoài, đái rắt, khó đi tiểu. Màu sắc nước tiểu đục, số lượng nước tiểu mỗi lần đái ít 50 ml/lần. Xét nghiệm nước tiểu: bạch cầu niệu nhiều (+++), có vi khuẩn trong nước tiểu (125.000 vk/ml). Nhận định số lượng vi khuẩn trong nước tiểu:",
+                    "options": [
+                        "Đủ tiêu chuẩn chẩn đoán nhiễm khuẩn tiết niệu",
+                        "Chưa vượt tiêu chuẩn chẩn đoán nhiễm khuẩn tiết niệu",
+                        "Số lượng vi khuẩn trong nước tiểu là bình thường",
+                        "Cả A, B và C đều đúng"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b8_q17",
+                    "question": "Tình huống lâm sàng: Người bệnh Nguyễn Văn M, 69 tuổi. Lý do vào viện: tiểu buốt sau tán sỏi ngoài cơ thể lần 2; Tiền sử: sỏi thận đã tán lần 1 cách vào viện 2 năm. Nhận định: người bệnh tỉnh, mệt, đau hạ vị. Sốt 3809C, rét run. Đái buốt lan từ bang quang xuống bộ phận sinh dục ngoài, đái rắt, khó đi tiểu. Màu sắc nước tiểu đục, số lượng nước tiểu mỗi lần đái ít 50 ml/lần. Xét nghiệm nước tiểu: bạch cầu niệu nhiều (+++), có vi khuẩn trong nước tiểu (125.000 vk/ml). Đánh giá người bệnh điều trị và chăm tốt nếu:",
+                    "options": [
+                        "Hết sốt",
+                        "Giảm đái buốt, rắt",
+                        "Vi khuẩn trong nước tiểu giảm",
+                        "Cả A, B và C đều đúng"
+                    ],
+                    "correct": 3
+                }
+            ]
+        },
+        {
+            "id": "b9",
+            "title": "BÀI 9: CÁCH ĐO VÀ THEO DÕI LƯỢNG NƯỚC TIỂU 24 GIỜ",
+            "description": "",
+            "questions": [
+                {
+                    "id": "b9_q1",
+                    "question": "Chỉ định làm xét nghiệm nước tiểu 24 giờ:",
+                    "options": [
+                        "Định lượng protein niệu, ure niệu, creatinin niệu, điện giải niệu… trong 24 giờ",
+                        "Tính bilan dịch vào ra",
+                        "Theo dõi số lượng và tính chất của nước tiểu",
+                        "Cả ba đáp án trên"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b9_q2",
+                    "question": "Hóa chất bảo quản làm xét nghiệm nước tiểu 24 giờ:",
+                    "options": [
+                        "Acid HCl 1%",
+                        "Formon",
+                        "Oxy hóa già",
+                        "Cả 3 đáp án trên"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b9_q3",
+                    "question": "Khi tháo nước tiểu từ túi đưng nước tiểu cần phải:",
+                    "options": [
+                        "Rửa tay bằng dung dịch sát khuẩn",
+                        "Đeo găng sạch",
+                        "Sát khuẩn đầu túi đựng nước tiểu",
+                        "Cả 3 đáp án trên"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "id": "b9_q4",
+                    "question": "Khi lấy mẫu nước tiểu làm xét nghiệm cần phải ……………. nước tiểu đã trữ trong bình",
+                    "options": [
+                        "khuấy đều/lắc đều",
+                        "để yên",
+                        "gạn lấy phần trong",
+                        "đun sôi"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b9_q5",
+                    "question": "Khi trữ nước tiểu 24 giờ cần hứng tất cả nước tiểu lúc đi tiểu tiện, kể cả nước tiểu lúc ………………",
+                    "options": [
+                        "đi đại tiện",
+                        "đi tắm",
+                        "ngủ dậy",
+                        "làm việc"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b9_q6",
+                    "question": "Sáng hôm sau thức dậy đi tiểu …. vào bình chứa",
+                    "options": [
+                        "lần cuối",
+                        "lần đầu",
+                        "hai lần",
+                        "bỏ đi"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b9_q7",
+                    "question": "Cần phải đo thể tích nước tiểu 24 giờ chính xác?",
+                    "options": [
+                        "Đúng",
+                        "Sai"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b9_q8",
+                    "question": "Xét nghiệm nước tiểu 24 giờ giúp chẩn đoán bệnh lý thận?",
+                    "options": [
+                        "Đúng",
+                        "Sai"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "id": "b9_q9",
+                    "question": "Xét nghiệm nước tiểu 24 giờ bắt buộc phải do nhân viên y tế lấy mẫu và bảo quản?",
+                    "options": [
+                        "Sai",
+                        "Đúng"
+                    ],
+                    "correct": 0
+                }
+            ]
+        }
+    ]
+}
